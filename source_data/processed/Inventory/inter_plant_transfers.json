@@ -1,0 +1,6590 @@
+[
+  {
+    "transfer_id": "TRF-2025-0001",
+    "transfer_date": "2025/10/21",
+    "dispatch_date": "24/10/2025",
+    "received_date": "2025-11-05 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-927440404374"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-401",
+      "batch_or_serial": "LOT-2025-439",
+      "uom": "NOS",
+      "shipped_qty": 130,
+      "received_qty": 130,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 22467.56,
+      "driver_or_awb_ref": "AWB-342623"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0002",
+    "transfer_date": "2024-02-22 00:00:00",
+    "dispatch_date": "2024/02/23",
+    "received_date": "03-02-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2024-356",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 22723.41,
+      "driver_or_awb_ref": "AWB-774996"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0003",
+    "transfer_date": "07-04-2024",
+    "dispatch_date": "2024-07-06 00:00:00",
+    "received_date": "07-17-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-277537550474"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-301",
+      "batch_or_serial": "LOT-2024-899",
+      "uom": "SET",
+      "shipped_qty": 176,
+      "received_qty": 176,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 74457.24,
+      "driver_or_awb_ref": "AWB-330853"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0004",
+    "transfer_date": "04/12/2023",
+    "dispatch_date": "2023-12-05",
+    "received_date": "2023-12-16",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-024",
+      "batch_or_serial": "LOT-2023-723",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 4640.83,
+      "driver_or_awb_ref": "AWB-284498"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0005",
+    "transfer_date": "2023-07-12",
+    "dispatch_date": "2023-07-15",
+    "received_date": "2023/07/27",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-017",
+      "batch_or_serial": "LOT-2023-132",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 79530.0,
+      "driver_or_awb_ref": "AWB-169680"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0006",
+    "transfer_date": "2025-03-14 00:00:00",
+    "dispatch_date": "2025-03-15 00:00:00",
+    "received_date": "2025-03-18",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-031",
+      "batch_or_serial": "LOT-2025-733",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 21737.18,
+      "driver_or_awb_ref": "AWB-212576"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0007",
+    "transfer_date": "2025-07-16 00:00:00",
+    "dispatch_date": "2025-07-19",
+    "received_date": "2025/07/22",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-016",
+      "batch_or_serial": "LOT-2025-460",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 49736.46,
+      "driver_or_awb_ref": "AWB-112392"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0008",
+    "transfer_date": "24/01/2023",
+    "dispatch_date": "27/01/2023",
+    "received_date": "2023-02-01",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-016",
+      "batch_or_serial": "LOT-2023-825",
+      "uom": "NOS",
+      "shipped_qty": 2,
+      "received_qty": 2,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 14227.2,
+      "driver_or_awb_ref": "AWB-447568"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0009",
+    "transfer_date": "2023-06-03",
+    "dispatch_date": "2023-06-06",
+    "received_date": "17-Jun-2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-986057689872"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-303",
+      "batch_or_serial": "LOT-2023-702",
+      "uom": "NOS",
+      "shipped_qty": 146,
+      "received_qty": 146,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": "₹60,035.32",
+      "driver_or_awb_ref": "AWB-737053"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0010",
+    "transfer_date": "2024-05-01 00:00:00",
+    "dispatch_date": "02-May-2024",
+    "received_date": "05-04-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-493835917820"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2024-123",
+      "uom": "KG",
+      "shipped_qty": 111,
+      "received_qty": 111,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 79944.88,
+      "driver_or_awb_ref": "AWB-210953"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0011",
+    "transfer_date": "2023-12-14",
+    "dispatch_date": "15/12/2023",
+    "received_date": "2023-12-20",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-748694283550"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-031",
+      "batch_or_serial": "LOT-2023-383",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 84910.6,
+      "driver_or_awb_ref": "AWB-393650"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0012",
+    "transfer_date": "2025-07-28 00:00:00",
+    "dispatch_date": "2025-07-29",
+    "received_date": "31/07/2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-281602180875"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2025-793",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 65731.36,
+      "driver_or_awb_ref": "AWB-949962"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0013",
+    "transfer_date": "2024-01-21 00:00:00",
+    "dispatch_date": "22-Jan-2024",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-787132863583"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-103",
+      "batch_or_serial": "LOT-2024-178",
+      "uom": "KG",
+      "shipped_qty": 235,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 80077.28,
+      "driver_or_awb_ref": "AWB-841199"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0014",
+    "transfer_date": "26-Dec-2023",
+    "dispatch_date": "2023-12-28",
+    "received_date": "2024-01-01",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-009",
+      "batch_or_serial": "LOT-2023-920",
+      "uom": "NOS",
+      "shipped_qty": 2,
+      "received_qty": 2,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 14577.18,
+      "driver_or_awb_ref": "AWB-819350"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0015",
+    "transfer_date": "2025-05-24",
+    "dispatch_date": "2025-05-27",
+    "received_date": "05-Jun-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-677290103633"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-401",
+      "batch_or_serial": "LOT-2025-965",
+      "uom": "NOS",
+      "shipped_qty": 47,
+      "received_qty": 47,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 38521.24,
+      "driver_or_awb_ref": "AWB-504803"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0016",
+    "transfer_date": "2025/06/13",
+    "dispatch_date": "15-Jun-2025",
+    "received_date": "2025-06-17",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": ""
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-008",
+      "batch_or_serial": "LOT-2025-310",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 28810.19,
+      "driver_or_awb_ref": "AWB-936100"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0017",
+    "transfer_date": "13/05/2025",
+    "dispatch_date": "2025-05-15",
+    "received_date": "19-May-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-802249354387"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-021",
+      "batch_or_serial": "LOT-2025-717",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 80791.04,
+      "driver_or_awb_ref": "AWB-169969"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0018",
+    "transfer_date": "2025/01/08",
+    "dispatch_date": "01-10-2025",
+    "received_date": "2025-01-19 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-022",
+      "batch_or_serial": "LOT-2025-771",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 15142.97,
+      "driver_or_awb_ref": "AWB-377489"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0019",
+    "transfer_date": "2025-10-15",
+    "dispatch_date": "16/10/2025",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-948073344723"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-023",
+      "batch_or_serial": "LOT-2025-114",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 80101.39,
+      "driver_or_awb_ref": "AWB-714242"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0020",
+    "transfer_date": "2025/04/23",
+    "dispatch_date": "26/04/2025",
+    "received_date": "2025-05-03",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-180790300388"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-025",
+      "batch_or_serial": "LOT-2025-816",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 53575.66,
+      "driver_or_awb_ref": "AWB-871939"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0021",
+    "transfer_date": "21/12/2023",
+    "dispatch_date": "2023-12-23",
+    "received_date": "01/01/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-029",
+      "batch_or_serial": "LOT-2023-589",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 16781.09,
+      "driver_or_awb_ref": "AWB-695664"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0022",
+    "transfer_date": "22/01/2024",
+    "dispatch_date": "2024/01/25",
+    "received_date": "02-01-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-838806829388"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-011",
+      "batch_or_serial": "LOT-2024-968",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 1,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 54313.67,
+      "driver_or_awb_ref": "AWB-861305"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0023",
+    "transfer_date": "2025/07/20",
+    "dispatch_date": "2025-07-21",
+    "received_date": "2025-07-31",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-022",
+      "batch_or_serial": "LOT-2025-759",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 82566.67,
+      "driver_or_awb_ref": "AWB-403358"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0024",
+    "transfer_date": "2024-05-15",
+    "dispatch_date": "18/05/2024",
+    "received_date": "2024-05-22",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "N/A"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2024-743",
+      "uom": "KG",
+      "shipped_qty": 130,
+      "received_qty": 130,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 76432.64,
+      "driver_or_awb_ref": "AWB-487986"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0025",
+    "transfer_date": "2023-04-21 00:00:00",
+    "dispatch_date": "04-23-2023",
+    "received_date": "2023-05-02",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-629288285580"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-502",
+      "batch_or_serial": "LOT-2023-904",
+      "uom": "SET",
+      "shipped_qty": 167,
+      "received_qty": 167,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 79762.81,
+      "driver_or_awb_ref": "AWB-756238"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0026",
+    "transfer_date": "2024-07-02",
+    "dispatch_date": "2024-07-05",
+    "received_date": "14/07/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-880630211040"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-031",
+      "batch_or_serial": "LOT-2024-435",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 14,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 79586.51,
+      "driver_or_awb_ref": "AWB-196075"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0027",
+    "transfer_date": "2024-02-14",
+    "dispatch_date": "17/02/2024",
+    "received_date": "2024-02-26",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-613958596410"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-601",
+      "batch_or_serial": "LOT-2024-497",
+      "uom": "SET",
+      "shipped_qty": 257,
+      "received_qty": 257,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 47443.62,
+      "driver_or_awb_ref": "AWB-848421"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0028",
+    "transfer_date": "2024-07-06",
+    "dispatch_date": "2024-07-09",
+    "received_date": "07-18-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-368698857713"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-201",
+      "batch_or_serial": "LOT-2024-723",
+      "uom": "NOS",
+      "shipped_qty": 86,
+      "received_qty": 86,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 61088.0,
+      "driver_or_awb_ref": "AWB-457442"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0029",
+    "transfer_date": "2025-11-27",
+    "dispatch_date": "2025-11-29",
+    "received_date": "2025-12-02",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-976198329685"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-302",
+      "batch_or_serial": "LOT-2025-154",
+      "uom": "SET",
+      "shipped_qty": 183,
+      "received_qty": 183,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 20525.26,
+      "driver_or_awb_ref": "AWB-372880"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0030",
+    "transfer_date": "2023-12-19 00:00:00",
+    "dispatch_date": "22/12/2023",
+    "received_date": "31-Dec-2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-213028661156"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-101",
+      "batch_or_serial": "LOT-2023-926",
+      "uom": "KG",
+      "shipped_qty": 69,
+      "received_qty": 69,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 69845.19,
+      "driver_or_awb_ref": "AWB-546556"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0031",
+    "transfer_date": "2025/11/22",
+    "dispatch_date": "2025/11/23",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-980087010828"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-023",
+      "batch_or_serial": "LOT-2025-571",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": "₹64,687.60",
+      "driver_or_awb_ref": "AWB-950274"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0032",
+    "transfer_date": "2025-07-27",
+    "dispatch_date": "2025-07-30",
+    "received_date": "08-06-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-021",
+      "batch_or_serial": "LOT-2025-230",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 28741.18,
+      "driver_or_awb_ref": "AWB-271237"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0033",
+    "transfer_date": "18/09/2023",
+    "dispatch_date": "2023-09-19",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-245303046705"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-008",
+      "batch_or_serial": "LOT-2023-341",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": "₹54,626.28",
+      "driver_or_awb_ref": "AWB-993620"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0034",
+    "transfer_date": "2024-08-11",
+    "dispatch_date": "2024-08-14 00:00:00",
+    "received_date": "2024-08-24",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-012",
+      "batch_or_serial": "LOT-2024-652",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 64683.29,
+      "driver_or_awb_ref": "AWB-766445"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0035",
+    "transfer_date": "04-Dec-2024",
+    "dispatch_date": "05-Dec-2024",
+    "received_date": "2024-12-07 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-868817993269"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-010",
+      "batch_or_serial": "LOT-2024-844",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 79028.95,
+      "driver_or_awb_ref": "AWB-911209"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0036",
+    "transfer_date": "2023/06/28",
+    "dispatch_date": "2023-07-01",
+    "received_date": "2023-07-09",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-031",
+      "batch_or_serial": "LOT-2023-965",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 59536.49,
+      "driver_or_awb_ref": "AWB-622808"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0037",
+    "transfer_date": "28/09/2025",
+    "dispatch_date": "2025-09-30",
+    "received_date": "11/10/2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-002",
+      "batch_or_serial": "LOT-2025-677",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 8,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 61588.01,
+      "driver_or_awb_ref": "AWB-812105"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0038",
+    "transfer_date": "2023-01-17",
+    "dispatch_date": "2023/01/20",
+    "received_date": "24/01/2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-012",
+      "batch_or_serial": "LOT-2023-524",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 8569.28,
+      "driver_or_awb_ref": "AWB-532171"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0039",
+    "transfer_date": "2025/12/27",
+    "dispatch_date": "29/12/2025",
+    "received_date": "2026-01-05",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-451288737732"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-010",
+      "batch_or_serial": "LOT-2025-455",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 77213.78,
+      "driver_or_awb_ref": "AWB-517514"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0040",
+    "transfer_date": "2024/11/20",
+    "dispatch_date": "2024-11-21",
+    "received_date": "30-Nov-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-384029421474"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-303",
+      "batch_or_serial": "LOT-2024-546",
+      "uom": "NOS",
+      "shipped_qty": 264,
+      "received_qty": 264,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 31989.46,
+      "driver_or_awb_ref": "AWB-908214"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0041",
+    "transfer_date": "15-Mar-2025",
+    "dispatch_date": "2025-03-18",
+    "received_date": "2025/03/27",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-024",
+      "batch_or_serial": "LOT-2025-394",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 69179.74,
+      "driver_or_awb_ref": "AWB-617702"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0042",
+    "transfer_date": "27/07/2024",
+    "dispatch_date": "2024-07-29",
+    "received_date": "2024/07/27",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-534699378734"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-015",
+      "batch_or_serial": "LOT-2024-278",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 79312.97,
+      "driver_or_awb_ref": "AWB-375604"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0043",
+    "transfer_date": "02/09/2023",
+    "dispatch_date": "2023-09-03",
+    "received_date": "2023-09-11",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-024",
+      "batch_or_serial": "LOT-2023-580",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 72325.03,
+      "driver_or_awb_ref": "AWB-513958"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0044",
+    "transfer_date": "2025-06-03",
+    "dispatch_date": "06/06/2025",
+    "received_date": "2025-06-13",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2025-503",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 8,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 39407.88,
+      "driver_or_awb_ref": "AWB-426606"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0045",
+    "transfer_date": "2023-06-07",
+    "dispatch_date": "2023-06-10",
+    "received_date": "06-14-2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-611355524544"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-301",
+      "batch_or_serial": "LOT-2023-509",
+      "uom": "SET",
+      "shipped_qty": 66,
+      "received_qty": 66,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 81956.7,
+      "driver_or_awb_ref": "AWB-844737"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0046",
+    "transfer_date": "2025-05-17",
+    "dispatch_date": "2025/05/20",
+    "received_date": "31-May-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2025-716",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 72127.55,
+      "driver_or_awb_ref": "AWB-780422"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0047",
+    "transfer_date": "2023-07-03 00:00:00",
+    "dispatch_date": "2023/07/06",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-525065114401"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-015",
+      "batch_or_serial": "LOT-2023-682",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 74255.64,
+      "driver_or_awb_ref": "AWB-877362"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0048",
+    "transfer_date": "04/04/2023",
+    "dispatch_date": "2023-04-05",
+    "received_date": "2023-04-11",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-700094885877"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2023-887",
+      "uom": "NOS",
+      "shipped_qty": 5,
+      "received_qty": 5,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 5282.52,
+      "driver_or_awb_ref": "AWB-817349"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0049",
+    "transfer_date": "2023-09-11",
+    "dispatch_date": "2023-09-13",
+    "received_date": "22/09/2023",
+    "transfer_status": " Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-603318608810"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-026",
+      "batch_or_serial": "LOT-2023-174",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 5052.75,
+      "driver_or_awb_ref": "AWB-876065"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0050",
+    "transfer_date": "08-Apr-2025",
+    "dispatch_date": "2025-04-10",
+    "received_date": "2025-04-17",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-826208845116"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-011",
+      "batch_or_serial": "LOT-2025-592",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 48832.15,
+      "driver_or_awb_ref": "AWB-395117"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0051",
+    "transfer_date": "15/10/2024",
+    "dispatch_date": "16/10/2024",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-778435240841"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-018",
+      "batch_or_serial": "LOT-2024-834",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 22383.45,
+      "driver_or_awb_ref": "AWB-767960"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0052",
+    "transfer_date": "2024-02-07",
+    "dispatch_date": "10/02/2024",
+    "received_date": "21/02/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-247806896031"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-601",
+      "batch_or_serial": "LOT-2024-751",
+      "uom": "SET",
+      "shipped_qty": 63,
+      "received_qty": 63,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": "₹49,038.33",
+      "driver_or_awb_ref": "AWB-456149"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0053",
+    "transfer_date": "05/10/2025",
+    "dispatch_date": "10-07-2025",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-787511389480"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-013",
+      "batch_or_serial": "LOT-2025-970",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 62838.85,
+      "driver_or_awb_ref": "AWB-938447"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0054",
+    "transfer_date": "03/11/2025",
+    "dispatch_date": "2025/11/05",
+    "received_date": "2025-11-12",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-024",
+      "batch_or_serial": "LOT-2025-154",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 1,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 83296.71,
+      "driver_or_awb_ref": "AWB-476518"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0055",
+    "transfer_date": "16/02/2023",
+    "dispatch_date": "2023-02-17",
+    "received_date": "2023-02-26",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-002",
+      "batch_or_serial": "LOT-2023-516",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 44197.01,
+      "driver_or_awb_ref": "AWB-790744"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0056",
+    "transfer_date": "08-Sep-2023",
+    "dispatch_date": "2023/09/11",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-353518464188"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-502",
+      "batch_or_serial": "LOT-2023-150",
+      "uom": "SET",
+      "shipped_qty": 285,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 41734.52,
+      "driver_or_awb_ref": "AWB-690493"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0057",
+    "transfer_date": "23-May-2024",
+    "dispatch_date": "05-26-2024",
+    "received_date": "29/05/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2024-907",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 70979.44,
+      "driver_or_awb_ref": "AWB-304039"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0058",
+    "transfer_date": "2023-05-27 00:00:00",
+    "dispatch_date": "29-May-2023",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-354204260714"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-014",
+      "batch_or_serial": "LOT-2023-374",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 18065.0,
+      "driver_or_awb_ref": "AWB-987055"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0059",
+    "transfer_date": "12/04/2024",
+    "dispatch_date": "15-Apr-2024",
+    "received_date": "2024-04-18 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-004",
+      "batch_or_serial": "LOT-2024-121",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 73417.63,
+      "driver_or_awb_ref": "AWB-540036"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0060",
+    "transfer_date": "2025-04-20",
+    "dispatch_date": "21/04/2025",
+    "received_date": "2025-04-26",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2025-832",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 8462.31,
+      "driver_or_awb_ref": "AWB-801840"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0061",
+    "transfer_date": "2025-04-17",
+    "dispatch_date": "04-20-2025",
+    "received_date": "2025-04-26",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-355152403006"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-022",
+      "batch_or_serial": "LOT-2025-564",
+      "uom": "NOS",
+      "shipped_qty": 5,
+      "received_qty": 5,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 49685.62,
+      "driver_or_awb_ref": "AWB-845484"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0062",
+    "transfer_date": "05-04-2025",
+    "dispatch_date": "07/05/2025",
+    "received_date": "16/05/2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-226463137387"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-004",
+      "batch_or_serial": "LOT-2025-663",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 42196.87,
+      "driver_or_awb_ref": "AWB-659099"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0063",
+    "transfer_date": "2024-05-02",
+    "dispatch_date": "2024-05-03 00:00:00",
+    "received_date": "2024-05-12 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-841862212370"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2024-835",
+      "uom": "KG",
+      "shipped_qty": 154,
+      "received_qty": 154,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 23024.71,
+      "driver_or_awb_ref": "AWB-852652"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0064",
+    "transfer_date": "2025/02/12",
+    "dispatch_date": "13/02/2025",
+    "received_date": "18-Feb-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-334668120711"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-102",
+      "batch_or_serial": "LOT-2025-912",
+      "uom": "KG",
+      "shipped_qty": 100,
+      "received_qty": 100,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 34412.62,
+      "driver_or_awb_ref": "AWB-323861"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0065",
+    "transfer_date": "2024-01-14",
+    "dispatch_date": "2024/01/16",
+    "received_date": "2024-01-28",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-248920975156"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-402",
+      "batch_or_serial": "LOT-2024-214",
+      "uom": "NOS",
+      "shipped_qty": 214,
+      "received_qty": 214,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 25039.96,
+      "driver_or_awb_ref": "AWB-738346"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0066",
+    "transfer_date": "05/08/2024",
+    "dispatch_date": "2024-08-07",
+    "received_date": "09/08/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-788598609489"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-013",
+      "batch_or_serial": "LOT-2024-205",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 24381.3,
+      "driver_or_awb_ref": "AWB-922126"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0067",
+    "transfer_date": "2023-12-22",
+    "dispatch_date": "2023-12-25 00:00:00",
+    "received_date": "06/01/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-841719909090"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-601",
+      "batch_or_serial": "LOT-2023-482",
+      "uom": "SET",
+      "shipped_qty": 162,
+      "received_qty": 162,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 33926.73,
+      "driver_or_awb_ref": "AWB-514983"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0068",
+    "transfer_date": "20/09/2025",
+    "dispatch_date": "21/09/2025",
+    "received_date": "2025-10-03",
+    "transfer_status": "  Received  ",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-019",
+      "batch_or_serial": "LOT-2025-834",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 70297.17,
+      "driver_or_awb_ref": "AWB-884982"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0069",
+    "transfer_date": "2024-09-01",
+    "dispatch_date": "09-03-2024",
+    "received_date": "05/09/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "NULL"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2024-458",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 14,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 12857.97,
+      "driver_or_awb_ref": "AWB-143486"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0070",
+    "transfer_date": "2023-06-08",
+    "dispatch_date": "06-11-2023",
+    "received_date": "2023-06-14",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "NULL"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-101",
+      "batch_or_serial": "LOT-2023-803",
+      "uom": "KG",
+      "shipped_qty": 69,
+      "received_qty": 69,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 74234.64,
+      "driver_or_awb_ref": "AWB-681560"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0071",
+    "transfer_date": "20/09/2024",
+    "dispatch_date": "2024-09-21",
+    "received_date": "26-Sep-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-484715328638"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-502",
+      "batch_or_serial": "LOT-2024-427",
+      "uom": "SET",
+      "shipped_qty": 162,
+      "received_qty": 162,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": "₹34,571.79",
+      "driver_or_awb_ref": "AWB-441637"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0072",
+    "transfer_date": "16/12/2023",
+    "dispatch_date": "19/12/2023",
+    "received_date": "22-Dec-2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-738055421599"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-029",
+      "batch_or_serial": "LOT-2023-451",
+      "uom": "NOS",
+      "shipped_qty": 5,
+      "received_qty": 5,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 62402.78,
+      "driver_or_awb_ref": "AWB-293666"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0073",
+    "transfer_date": "2023-03-09",
+    "dispatch_date": "2023-03-10",
+    "received_date": "2023-03-20 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-575322941832"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2023-609",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 14,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 38220.63,
+      "driver_or_awb_ref": "AWB-453307"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0074",
+    "transfer_date": "2023/06/06",
+    "dispatch_date": "2023-06-07",
+    "received_date": "2023-06-17",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-007",
+      "batch_or_serial": "LOT-2023-312",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 71831.64,
+      "driver_or_awb_ref": "AWB-646913"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0075",
+    "transfer_date": "03-Mar-2025",
+    "dispatch_date": "03-05-2025",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-014",
+      "batch_or_serial": "LOT-2025-345",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 70286.08,
+      "driver_or_awb_ref": "AWB-184126"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0076",
+    "transfer_date": "2023-06-07",
+    "dispatch_date": "2023-06-08 00:00:00",
+    "received_date": "2023/06/10",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-928105946280"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-302",
+      "batch_or_serial": "LOT-2023-231",
+      "uom": "SET",
+      "shipped_qty": 263,
+      "received_qty": 263,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 65864.5,
+      "driver_or_awb_ref": "AWB-574244"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0077",
+    "transfer_date": "08-24-2023",
+    "dispatch_date": "27-Aug-2023",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-904988643404"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-303",
+      "batch_or_serial": "LOT-2023-258",
+      "uom": "NOS",
+      "shipped_qty": 196,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 77737.76,
+      "driver_or_awb_ref": "AWB-288190"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0078",
+    "transfer_date": "2023/08/05",
+    "dispatch_date": "07-Aug-2023",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-651623152698"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-024",
+      "batch_or_serial": "LOT-2023-467",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 39728.68,
+      "driver_or_awb_ref": "AWB-227617"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0079",
+    "transfer_date": "11-Jun-2024",
+    "dispatch_date": "13/06/2024",
+    "received_date": null,
+    "transfer_status": "In Transit ",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-268435923311"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-202",
+      "batch_or_serial": "LOT-2024-252",
+      "uom": "NOS",
+      "shipped_qty": 155,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 22540.05,
+      "driver_or_awb_ref": "AWB-711603"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0080",
+    "transfer_date": "2025-07-13",
+    "dispatch_date": "2025-07-15",
+    "received_date": "27/07/2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-690757185878"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-303",
+      "batch_or_serial": "LOT-2025-975",
+      "uom": "NOS",
+      "shipped_qty": 112,
+      "received_qty": 112,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 51583.93,
+      "driver_or_awb_ref": "AWB-919460"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0081",
+    "transfer_date": "2025/01/02",
+    "dispatch_date": "03-Jan-2025",
+    "received_date": null,
+    "transfer_status": "IN TRANSIT",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2025-703",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 6845.57,
+      "driver_or_awb_ref": "AWB-649230"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0082",
+    "transfer_date": "2023/12/05",
+    "dispatch_date": "2023-12-06",
+    "received_date": "15-Dec-2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-650211663000"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2023-117",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 15546.5,
+      "driver_or_awb_ref": "AWB-516091"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0083",
+    "transfer_date": "2024-06-20 00:00:00",
+    "dispatch_date": "22-Jun-2024",
+    "received_date": "2024-06-29",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-014",
+      "batch_or_serial": "LOT-2024-802",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 65655.93,
+      "driver_or_awb_ref": "AWB-120273"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0084",
+    "transfer_date": "2023/02/20",
+    "dispatch_date": "23/02/2023",
+    "received_date": "01/03/2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-029",
+      "batch_or_serial": "LOT-2023-892",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 11711.23,
+      "driver_or_awb_ref": "AWB-696429"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0085",
+    "transfer_date": "2024-01-01",
+    "dispatch_date": "2024/01/02",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-002",
+      "batch_or_serial": "LOT-2024-380",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": "₹76,803.71",
+      "driver_or_awb_ref": "AWB-583674"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0086",
+    "transfer_date": "18-Nov-2025",
+    "dispatch_date": "2025-11-20",
+    "received_date": "30/11/2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-024",
+      "batch_or_serial": "LOT-2025-766",
+      "uom": "NOS",
+      "shipped_qty": 2,
+      "received_qty": 2,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 57506.91,
+      "driver_or_awb_ref": "AWB-704817"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0087",
+    "transfer_date": "2023/08/01",
+    "dispatch_date": "2023-08-02",
+    "received_date": "13-Aug-2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-010",
+      "batch_or_serial": "LOT-2023-216",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 1,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 74716.26,
+      "driver_or_awb_ref": "AWB-672444"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0088",
+    "transfer_date": "2024-08-23",
+    "dispatch_date": "2024-08-25 00:00:00",
+    "received_date": "2024-08-30",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-182591038651"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-009",
+      "batch_or_serial": "LOT-2024-860",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 23100.05,
+      "driver_or_awb_ref": "AWB-126585"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0089",
+    "transfer_date": "2024-11-06",
+    "dispatch_date": "2024-11-07",
+    "received_date": "2024/11/15",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "-"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2024-305",
+      "uom": "NOS",
+      "shipped_qty": 5,
+      "received_qty": 5,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 48332.92,
+      "driver_or_awb_ref": "AWB-176940"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0090",
+    "transfer_date": "23-Apr-2025",
+    "dispatch_date": "2025-04-25 00:00:00",
+    "received_date": "2025-04-29",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-281950957325"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-026",
+      "batch_or_serial": "LOT-2025-215",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 1
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 56299.19,
+      "driver_or_awb_ref": "AWB-415801"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0091",
+    "transfer_date": "2023-11-16 00:00:00",
+    "dispatch_date": "2023/11/18",
+    "received_date": "20/11/2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-885725316235"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-004",
+      "batch_or_serial": "LOT-2023-796",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 14984.94,
+      "driver_or_awb_ref": "AWB-592890"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0092",
+    "transfer_date": "2023-07-13",
+    "dispatch_date": "2023-07-16",
+    "received_date": "2023-07-23 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": ""
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-011",
+      "batch_or_serial": "LOT-2023-289",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 15,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 76247.43,
+      "driver_or_awb_ref": "AWB-978286"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0093",
+    "transfer_date": "2024-09-25",
+    "dispatch_date": "27-Sep-2024",
+    "received_date": "2024-10-04",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-649508696005"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-502",
+      "batch_or_serial": "LOT-2024-384",
+      "uom": "SET",
+      "shipped_qty": 76,
+      "received_qty": 76,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 75705.77,
+      "driver_or_awb_ref": "AWB-110249"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0094",
+    "transfer_date": "2024-09-26",
+    "dispatch_date": "28/09/2024",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2024-416",
+      "uom": "NOS",
+      "shipped_qty": 5,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 66480.67,
+      "driver_or_awb_ref": "AWB-191662"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0095",
+    "transfer_date": "17-Oct-2023",
+    "dispatch_date": "2023/10/18",
+    "received_date": "2023/10/28",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-868451984573"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-003",
+      "batch_or_serial": "LOT-2023-818",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 7084.25,
+      "driver_or_awb_ref": "AWB-673710"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0096",
+    "transfer_date": "2023-05-22",
+    "dispatch_date": "2023-05-25",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-010",
+      "batch_or_serial": "LOT-2023-551",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 16706.29,
+      "driver_or_awb_ref": "AWB-118917"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0097",
+    "transfer_date": "2025-10-24",
+    "dispatch_date": "2025-10-25",
+    "received_date": "02-Nov-2025",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "NULL"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-302",
+      "batch_or_serial": "LOT-2025-792",
+      "uom": "SET",
+      "shipped_qty": 296,
+      "received_qty": 294,
+      "damaged_in_transit_qty": 2
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 79034.71,
+      "driver_or_awb_ref": "AWB-914969"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0098",
+    "transfer_date": "2023-05-07",
+    "dispatch_date": "2023-05-08",
+    "received_date": "18-May-2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-576775212012"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-502",
+      "batch_or_serial": "LOT-2023-768",
+      "uom": "SET",
+      "shipped_qty": 69,
+      "received_qty": 69,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": "₹66,150.62",
+      "driver_or_awb_ref": "AWB-746052"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0099",
+    "transfer_date": "2023-07-10",
+    "dispatch_date": "2023-07-12",
+    "received_date": "2023/07/19",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-466726578520"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-013",
+      "batch_or_serial": "LOT-2023-116",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 77315.18,
+      "driver_or_awb_ref": "AWB-914896"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0100",
+    "transfer_date": "2024-07-10",
+    "dispatch_date": "12-Jul-2024",
+    "received_date": "07-15-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-017",
+      "batch_or_serial": "LOT-2024-124",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 75984.77,
+      "driver_or_awb_ref": "AWB-814979"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0101",
+    "transfer_date": "19/10/2025",
+    "dispatch_date": "20/10/2025",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-014",
+      "batch_or_serial": "LOT-2025-756",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 24139.7,
+      "driver_or_awb_ref": "AWB-130584"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0102",
+    "transfer_date": "2025-10-19",
+    "dispatch_date": "2025-10-21 00:00:00",
+    "received_date": "24-Oct-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-401501472316"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-301",
+      "batch_or_serial": "LOT-2025-761",
+      "uom": "SET",
+      "shipped_qty": 60,
+      "received_qty": 60,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 17764.37,
+      "driver_or_awb_ref": "AWB-936853"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0103",
+    "transfer_date": "2023-10-02",
+    "dispatch_date": "2023-10-04",
+    "received_date": "15/10/2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-884837654388"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-701",
+      "batch_or_serial": "LOT-2023-300",
+      "uom": "LOT",
+      "shipped_qty": 102,
+      "received_qty": 102,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 56858.02,
+      "driver_or_awb_ref": "AWB-630708"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0104",
+    "transfer_date": "2025-12-23",
+    "dispatch_date": "26/12/2025",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-930012158831"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-008",
+      "batch_or_serial": "LOT-2025-932",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 60894.13,
+      "driver_or_awb_ref": "AWB-737366"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0105",
+    "transfer_date": "2023/06/19",
+    "dispatch_date": "22/06/2023",
+    "received_date": "04/07/2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-004",
+      "batch_or_serial": "LOT-2023-483",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 1,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 8695.7,
+      "driver_or_awb_ref": "AWB-999534"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0106",
+    "transfer_date": "07-Jul-2023",
+    "dispatch_date": "2023-07-08",
+    "received_date": "2023-07-11",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2023-980",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 52458.64,
+      "driver_or_awb_ref": "AWB-689136"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0107",
+    "transfer_date": "02-12-2025",
+    "dispatch_date": "2025-02-15",
+    "received_date": "2025-02-25",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-138307042918"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-014",
+      "batch_or_serial": "LOT-2025-333",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 83359.58,
+      "driver_or_awb_ref": "AWB-511322"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0108",
+    "transfer_date": "16/01/2024",
+    "dispatch_date": "2024-01-17",
+    "received_date": "21/01/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-303",
+      "batch_or_serial": "LOT-2024-706",
+      "uom": "NOS",
+      "shipped_qty": 242,
+      "received_qty": 242,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 65697.99,
+      "driver_or_awb_ref": "AWB-813196"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0109",
+    "transfer_date": "2024/10/02",
+    "dispatch_date": "2024-10-03",
+    "received_date": "2024-10-06",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-190057443147"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-502",
+      "batch_or_serial": "LOT-2024-882",
+      "uom": "SET",
+      "shipped_qty": 221,
+      "received_qty": 221,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 49923.17,
+      "driver_or_awb_ref": "AWB-287820"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0110",
+    "transfer_date": "26/03/2023",
+    "dispatch_date": "27/03/2023",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-192168582692"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-601",
+      "batch_or_serial": "LOT-2023-493",
+      "uom": "SET",
+      "shipped_qty": 195,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 15690.0,
+      "driver_or_awb_ref": "AWB-794356"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0111",
+    "transfer_date": "09/09/2023",
+    "dispatch_date": "2023-09-10",
+    "received_date": null,
+    "transfer_status": "CANCELLED",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-574088719377"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-016",
+      "batch_or_serial": "LOT-2023-666",
+      "uom": "NOS",
+      "shipped_qty": 2,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 3515.65,
+      "driver_or_awb_ref": "AWB-732240"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0112",
+    "transfer_date": "2024-05-10",
+    "dispatch_date": "11/05/2024",
+    "received_date": "2024-05-14",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "-"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-023",
+      "batch_or_serial": "LOT-2024-123",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 2
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 17180.17,
+      "driver_or_awb_ref": "AWB-128043"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0113",
+    "transfer_date": "2023-01-03",
+    "dispatch_date": "2023-01-04",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-526423101467"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-015",
+      "batch_or_serial": "LOT-2023-260",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 8502.75,
+      "driver_or_awb_ref": "AWB-856798"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0114",
+    "transfer_date": "2023-03-22 00:00:00",
+    "dispatch_date": "2023-03-23",
+    "received_date": "2023-03-25",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-806367882899"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-303",
+      "batch_or_serial": "LOT-2023-118",
+      "uom": "NOS",
+      "shipped_qty": 273,
+      "received_qty": 273,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 20346.51,
+      "driver_or_awb_ref": "AWB-263726"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0115",
+    "transfer_date": "2023-10-03",
+    "dispatch_date": "2023-10-04",
+    "received_date": "2023-10-13",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-231475155688"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-202",
+      "batch_or_serial": "LOT-2023-218",
+      "uom": "NOS",
+      "shipped_qty": 147,
+      "received_qty": 147,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 35335.29,
+      "driver_or_awb_ref": "AWB-470253"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0116",
+    "transfer_date": "08-08-2025",
+    "dispatch_date": "2025-08-09",
+    "received_date": "2025-08-18",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-590731507712"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-019",
+      "batch_or_serial": "LOT-2025-321",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 67272.91,
+      "driver_or_awb_ref": "AWB-234660"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0117",
+    "transfer_date": "2025-11-06",
+    "dispatch_date": "2025-11-07",
+    "received_date": "2025-11-19",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2025-562",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 1
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 45125.44,
+      "driver_or_awb_ref": "AWB-862924"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0118",
+    "transfer_date": "2024-03-27",
+    "dispatch_date": "2024-03-28",
+    "received_date": "2024-03-30",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2024-119",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 83426.85,
+      "driver_or_awb_ref": "AWB-969494"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0119",
+    "transfer_date": "25-Apr-2025",
+    "dispatch_date": "2025-04-28",
+    "received_date": "09/05/2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-755430984341"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-601",
+      "batch_or_serial": "LOT-2025-866",
+      "uom": "SET",
+      "shipped_qty": 143,
+      "received_qty": 143,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 14752.87,
+      "driver_or_awb_ref": "AWB-822694"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0120",
+    "transfer_date": "20-Nov-2025",
+    "dispatch_date": "2025-11-22",
+    "received_date": "2025/11/26",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-276942303720"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2025-335",
+      "uom": "KG",
+      "shipped_qty": 188,
+      "received_qty": 188,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 75464.46,
+      "driver_or_awb_ref": "AWB-328995"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0121",
+    "transfer_date": "2023-05-28",
+    "dispatch_date": "2023-05-31",
+    "received_date": "2023-06-03",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "NULL"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2023-739",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 27418.65,
+      "driver_or_awb_ref": "AWB-769311"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0122",
+    "transfer_date": "2025-09-04",
+    "dispatch_date": "07/09/2025",
+    "received_date": "09-12-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-028",
+      "batch_or_serial": "LOT-2025-963",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 65164.65,
+      "driver_or_awb_ref": "AWB-799423"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0123",
+    "transfer_date": "2023-09-16",
+    "dispatch_date": "2023-09-18",
+    "received_date": "2023-09-25",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-229120574647"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-007",
+      "batch_or_serial": "LOT-2023-617",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 1,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 4456.38,
+      "driver_or_awb_ref": "AWB-745922"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0124",
+    "transfer_date": "11/05/2024",
+    "dispatch_date": "14-May-2024",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2024-372",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 44048.17,
+      "driver_or_awb_ref": "AWB-738983"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0125",
+    "transfer_date": "12-26-2024",
+    "dispatch_date": "12-29-2024",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-228315250237"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-302",
+      "batch_or_serial": "LOT-2024-549",
+      "uom": "SET",
+      "shipped_qty": 140,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 38148.4,
+      "driver_or_awb_ref": "AWB-541166"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0126",
+    "transfer_date": "02-Aug-2025",
+    "dispatch_date": "2025-08-04",
+    "received_date": "2025-08-10",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-198522062896"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-007",
+      "batch_or_serial": "LOT-2025-147",
+      "uom": "NOS",
+      "shipped_qty": 13,
+      "received_qty": 13,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 62912.74,
+      "driver_or_awb_ref": "AWB-293687"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0127",
+    "transfer_date": "2024/05/05",
+    "dispatch_date": "2024/05/07",
+    "received_date": "2024-05-18",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-031",
+      "batch_or_serial": "LOT-2024-318",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 71904.12,
+      "driver_or_awb_ref": "AWB-395716"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0128",
+    "transfer_date": "15/09/2023",
+    "dispatch_date": "2023-09-18",
+    "received_date": "2023-09-23",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2023-633",
+      "uom": "NOS",
+      "shipped_qty": 13,
+      "received_qty": 13,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 69542.03,
+      "driver_or_awb_ref": "AWB-352992"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0129",
+    "transfer_date": "09-25-2024",
+    "dispatch_date": "2024-09-26",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-722433729224"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-402",
+      "batch_or_serial": "LOT-2024-449",
+      "uom": "NOS",
+      "shipped_qty": 234,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 72885.72,
+      "driver_or_awb_ref": "AWB-595016"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0130",
+    "transfer_date": "19-Sep-2023",
+    "dispatch_date": "2023-09-20",
+    "received_date": "09-25-2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-223504388533"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2023-510",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": "₹73,943.68",
+      "driver_or_awb_ref": "AWB-266612"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0131",
+    "transfer_date": "05-23-2024",
+    "dispatch_date": "26/05/2024",
+    "received_date": "2024-05-31",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-992256564091"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-601",
+      "batch_or_serial": "LOT-2024-427",
+      "uom": "SET",
+      "shipped_qty": 210,
+      "received_qty": 210,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 62792.19,
+      "driver_or_awb_ref": "AWB-300085"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0132",
+    "transfer_date": "09-03-2024",
+    "dispatch_date": "05/09/2024",
+    "received_date": "14/09/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2024-697",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 27917.81,
+      "driver_or_awb_ref": "AWB-935902"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0133",
+    "transfer_date": "22/05/2024",
+    "dispatch_date": "25/05/2024",
+    "received_date": "02/06/2024",
+    "transfer_status": "  Received  ",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-795645832320"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-016",
+      "batch_or_serial": "LOT-2024-446",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 35749.52,
+      "driver_or_awb_ref": "AWB-478718"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0134",
+    "transfer_date": "2024-09-14",
+    "dispatch_date": "2024-09-17",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-568071755482"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-012",
+      "batch_or_serial": "LOT-2024-570",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 47593.16,
+      "driver_or_awb_ref": "AWB-712670"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0135",
+    "transfer_date": "07-09-2024",
+    "dispatch_date": "2024-07-12",
+    "received_date": "2024-07-17",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-024",
+      "batch_or_serial": "LOT-2024-856",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 83401.03,
+      "driver_or_awb_ref": "AWB-551531"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0136",
+    "transfer_date": "2024-05-19",
+    "dispatch_date": "2024-05-22",
+    "received_date": "2024-05-26",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-484049934111"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-022",
+      "batch_or_serial": "LOT-2024-285",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 73940.21,
+      "driver_or_awb_ref": "AWB-217204"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0137",
+    "transfer_date": "2025-08-18",
+    "dispatch_date": "2025-08-19",
+    "received_date": "31/08/2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-010",
+      "batch_or_serial": "LOT-2025-135",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 14,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 74231.31,
+      "driver_or_awb_ref": "AWB-678545"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0138",
+    "transfer_date": "2024-12-03",
+    "dispatch_date": "05/12/2024",
+    "received_date": "2024-12-13",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "N/A"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-019",
+      "batch_or_serial": "LOT-2024-380",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 46784.06,
+      "driver_or_awb_ref": "AWB-166313"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0139",
+    "transfer_date": "2023-10-12",
+    "dispatch_date": "2023-10-13 00:00:00",
+    "received_date": "2023-10-18",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-796273146269"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-019",
+      "batch_or_serial": "LOT-2023-180",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 82247.88,
+      "driver_or_awb_ref": "AWB-137549"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0140",
+    "transfer_date": "01-26-2024",
+    "dispatch_date": "2024/01/28",
+    "received_date": "02-09-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-545082988334"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-029",
+      "batch_or_serial": "LOT-2024-479",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 1,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 41525.82,
+      "driver_or_awb_ref": "AWB-906373"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0141",
+    "transfer_date": "2025/06/21",
+    "dispatch_date": "2025-06-24",
+    "received_date": "29-Jun-2025",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-750390067093"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-008",
+      "batch_or_serial": "LOT-2025-195",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 1
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 78339.88,
+      "driver_or_awb_ref": "AWB-982754"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0142",
+    "transfer_date": "2025/04/22",
+    "dispatch_date": "04-23-2025",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-007",
+      "batch_or_serial": "LOT-2025-479",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 36945.21,
+      "driver_or_awb_ref": "AWB-554225"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0143",
+    "transfer_date": "10-07-2025",
+    "dispatch_date": "10-09-2025",
+    "received_date": "2025-10-12 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-019",
+      "batch_or_serial": "LOT-2025-408",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 37497.92,
+      "driver_or_awb_ref": "AWB-329121"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0144",
+    "transfer_date": "2025-03-27",
+    "dispatch_date": "29-Mar-2025",
+    "received_date": "2025-04-08",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-361527165627"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-027",
+      "batch_or_serial": "LOT-2025-359",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 2
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 7804.68,
+      "driver_or_awb_ref": "AWB-258944"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0145",
+    "transfer_date": "25/04/2024",
+    "dispatch_date": "28/04/2024",
+    "received_date": "2024-04-30",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-013",
+      "batch_or_serial": "LOT-2024-869",
+      "uom": "NOS",
+      "shipped_qty": 1,
+      "received_qty": 1,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 57292.75,
+      "driver_or_awb_ref": "AWB-607079"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0146",
+    "transfer_date": "20/05/2023",
+    "dispatch_date": "2023/05/21",
+    "received_date": "2023/05/27",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-002",
+      "batch_or_serial": "LOT-2023-488",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 8,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 39876.85,
+      "driver_or_awb_ref": "AWB-355092"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0147",
+    "transfer_date": "2025-09-03",
+    "dispatch_date": "2025-09-06",
+    "received_date": "2025/09/16",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-641092763329"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2025-150",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 33542.97,
+      "driver_or_awb_ref": "AWB-944730"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0148",
+    "transfer_date": "2023-10-06 00:00:00",
+    "dispatch_date": "2023/10/08",
+    "received_date": "2023-10-16",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-868848373467"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2023-304",
+      "uom": "KG",
+      "shipped_qty": 159,
+      "received_qty": 159,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 75117.62,
+      "driver_or_awb_ref": "AWB-165601"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0149",
+    "transfer_date": "25/06/2024",
+    "dispatch_date": "2024-06-26",
+    "received_date": "03-Jul-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-031",
+      "batch_or_serial": "LOT-2024-369",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 15,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 25724.37,
+      "driver_or_awb_ref": "AWB-146284"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0150",
+    "transfer_date": "2025-03-09",
+    "dispatch_date": "2025-03-11",
+    "received_date": "2025-03-17",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-785343286285"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2025-790",
+      "uom": "NOS",
+      "shipped_qty": 13,
+      "received_qty": 13,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": "₹6,329.23",
+      "driver_or_awb_ref": "AWB-830913"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0151",
+    "transfer_date": "26/12/2024",
+    "dispatch_date": "12-27-2024",
+    "received_date": "2024/12/31",
+    "transfer_status": "received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-011",
+      "batch_or_serial": "LOT-2024-751",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 8,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 82643.6,
+      "driver_or_awb_ref": "AWB-216715"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0152",
+    "transfer_date": "2025-11-25",
+    "dispatch_date": "2025/11/27",
+    "received_date": "2025-12-07",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-795360762103"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2025-353",
+      "uom": "KG",
+      "shipped_qty": 68,
+      "received_qty": 68,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 26034.98,
+      "driver_or_awb_ref": "AWB-289466"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0153",
+    "transfer_date": "12-23-2024",
+    "dispatch_date": "2024-12-26",
+    "received_date": "12-28-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-677197630252"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-027",
+      "batch_or_serial": "LOT-2024-769",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 15,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 11234.8,
+      "driver_or_awb_ref": "AWB-470446"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0154",
+    "transfer_date": "22/06/2024",
+    "dispatch_date": "2024-06-23",
+    "received_date": "2024-06-29",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-358655502629"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2024-699",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 14,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 58168.9,
+      "driver_or_awb_ref": "AWB-670922"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0155",
+    "transfer_date": "07-25-2023",
+    "dispatch_date": "07-27-2023",
+    "received_date": "30/07/2023",
+    "transfer_status": "received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-874892095335"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-601",
+      "batch_or_serial": "LOT-2023-764",
+      "uom": "SET",
+      "shipped_qty": 84,
+      "received_qty": 84,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 9400.07,
+      "driver_or_awb_ref": "AWB-438084"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0156",
+    "transfer_date": "2025-05-23",
+    "dispatch_date": "24/05/2025",
+    "received_date": "06-05-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-210312687863"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-008",
+      "batch_or_serial": "LOT-2025-547",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 72221.68,
+      "driver_or_awb_ref": "AWB-816858"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0157",
+    "transfer_date": "2023-05-08",
+    "dispatch_date": "2023-05-10",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-028",
+      "batch_or_serial": "LOT-2023-172",
+      "uom": "NOS",
+      "shipped_qty": 2,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 44816.7,
+      "driver_or_awb_ref": "AWB-930101"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0158",
+    "transfer_date": "2023-07-27",
+    "dispatch_date": "2023-07-29",
+    "received_date": "2023/08/01",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "-"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-201",
+      "batch_or_serial": "LOT-2023-759",
+      "uom": "NOS",
+      "shipped_qty": 209,
+      "received_qty": 209,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 54298.22,
+      "driver_or_awb_ref": "AWB-546535"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0159",
+    "transfer_date": "2023-04-22",
+    "dispatch_date": "25/04/2023",
+    "received_date": "05-07-2023",
+    "transfer_status": " Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2023-724",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 41456.06,
+      "driver_or_awb_ref": "AWB-732364"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0160",
+    "transfer_date": "2024-01-25",
+    "dispatch_date": "01-28-2024",
+    "received_date": "2024-02-08",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-666517712835"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-102",
+      "batch_or_serial": "LOT-2024-652",
+      "uom": "KG",
+      "shipped_qty": 253,
+      "received_qty": 253,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 27707.27,
+      "driver_or_awb_ref": "AWB-788477"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0161",
+    "transfer_date": "04-Apr-2025",
+    "dispatch_date": "07/04/2025",
+    "received_date": "04-17-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-023",
+      "batch_or_serial": "LOT-2025-548",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 8,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": "₹21,316.74",
+      "driver_or_awb_ref": "AWB-445723"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0162",
+    "transfer_date": "2025/03/09",
+    "dispatch_date": "12/03/2025",
+    "received_date": "22/03/2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-011",
+      "batch_or_serial": "LOT-2025-275",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 39727.59,
+      "driver_or_awb_ref": "AWB-881138"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0163",
+    "transfer_date": "2023-06-13",
+    "dispatch_date": "2023-06-16",
+    "received_date": "2023-06-28",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": ""
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-004",
+      "batch_or_serial": "LOT-2023-818",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": "₹81,114.42",
+      "driver_or_awb_ref": "AWB-481977"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0164",
+    "transfer_date": "09/03/2025",
+    "dispatch_date": "12/03/2025",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-958992031534"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-014",
+      "batch_or_serial": "LOT-2025-310",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 6171.73,
+      "driver_or_awb_ref": "AWB-946315"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0165",
+    "transfer_date": "10/01/2025",
+    "dispatch_date": "2025-01-12",
+    "received_date": "01-10-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-414478238145"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2025-187",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": "₹74,136.31",
+      "driver_or_awb_ref": "AWB-203845"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0166",
+    "transfer_date": "2025-05-06",
+    "dispatch_date": "2025/05/07",
+    "received_date": "2025-05-09",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2025-652",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 3611.29,
+      "driver_or_awb_ref": "AWB-752609"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0167",
+    "transfer_date": "2023-06-06",
+    "dispatch_date": "08/06/2023",
+    "received_date": "2023-06-20 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-770017625455"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-301",
+      "batch_or_serial": "LOT-2023-227",
+      "uom": "SET",
+      "shipped_qty": 294,
+      "received_qty": 294,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 81914.54,
+      "driver_or_awb_ref": "AWB-618278"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0168",
+    "transfer_date": "2024-07-13",
+    "dispatch_date": "14-Jul-2024",
+    "received_date": "2024-07-17",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-022",
+      "batch_or_serial": "LOT-2024-997",
+      "uom": "NOS",
+      "shipped_qty": 2,
+      "received_qty": 2,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 76840.73,
+      "driver_or_awb_ref": "AWB-371257"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0169",
+    "transfer_date": "2023-09-21",
+    "dispatch_date": "2023-09-24",
+    "received_date": "27/09/2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-711876663627"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-022",
+      "batch_or_serial": "LOT-2023-850",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 12671.28,
+      "driver_or_awb_ref": "AWB-622326"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0170",
+    "transfer_date": "2024-06-26",
+    "dispatch_date": "2024-06-28",
+    "received_date": "2024-07-07",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-026",
+      "batch_or_serial": "LOT-2024-182",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 8,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 68820.43,
+      "driver_or_awb_ref": "AWB-358207"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0171",
+    "transfer_date": "2025/08/25",
+    "dispatch_date": "26/08/2025",
+    "received_date": "2025/08/30",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2025-651",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 42163.36,
+      "driver_or_awb_ref": "AWB-374708"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0172",
+    "transfer_date": "2024-11-21",
+    "dispatch_date": "2024-11-24",
+    "received_date": "01/12/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-015",
+      "batch_or_serial": "LOT-2024-103",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 27096.85,
+      "driver_or_awb_ref": "AWB-633806"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0173",
+    "transfer_date": "04-19-2023",
+    "dispatch_date": "2023/04/22",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-364704090413"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2023-474",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 72436.54,
+      "driver_or_awb_ref": "AWB-661982"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0174",
+    "transfer_date": "2023-06-09",
+    "dispatch_date": "2023-06-10",
+    "received_date": "2023/06/14",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-162161297110"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-007",
+      "batch_or_serial": "LOT-2023-533",
+      "uom": "NOS",
+      "shipped_qty": 5,
+      "received_qty": 5,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 43501.26,
+      "driver_or_awb_ref": "AWB-525156"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0175",
+    "transfer_date": "2023-05-14",
+    "dispatch_date": "2023-05-15",
+    "received_date": "2023-05-26",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-887373316615"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-031",
+      "batch_or_serial": "LOT-2023-392",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 14,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 22664.16,
+      "driver_or_awb_ref": "AWB-537992"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0176",
+    "transfer_date": "2025-10-04",
+    "dispatch_date": "2025-10-07",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-446486082862"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-028",
+      "batch_or_serial": "LOT-2025-388",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 4604.18,
+      "driver_or_awb_ref": "AWB-292179"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0177",
+    "transfer_date": "03/01/2024",
+    "dispatch_date": "2024-01-04",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-002",
+      "batch_or_serial": "LOT-2024-989",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 79042.55,
+      "driver_or_awb_ref": "AWB-379032"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0178",
+    "transfer_date": "2024-08-07",
+    "dispatch_date": "08-08-2024",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-146848286285"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2024-177",
+      "uom": "KG",
+      "shipped_qty": 155,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 48745.55,
+      "driver_or_awb_ref": "AWB-194241"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0179",
+    "transfer_date": "27/08/2025",
+    "dispatch_date": "28-Aug-2025",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-193916302628"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2025-171",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": "₹54,004.56",
+      "driver_or_awb_ref": "AWB-629693"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0180",
+    "transfer_date": "03/05/2025",
+    "dispatch_date": "2025/05/04",
+    "received_date": "2025-05-12",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-170898729705"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-017",
+      "batch_or_serial": "LOT-2025-681",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 36893.05,
+      "driver_or_awb_ref": "AWB-324624"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0181",
+    "transfer_date": "10/08/2023",
+    "dispatch_date": "11-Aug-2023",
+    "received_date": "17/08/2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-013",
+      "batch_or_serial": "LOT-2023-590",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 36443.21,
+      "driver_or_awb_ref": "AWB-545866"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0182",
+    "transfer_date": "2023-04-22 00:00:00",
+    "dispatch_date": "2023-04-23",
+    "received_date": "2023-04-25 00:00:00",
+    "transfer_status": "RECEIVED",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2023-811",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 45548.7,
+      "driver_or_awb_ref": "AWB-953876"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0183",
+    "transfer_date": "27-Jul-2025",
+    "dispatch_date": "30-Jul-2025",
+    "received_date": "2025-08-02",
+    "transfer_status": "Received ",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-577275325317"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-010",
+      "batch_or_serial": "LOT-2025-891",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 10789.06,
+      "driver_or_awb_ref": "AWB-715863"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0184",
+    "transfer_date": "2024-05-15",
+    "dispatch_date": "2024-05-16 00:00:00",
+    "received_date": "2024-05-20",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-995767406669"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-010",
+      "batch_or_serial": "LOT-2024-223",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": "₹77,176.49",
+      "driver_or_awb_ref": "AWB-902743"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0185",
+    "transfer_date": "2024-04-03",
+    "dispatch_date": "2024/04/05",
+    "received_date": "2024/04/11",
+    "transfer_status": "Received ",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-471389339310"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-013",
+      "batch_or_serial": "LOT-2024-944",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 23019.52,
+      "driver_or_awb_ref": "AWB-379734"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0186",
+    "transfer_date": "2025-07-20",
+    "dispatch_date": "2025/07/23",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-237471761010"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-502",
+      "batch_or_serial": "LOT-2025-526",
+      "uom": "SET",
+      "shipped_qty": 27,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 77243.75,
+      "driver_or_awb_ref": "AWB-127438"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0187",
+    "transfer_date": "03-12-2024",
+    "dispatch_date": "15-Mar-2024",
+    "received_date": "2024-03-21",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": ""
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-025",
+      "batch_or_serial": "LOT-2024-512",
+      "uom": "NOS",
+      "shipped_qty": 13,
+      "received_qty": 13,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 55339.85,
+      "driver_or_awb_ref": "AWB-428581"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0188",
+    "transfer_date": "2023-04-03",
+    "dispatch_date": "2023-04-06 00:00:00",
+    "received_date": "11/04/2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-023",
+      "batch_or_serial": "LOT-2023-426",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 80835.01,
+      "driver_or_awb_ref": "AWB-263100"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0189",
+    "transfer_date": "2025-02-10",
+    "dispatch_date": "2025-02-11",
+    "received_date": "2025-02-19 00:00:00",
+    "transfer_status": "RECEIVED",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2025-486",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 6,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 65699.07,
+      "driver_or_awb_ref": "AWB-857862"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0190",
+    "transfer_date": "2025-08-25",
+    "dispatch_date": "26/08/2025",
+    "received_date": null,
+    "transfer_status": "  In Transit  ",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-467043535021"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2025-122",
+      "uom": "KG",
+      "shipped_qty": 168,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 70025.71,
+      "driver_or_awb_ref": "AWB-467350"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0191",
+    "transfer_date": "2024-12-06",
+    "dispatch_date": "07/12/2024",
+    "received_date": "13/12/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-908320027046"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-026",
+      "batch_or_serial": "LOT-2024-340",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 67570.33,
+      "driver_or_awb_ref": "AWB-887365"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0192",
+    "transfer_date": "2025-02-08",
+    "dispatch_date": "2025-02-10",
+    "received_date": "13-Feb-2025",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2025-767",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 8,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": "₹4,195.53",
+      "driver_or_awb_ref": "AWB-514761"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0193",
+    "transfer_date": "2025/06/20",
+    "dispatch_date": "2025-06-21",
+    "received_date": null,
+    "transfer_status": "in transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-021",
+      "batch_or_serial": "LOT-2025-404",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 53572.53,
+      "driver_or_awb_ref": "AWB-379923"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0194",
+    "transfer_date": "2024-06-19",
+    "dispatch_date": "20/06/2024",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-296758104807"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2024-975",
+      "uom": "KG",
+      "shipped_qty": 182,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 16547.26,
+      "driver_or_awb_ref": "AWB-923103"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0195",
+    "transfer_date": "2024-07-17 00:00:00",
+    "dispatch_date": "2024-07-19",
+    "received_date": "2024-07-29",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-831278480228"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-027",
+      "batch_or_serial": "LOT-2024-874",
+      "uom": "NOS",
+      "shipped_qty": 5,
+      "received_qty": 5,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 22752.54,
+      "driver_or_awb_ref": "AWB-270737"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0196",
+    "transfer_date": "01-18-2025",
+    "dispatch_date": "2025-01-19",
+    "received_date": "2025-01-24",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "NULL"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-102",
+      "batch_or_serial": "LOT-2025-908",
+      "uom": "KG",
+      "shipped_qty": 77,
+      "received_qty": 77,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 5177.91,
+      "driver_or_awb_ref": "AWB-759774"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0197",
+    "transfer_date": "27/03/2023",
+    "dispatch_date": "2023-03-28",
+    "received_date": "2023-03-31",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-714855005261"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-402",
+      "batch_or_serial": "LOT-2023-557",
+      "uom": "NOS",
+      "shipped_qty": 266,
+      "received_qty": 266,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 35415.45,
+      "driver_or_awb_ref": "AWB-310432"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0198",
+    "transfer_date": "2024-02-11",
+    "dispatch_date": "14/02/2024",
+    "received_date": "22/02/2024",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-011",
+      "batch_or_serial": "LOT-2024-769",
+      "uom": "NOS",
+      "shipped_qty": 6,
+      "received_qty": 5,
+      "damaged_in_transit_qty": 1
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 83439.21,
+      "driver_or_awb_ref": "AWB-561726"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0199",
+    "transfer_date": "11-13-2023",
+    "dispatch_date": "2023-11-15",
+    "received_date": null,
+    "transfer_status": "cancelled",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-012",
+      "batch_or_serial": "LOT-2023-432",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 72344.7,
+      "driver_or_awb_ref": "AWB-798977"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0200",
+    "transfer_date": "2023-04-24",
+    "dispatch_date": "04-26-2023",
+    "received_date": "2023-05-03",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": ""
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-701",
+      "batch_or_serial": "LOT-2023-891",
+      "uom": "LOT",
+      "shipped_qty": 283,
+      "received_qty": 283,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 57977.2,
+      "driver_or_awb_ref": "AWB-279175"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0201",
+    "transfer_date": "2024-11-12",
+    "dispatch_date": "15/11/2024",
+    "received_date": "2024-11-22",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-892669693468"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-029",
+      "batch_or_serial": "LOT-2024-788",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 20884.13,
+      "driver_or_awb_ref": "AWB-106798"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0202",
+    "transfer_date": "2023-03-21 00:00:00",
+    "dispatch_date": "23/03/2023",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "N/A"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-031",
+      "batch_or_serial": "LOT-2023-307",
+      "uom": "NOS",
+      "shipped_qty": 2,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 14846.03,
+      "driver_or_awb_ref": "AWB-288302"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0203",
+    "transfer_date": "2024-07-06",
+    "dispatch_date": "2024-07-07",
+    "received_date": "2024/07/14",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2024-851",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 43181.61,
+      "driver_or_awb_ref": "AWB-112557"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0204",
+    "transfer_date": "2023-11-16",
+    "dispatch_date": "11-19-2023",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-761702305345"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-303",
+      "batch_or_serial": "LOT-2023-145",
+      "uom": "NOS",
+      "shipped_qty": 55,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 45166.47,
+      "driver_or_awb_ref": "AWB-632439"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0205",
+    "transfer_date": "10/01/2024",
+    "dispatch_date": "12/01/2024",
+    "received_date": "2024-01-16",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "NULL"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-402",
+      "batch_or_serial": "LOT-2024-998",
+      "uom": "NOS",
+      "shipped_qty": 133,
+      "received_qty": 133,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": "₹81,301.77",
+      "driver_or_awb_ref": "AWB-704396"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0206",
+    "transfer_date": "03-02-2024",
+    "dispatch_date": "2024-03-04",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-945674944832"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-201",
+      "batch_or_serial": "LOT-2024-168",
+      "uom": "NOS",
+      "shipped_qty": 144,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 40732.43,
+      "driver_or_awb_ref": "AWB-421990"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0207",
+    "transfer_date": "05-10-2025",
+    "dispatch_date": "12/05/2025",
+    "received_date": "2025-05-24",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-369424800178"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2025-588",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 63866.03,
+      "driver_or_awb_ref": "AWB-519425"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0208",
+    "transfer_date": "2025-05-09",
+    "dispatch_date": "2025-05-11",
+    "received_date": "2025-05-14",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2025-135",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 75666.75,
+      "driver_or_awb_ref": "AWB-633011"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0209",
+    "transfer_date": "04-24-2025",
+    "dispatch_date": "27/04/2025",
+    "received_date": "2025-04-30",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-530598894379"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-021",
+      "batch_or_serial": "LOT-2025-417",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 2
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 44347.02,
+      "driver_or_awb_ref": "AWB-511482"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0210",
+    "transfer_date": "2025-12-20",
+    "dispatch_date": "21-Dec-2025",
+    "received_date": "2025-12-31",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-799791392917"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-013",
+      "batch_or_serial": "LOT-2025-681",
+      "uom": "NOS",
+      "shipped_qty": 13,
+      "received_qty": 13,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 66249.17,
+      "driver_or_awb_ref": "AWB-203786"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0211",
+    "transfer_date": "2023-04-10 00:00:00",
+    "dispatch_date": "2023-04-11",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-907142437184"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2023-224",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 79865.31,
+      "driver_or_awb_ref": "AWB-938248"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0212",
+    "transfer_date": "2024-04-27",
+    "dispatch_date": "2024-04-30",
+    "received_date": "2024-05-07",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-637558785856"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-008",
+      "batch_or_serial": "LOT-2024-933",
+      "uom": "NOS",
+      "shipped_qty": 13,
+      "received_qty": 13,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 60979.89,
+      "driver_or_awb_ref": "AWB-345036"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0213",
+    "transfer_date": "03-22-2024",
+    "dispatch_date": "2024/03/25",
+    "received_date": "05-Apr-2024",
+    "transfer_status": "Received ",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-701686446039"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-025",
+      "batch_or_serial": "LOT-2024-136",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 36068.11,
+      "driver_or_awb_ref": "AWB-408337"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0214",
+    "transfer_date": "2024/03/08",
+    "dispatch_date": "2024-03-09",
+    "received_date": "03-14-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-375320252621"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2024-750",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": "₹72,601.49",
+      "driver_or_awb_ref": "AWB-733756"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0215",
+    "transfer_date": "2023-05-09",
+    "dispatch_date": "2023-05-10",
+    "received_date": "2023-05-22",
+    "transfer_status": "DISCREPANCY",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-571512802499"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-019",
+      "batch_or_serial": "LOT-2023-275",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 13,
+      "damaged_in_transit_qty": 2
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 11452.1,
+      "driver_or_awb_ref": "AWB-696498"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0216",
+    "transfer_date": "03-03-2024",
+    "dispatch_date": "2024-03-05",
+    "received_date": "2024-03-17",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-625455435117"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-401",
+      "batch_or_serial": "LOT-2024-652",
+      "uom": "NOS",
+      "shipped_qty": 49,
+      "received_qty": 49,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 55326.19,
+      "driver_or_awb_ref": "AWB-553331"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0217",
+    "transfer_date": "12-05-2023",
+    "dispatch_date": "2023-12-06",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-905110382080"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-201",
+      "batch_or_serial": "LOT-2023-191",
+      "uom": "NOS",
+      "shipped_qty": 275,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 28084.33,
+      "driver_or_awb_ref": "AWB-264135"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0218",
+    "transfer_date": "2023-08-22",
+    "dispatch_date": "2023-08-23",
+    "received_date": "31-Aug-2023",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "-"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-103",
+      "batch_or_serial": "LOT-2023-240",
+      "uom": "KG",
+      "shipped_qty": 251,
+      "received_qty": 249,
+      "damaged_in_transit_qty": 2
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 51874.49,
+      "driver_or_awb_ref": "AWB-500313"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0219",
+    "transfer_date": "2025-01-15",
+    "dispatch_date": "2025-01-16 00:00:00",
+    "received_date": "2025-01-26",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-010",
+      "batch_or_serial": "LOT-2025-742",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 15,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": "₹31,267.23",
+      "driver_or_awb_ref": "AWB-893675"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0220",
+    "transfer_date": "2023-09-10",
+    "dispatch_date": "09-11-2023",
+    "received_date": "2023-09-16",
+    "transfer_status": " Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-509368011306"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-029",
+      "batch_or_serial": "LOT-2023-372",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 72861.04,
+      "driver_or_awb_ref": "AWB-752845"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0221",
+    "transfer_date": "12/05/2024",
+    "dispatch_date": "2024-05-14",
+    "received_date": null,
+    "transfer_status": "Cancelled",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-018",
+      "batch_or_serial": "LOT-2024-582",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": "₹33,121.94",
+      "driver_or_awb_ref": "AWB-173257"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0222",
+    "transfer_date": "2023-04-22",
+    "dispatch_date": "2023-04-24",
+    "received_date": "06-May-2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-910269317823"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-004",
+      "batch_or_serial": "LOT-2023-328",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 13853.82,
+      "driver_or_awb_ref": "AWB-765093"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0223",
+    "transfer_date": "09-May-2025",
+    "dispatch_date": "10-May-2025",
+    "received_date": "2025-05-15",
+    "transfer_status": "Discrepancy",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-241018477475"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-008",
+      "batch_or_serial": "LOT-2025-832",
+      "uom": "NOS",
+      "shipped_qty": 5,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 2
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 22847.47,
+      "driver_or_awb_ref": "AWB-158396"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0224",
+    "transfer_date": "2025-11-13 00:00:00",
+    "dispatch_date": "2025-11-14",
+    "received_date": "2025-11-21",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-489495178725"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-701",
+      "batch_or_serial": "LOT-2025-412",
+      "uom": "LOT",
+      "shipped_qty": 130,
+      "received_qty": 130,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 51862.44,
+      "driver_or_awb_ref": "AWB-347746"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0225",
+    "transfer_date": "2023-02-09",
+    "dispatch_date": "2023-02-11",
+    "received_date": "2023-02-19 00:00:00",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-734743894044"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-501",
+      "batch_or_serial": "LOT-2023-607",
+      "uom": "KG",
+      "shipped_qty": 61,
+      "received_qty": 61,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": "₹83,021.32",
+      "driver_or_awb_ref": "AWB-635003"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0226",
+    "transfer_date": "01-07-2024",
+    "dispatch_date": "2024-01-10",
+    "received_date": "2024-01-18",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-126929219449"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-005",
+      "batch_or_serial": "LOT-2024-890",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 84729.84,
+      "driver_or_awb_ref": "AWB-250975"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0227",
+    "transfer_date": "2023-03-22 00:00:00",
+    "dispatch_date": "2023/03/23",
+    "received_date": "2023-03-30",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-533994614875"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-101",
+      "batch_or_serial": "LOT-2023-201",
+      "uom": "KG",
+      "shipped_qty": 48,
+      "received_qty": 48,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 13962.87,
+      "driver_or_awb_ref": "AWB-851153"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0228",
+    "transfer_date": "2024-09-03",
+    "dispatch_date": "2024-09-04",
+    "received_date": "13-Sep-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-296793066902"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-004",
+      "batch_or_serial": "LOT-2024-765",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 75744.96,
+      "driver_or_awb_ref": "AWB-328192"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0229",
+    "transfer_date": "2023-07-04",
+    "dispatch_date": "2023-07-07",
+    "received_date": "2023/07/17",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2023-719",
+      "uom": "NOS",
+      "shipped_qty": 14,
+      "received_qty": 14,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 61336.86,
+      "driver_or_awb_ref": "AWB-300360"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0230",
+    "transfer_date": "28/11/2025",
+    "dispatch_date": "29/11/2025",
+    "received_date": "2025-12-05",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-001",
+      "dest_warehouse_id": "WH-003",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-490985694019"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-102",
+      "batch_or_serial": "LOT-2025-659",
+      "uom": "KG",
+      "shipped_qty": 162,
+      "received_qty": 162,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Internal Shuttle",
+      "freight_cost_inr": 62816.25,
+      "driver_or_awb_ref": "AWB-667340"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0231",
+    "transfer_date": "14/11/2023",
+    "dispatch_date": "16/11/2023",
+    "received_date": "24/11/2023",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-014",
+      "batch_or_serial": "LOT-2023-682",
+      "uom": "NOS",
+      "shipped_qty": 15,
+      "received_qty": 15,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 19025.46,
+      "driver_or_awb_ref": "AWB-888569"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0232",
+    "transfer_date": "2024-06-24",
+    "dispatch_date": "2024-06-27 00:00:00",
+    "received_date": "2024-06-29",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-460130803659"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-025",
+      "batch_or_serial": "LOT-2024-804",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 81786.83,
+      "driver_or_awb_ref": "AWB-941646"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0233",
+    "transfer_date": "2024/03/04",
+    "dispatch_date": "03-05-2024",
+    "received_date": "07-Mar-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-011",
+      "transport_mode": "Express Air",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-020",
+      "batch_or_serial": "LOT-2024-119",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 9,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Air",
+      "freight_cost_inr": 30821.66,
+      "driver_or_awb_ref": "AWB-953930"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0234",
+    "transfer_date": "2024-02-11",
+    "dispatch_date": "2024-02-13",
+    "received_date": "2024/02/18",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-027",
+      "batch_or_serial": "LOT-2024-702",
+      "uom": "NOS",
+      "shipped_qty": 10,
+      "received_qty": 10,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 68663.11,
+      "driver_or_awb_ref": "AWB-413734"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0235",
+    "transfer_date": "2024-07-25",
+    "dispatch_date": "2024-07-26",
+    "received_date": "06-Aug-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-721646635412"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-032",
+      "batch_or_serial": "LOT-2024-289",
+      "uom": "NOS",
+      "shipped_qty": 12,
+      "received_qty": 12,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 40847.18,
+      "driver_or_awb_ref": "AWB-919159"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0236",
+    "transfer_date": "28-Feb-2023",
+    "dispatch_date": "2023-03-03",
+    "received_date": "2023/03/05",
+    "transfer_status": "Received ",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-013",
+      "batch_or_serial": "LOT-2023-212",
+      "uom": "NOS",
+      "shipped_qty": 8,
+      "received_qty": 8,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 70001.98,
+      "driver_or_awb_ref": "AWB-621381"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0237",
+    "transfer_date": "2024-03-28",
+    "dispatch_date": "2024-03-30",
+    "received_date": "04-09-2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-008",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-001",
+      "batch_or_serial": "LOT-2024-132",
+      "uom": "NOS",
+      "shipped_qty": 4,
+      "received_qty": 4,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "COSCO Logistics",
+      "freight_cost_inr": 63525.72,
+      "driver_or_awb_ref": "AWB-401181"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0238",
+    "transfer_date": "2024-11-28",
+    "dispatch_date": "2024-11-30",
+    "received_date": "2024-12-08",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-016",
+      "batch_or_serial": "LOT-2024-909",
+      "uom": "NOS",
+      "shipped_qty": 5,
+      "received_qty": 5,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 83515.82,
+      "driver_or_awb_ref": "AWB-937077"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0239",
+    "transfer_date": "2024-03-20",
+    "dispatch_date": "21-Mar-2024",
+    "received_date": null,
+    "transfer_status": "In Transit",
+    "route": {
+      "source_warehouse_id": "WH-006",
+      "dest_warehouse_id": "WH-004",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "N/A"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-003",
+      "batch_or_serial": "LOT-2024-266",
+      "uom": "NOS",
+      "shipped_qty": 9,
+      "received_qty": 0,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "SafeExpress Industrial",
+      "freight_cost_inr": 79272.04,
+      "driver_or_awb_ref": "AWB-498898"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0240",
+    "transfer_date": "2024/01/05",
+    "dispatch_date": "06/01/2024",
+    "received_date": "16/01/2024",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-005",
+      "dest_warehouse_id": "WH-001",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-591015219769"
+    },
+    "cargo": {
+      "item_type": "Raw Material",
+      "item_code": "MAT-301",
+      "batch_or_serial": "LOT-2024-472",
+      "uom": "SET",
+      "shipped_qty": 234,
+      "received_qty": 234,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "VRL / TCI Freight",
+      "freight_cost_inr": 61061.07,
+      "driver_or_awb_ref": "AWB-353883"
+    }
+  },
+  {
+    "transfer_id": "TRF-2025-0007",
+    "transfer_date": "2025-07-16 00:00:00",
+    "dispatch_date": "2025-07-19",
+    "received_date": "2025/07/22",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-012",
+      "transport_mode": "Sea Container",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-016",
+      "batch_or_serial": "LOT-2025-460",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "Kuehne+Nagel",
+      "freight_cost_inr": 49736.46,
+      "driver_or_awb_ref": "AWB-112392"
+    }
+  },
+  {
+    "transfer_id": "TRF-2023-0055",
+    "transfer_date": "16/02/2023",
+    "dispatch_date": "2023-02-17",
+    "received_date": "2023-02-26",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": null
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-002",
+      "batch_or_serial": "LOT-2023-516",
+      "uom": "NOS",
+      "shipped_qty": 7,
+      "received_qty": 7,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 44197.01,
+      "driver_or_awb_ref": "AWB-790744"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0133",
+    "transfer_date": "22/05/2024",
+    "dispatch_date": "25/05/2024",
+    "received_date": "02/06/2024",
+    "transfer_status": "  Received  ",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-010",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-795645832320"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-016",
+      "batch_or_serial": "LOT-2024-446",
+      "uom": "NOS",
+      "shipped_qty": 11,
+      "received_qty": 11,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "TCI Express",
+      "freight_cost_inr": 35749.52,
+      "driver_or_awb_ref": "AWB-478718"
+    }
+  },
+  {
+    "transfer_id": "TRF-2024-0201",
+    "transfer_date": "2024-11-12",
+    "dispatch_date": "15/11/2024",
+    "received_date": "2024-11-22",
+    "transfer_status": "Received",
+    "route": {
+      "source_warehouse_id": "WH-004",
+      "dest_warehouse_id": "WH-009",
+      "transport_mode": "Dedicated Truck",
+      "eway_bill_no": "EWB-892669693468"
+    },
+    "cargo": {
+      "item_type": "Finished Goods",
+      "item_code": "PRD-029",
+      "batch_or_serial": "LOT-2024-788",
+      "uom": "NOS",
+      "shipped_qty": 3,
+      "received_qty": 3,
+      "damaged_in_transit_qty": 0
+    },
+    "logistics": {
+      "transporter_name": "BlueDart Surface",
+      "freight_cost_inr": 20884.13,
+      "driver_or_awb_ref": "AWB-106798"
+    }
+  }
+]
