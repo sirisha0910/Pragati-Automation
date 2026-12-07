@@ -1,0 +1,34 @@
+supplier_id,supplier_name,supplier_category,country,state_region,city,gst_or_tax_id,contact_person,email,phone,payment_terms,lead_time_days,is_approved_vendor,iso_certified,onboarding_date,status
+SUP-001,Kalyani Steels Ltd.,Raw Steel & Forgings,India,Maharashtra,Pune,27AAACK1122A1Z5,Key Account Mgr - Pune,sales@kalyani.com,+91-02-4608-3199,Net 30,14,Yes,ISO 9001:2015,2013-05-01,Active
+SUP-002,Mahindra Sanyo Special Steel ,Raw Steel & Forgings,India,Maharashtra,Khopoli,27AAACM3344B1Z2,Key Account Mgr - Khopoli,sales@mahindra.com,8625635082,Net 60,18,Yes,ISO 9001:2015,2022-09-06 00:00:00,Active
+SUP-003,Mukand Special Steels Ltd.,Raw Steel & Forgings,India,Maharashtra,Thane,27AAACM5566C1Z9,Key Account Mgr - Thane,sales@mukand.com,4328541550,Net 30,15,Yes,ISO 9001:2015,2012-01-11,active
+SUP-004,BGH Edelstahl Freital GmbH,Raw Steel & Forgings,Germany,Saxony,Freital,DE140998877,Key Account Mgr - Freital,sales@bgh.com,8416401718,Net 45,35,Yes,ISO 9001:2015,2022-07-09,Active
+SUP-005, BHARAT FORGE INDUSTRIAL DIV.,Raw Steel & Forgings,India,Maharashtra,Pune,27AAACB7788D1Z4,Key Account Mgr - Pune,sales@bharat.com,9757031130,Net 30,21,Yes,IATF 16949,2018-08-12,Active
+SUP-006,MENON & MENON LTD.,Castings,India,Maharashtra,Kolhapur,27AAACM9900E1Z1,Key Account Mgr - Kolhapur,sales@menon.com,3469324310,Net 30,20,Yes,ISO 9001:2015,03/09/2021,Active
+SUP-007,Ichalkaranji Precision Foundries,Castings,India,Maharashtra,Ichalkaranji,27AAACI1234F1Z8,Key Account Mgr - Ichalkaranji,sales@ichalkaranji.com,4015382962,LC 60 Days,16,Yes,ISO 9001:2015,2013-12-25,active
+SUP-008,Belgaum SG Iron Works,Castings,India,Karnataka,Belagavi,29AAACB4321G1Z3,Key Account Mgr - Belagavi,sales@belgaum.com,4313661288,Net 30,18,Yes,ISO 9001:2015,10/11/2022,Active
+SUP-009,Shree Ganesh Castings,Castings,India,Maharashtra,Kolhapur,27AAACS5678H1Z7,Key Account Mgr - Kolhapur,,1627579365,Net 45,15,1,ISO 9001:2015,2016-10-25 00:00:00,Active
+SUP-010,Cooper Corporation Foundry ,Castings,India,Maharashtra,Satara,-,Key Account Mgr - Satara,sales@cooper.com,+91-88-2851-5762,Net 60,21,Yes,ISO 9001:2015,2012-08-25,On Watchlist
+SUP-011,SKF India Ltd.,Bearings & Seals,India,Maharashtra,Pune,27AAACS1111K1Z6,Key Account Mgr - Pune,sales@skf.com,+91 38586 03863,Net 60,12,Yes,ISO 9001,2018-08-28,Active
+SUP-012,Schaeffler India (FAG/INA),Bearings & Seals,India,Gujarat,Vadodara,24AAACS2222L1Z2,Key Account Mgr - Vadodara,sales@schaeffler.com,7501262641,Net 30,14,Yes,ISO 9001:2015,2012/02/21,Active
+SUP-013,Freudenberg Sealing Technologies,Bearings & Seals,Germany,Baden-Württemberg,Weinheim,DE143556677,Key Account Mgr - Weinheim,sales@freudenberg.com,+49 85974 90697,LC 60 Days,28,Y,ISO 9001:2015,19-Oct-2015,Active
+SUP-014,Parker Hannifin India Pvt. Ltd.,Bearings & Seals,India,Maharashtra,Navi Mumbai,27AAACP3333M1Z5,Key Account Mgr - Navi Mumbai,sales@parker.com,8949438811,LC 60 Days,14,Yes,IATF 16949,2017-11-22,Active
+SUP-015,Trelleborg Sealing Solutions,Bearings & Seals,India,Karnataka,Bengaluru,29AAACT4444N1Z1,Key Account Mgr - Bengaluru,sales@trelleborg.com,+91 04872 92122,LC 60 Days,15,Yes,IATF 16949,2015-09-26,Active
+SUP-016,Fanuc India Pvt. Ltd.,Electrical & Servo,India,Karnataka,Bengaluru,29AAACF5555P1Z8,Key Account Mgr - Bengaluru,sales@fanuc.com,+91 59914 84759,Net 30,25,Yes,ISO 9001:2015,2016-05-09,Active
+SUP-017,Siemens Automation & Drives,Electrical & Servo,Germany,Bavaria,Nuremberg,DE129274202,Key Account Mgr - Nuremberg,sales@siemens.com,+49 62186 08711,Net 45,32,Y,IATF 16949,10-Oct-2017,Active
+SUP-018,Yaskawa India Robotics & Drives,Electrical & Servo,India,Karnataka,Bengaluru,29AAACY6666Q1Z4,Key Account Mgr - Bengaluru,sales@yaskawa.com,+91-72-4603-7098,Net 45,24,Y,ISO 9001:2015,2019-03-05,Active
+SUP-019,Heidenhain Optics & Encoders,Electrical & Servo,Germany,Bavaria,Traunreut,DE131554433,Key Account Mgr - Traunreut,sales@heidenhain.com,+49-56-9118-5963,LC 60 Days,30,TRUE,ISO 9001:2015,2020-05-20,Active
+SUP-020,Bosch Rexroth India Ltd.,Hydraulics & Valves,India,Gujarat,Ahmedabad,24AAACB7777R1Z9,Key Account Mgr - Ahmedabad,sales@bosch.com,1030571156,Net 60,21,Yes,IATF 16949,2022-04-13,active
+SUP-021,Yuken India Ltd.,Hydraulics & Valves,India,Karnataka,Bengaluru,-,Key Account Mgr - Bengaluru,sales@yuken.com,+91-82-6616-8339,Net 30,16,Yes,ISO 9001:2015,2022-05-14,Active
+SUP-022,Peenya Heat Treaters Pvt. Ltd.,Sub-Contracting,India,Karnataka,Bengaluru,29AAACP9999T1Z7,Key Account Mgr - Bengaluru,,+91 73785 63593,Net 45,7,Y,ISO 9001,07-Jan-2012,Active
+SUP-023,Hi-Tech Induction Hardening,Sub-Contracting,India,Karnataka,Bengaluru,29AAACH1010U1Z3,Key Account Mgr - Bengaluru,sales@hi-tech.com,+91 02548 84989,Net 30,8,Yes,ISO 9001:2015,2020-09-20,Active
+SUP-024,Apex CNC Sub-Contractors,Sub-Contracting,India,Maharashtra,Ichalkaranji,27AAACA2020V1Z6,Key Account Mgr - Ichalkaranji,sales@apex.com,+91 98605 79337,LC 60 Days,10,Yes,ISO 9001:2015,2018-02-27,Active
+SUP-025,Suzhou Precision Bearings Co.,Bearings & Seals,China,Jiangsu,Suzhou,CN913205008811,Key Account Mgr - Suzhou,sales@suzhou.com,+86-56-1264-3967,Net 30,18,Yes,IATF 16949,2017-06-12,On Watchlist
+SUP-026,Zhejiang Heavy Castings Ltd.,Castings,china,Zhejiang,Ningbo,CN913302009922,Key Account Mgr - Ningbo,sales@zhejiang.com,5863946948,LC 60 Days,20,Yes,ISO 9001:2015,2020/12/10,active
+SUP-027,Sandvik Coromant India,Consumables & Tooling,India,Maharashtra,Pune,27AAACS3030W1Z1,Key Account Mgr - Pune,sales@sandvik.com,0480278053,Net 60,7,Yes,ISO 9001,2012-05-25,Active
+SUP-028,kennametal india ltd.,Consumables & Tooling,India,Karnataka,Bengaluru,29AAACK4040X1Z8,Key Account Mgr - Bengaluru,sales@kennametal.com,5814169428,Net 60,8,Yes,ISO 9001:2015,2016-05-05,Active
+SUP-029,Unbrako Fasteners India,Fasteners & Hardware,India,Punjab,Ludhiana,03AAACU5050Y1Z4,Key Account Mgr - Ludhiana,sales@unbrako.com,+91-12-4577-0156,Net 60,10,Yes,ISO 9001:2015,02-24-2014,Active
+SUP-030,Hindalco Extrusions & Alloy,Raw Steel & Forgings,India,Maharashtra,Taloja,27AAACH6060Z1Z0,Key Account Mgr - Taloja,sales@hindalco.com,+91 87799 30237,Net 45,14,Yes,ISO 9001:2015,2016/08/09,Active
+SUP-001,Kalyani Steels Ltd.,Raw Steel & Forgings,India,Maharashtra,Pune,27AAACK1122A1Z5,Key Account Mgr - Pune,sales@kalyani.com,+91-02-4608-3199,Net 30,14,Yes,ISO 9001:2015,2013-05-01,Active
+SUP-006,MENON & MENON LTD.,Castings,India,Maharashtra,Kolhapur,27AAACM9900E1Z1,Key Account Mgr - Kolhapur,sales@menon.com,+91 16699 28296,Net 30,22,Yes,ISO 9001:2015,03/09/2021,Active
+SUP-012,SCHAEFFLER INDIA (FAG/INA),Bearings & Seals,India,Gujarat,Vadodara,24AAACS2222L1Z2,Key Account Mgr - Vadodara,sales@schaeffler.com,7501262641,Net 30,14,Yes,ISO 9001:2015,2012/02/21,Active

@@ -1,0 +1,343 @@
+downtime_id,machine_id,work_order_id,plant_name,downtime_start,downtime_end,duration_mins,downtime_type,failure_reason,maintenance_tech,parts_replaced,downtime_cost_inr
+DT-0001,MCH-031,,CN-Jiaxing,2023-08-11 11:00:00,2023-08-11,45, Planned PM,Spindle encoder alarm,MNT-Harish,,9953.18
+DT-0002,MCH-002,WO-01001,Bengaluru Unit 1,2024-01-25,25-Jan-2024,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Liu,Proximity Sensor,8223.42
+DT-0003,MCH-003,WO-00743,BLR-Unit-1,06/12/2024,06-Dec-2024,25,Tool Changeover,Tool insert breakage,MNT-Harish,NULL,4222.13
+DT-0004,MCH-009,WO-00212,Bengaluru Unit 1,01-06-2024,06/01/2024,90,Tool Changeover,Spindle encoder alarm,MNT-Sandeep,Carbide Insert,6156.72
+DT-0005,MCH-021,,BLR-Unit-1,2025-01-01 07:00:00,01-01-2025,25,Planned PM,Spindle encoder alarm,MNT-Liu,N/A,"₹5,337.64"
+DT-0006,MCH-011,WO-00488,Bengaluru Unit 1,2023-04-02,2023-04-02,45,Tool Changeover,Hydraulic pressure drop,MNT-Sandeep,Viton O-Ring,"₹3,220.74"
+DT-0007,MCH-014,WO-00925,Bengaluru Unit 1,2023-09-10,2023-09-10,90,Planned PM,Spindle encoder alarm,MNT-Harish,N/A,8690.38
+DT-0008,MCH-019,,BLR Gear Facility,2023-12-23,2023/12/23,25,Tool Changeover,Spindle encoder alarm,MNT-Ganesh,Proximity Sensor,6576.5
+DT-0009,MCH-015,,Bengaluru Unit 1,06-11-2023,2023-06-11,25,tool changeover,Spindle encoder alarm,MNT-Harish,Viton O-Ring,9012.28
+DT-0010,MCH-025,,Bengaluru Unit 2,24/07/2024,2024-07-24,25,Power / Coolant Fault,Spindle encoder alarm,MNT-Ravi,Proximity Sensor,4266.84
+DT-0011,MCH-027,WO-00255,Bengaluru Unit 2,2023-02-02,02-02-2023,45, Tool Changeover,Tool insert breakage,MNT-Harish,Viton O-Ring,5577.38
+DT-0012,MCH-014,WO-00389,Bengaluru Unit 1,2023-11-07,2023-11-07,25,Tool Changeover,Tool insert breakage,MNT-Liu,Carbide Insert,7227.53
+DT-0013,MCH-004,,Bengaluru Unit 1,27/02/2025,02-27-2025,90,Tool Changeover,Coolant pump seal leak,MNT-Liu,N/A,12011.52
+DT-0014,MCH-012,WO-00838,Bengaluru Unit 1,2023/08/15,2023-08-15,25,Power / Coolant Fault,Hydraulic pressure drop,MNT-Ganesh,,8121.3
+DT-0015,MCH-004,WO-00677,Bengaluru Unit 1,19/05/2024,2024-05-19,45,Unplanned Breakdown,Tool insert breakage,MNT-Ganesh,,7899.76
+DT-0016,MCH-005,,Bengaluru Unit 1,2025-05-11,2025-05-11,45,Material Shortage,Coolant pump seal leak,MNT-Ganesh,Drive Belt,9724.09
+DT-0017,MCH-017,WO-01047,Cam Grinding / Gear Facility,2023-02-27,27/02/2023,90,Power / Coolant Fault,Spindle encoder alarm,MNT-Liu,Drive Belt,6882.61
+DT-0018,MCH-024,WO-00011,Bengaluru Unit 2,2024-12-12,12/12/2024,25,  Unplanned Breakdown  ,Spindle encoder alarm,MNT-Ravi,,7569.76
+DT-0019,MCH-013,WO-00719,Bengaluru Unit 1,06/03/2025,2025-03-06,25,Material Shortage,Hydraulic pressure drop,MNT-Ravi,-,7258.01
+DT-0020,MCH-008,,Bengaluru Unit 1,2025-02-16,2025/02/16,45,Unplanned Breakdown,Tool insert breakage,MNT-Ganesh,Viton O-Ring,"₹6,112.65"
+DT-0021,MCH-019,WO-01211,BLR Gear Facility,04/03/2023,2023/03/04,45,Unplanned Breakdown,Spindle encoder alarm,MNT-Sandeep,Carbide Insert,5329.05
+DT-0022,MCH-019,WO-00111,BLR Gear Facility,12-28-2023,2023-12-28,25,Unplanned Breakdown,Spindle encoder alarm,MNT-Ravi,Proximity Sensor,8774.61
+DT-0023,MCH-001,WO-00158,Bengaluru Unit 1,2025-04-13,13-Apr-2025,25, Unplanned Breakdown,Spindle encoder alarm,MNT-Harish,NULL,7056.84
+DT-0024,MCH-012,,Bengaluru Unit 1,24/06/2025,2025-06-24,90,Material Shortage,Hydraulic pressure drop,MNT-Harish,,7184.82
+DT-0025,MCH-015,WO-00587,Bengaluru Unit 1,2025-08-06,2025-08-06 04:25:00,25,Tool Changeover,Spindle encoder alarm,MNT-Liu,Proximity Sensor,3706.71
+DT-0026,MCH-027,WO-00627,Bengaluru Unit 2,05/08/2025,2025-08-05,45,Unplanned Breakdown,Tool insert breakage,MNT-Harish,Proximity Sensor,7701.09
+DT-0027,MCH-003,WO-01049,BLR-Unit-1,2023-07-19,2023/07/19,90,Unplanned Breakdown,Tool insert breakage,MNT-Ganesh,Drive Belt,"₹9,570.76"
+DT-0028,MCH-020,,Cam Grinding / Gear Facility,2025/06/01,01-Jun-2025,25,Unplanned Breakdown,Spindle encoder alarm,MNT-Liu,Carbide Insert,4819.36
+DT-0029,MCH-022,,Bengaluru Unit 1,2023/07/11,2023-07-11,45,Tool Changeover,Tool insert breakage,MNT-Harish,Drive Belt,10014.33
+DT-0030,MCH-010,WO-00703,BLR-Unit-1,2023-06-08 02:00:00,06-08-2023,140,Tool Changeover,Coolant pump seal leak,MNT-Ganesh,Carbide Insert,7730.75
+DT-0031,MCH-006,WO-00623,Bengaluru Unit 1,2024-09-04,2024-09-04,45,Tool Changeover,Tool insert breakage,MNT-Ganesh,Drive Belt,6460.04
+DT-0032,MCH-002,WO-00342,Bengaluru Unit 1,14/07/2025,2025-07-14,140,Planned Pm,Spindle encoder alarm,MNT-Harish,Carbide Insert,12192.2
+DT-0033,MCH-019,WO-01129,BLR Gear Facility,2023-07-28,2023-07-28,140,material shortage,Coolant pump seal leak,MNT-Ravi,Carbide Insert,8774.55
+DT-0034,MCH-020,WO-00235,Cam Grinding / Gear Facility,2023-01-09,09-Jan-2023,25,Tool Changeover,Waiting for castings,MNT-Sandeep,,2388.4
+DT-0035,MCH-030,WO-00809,Ichalkaranji Unit 3,20/06/2024,20/06/2024,45,Tool Changeover,Tool insert breakage,MNT-Sandeep,Drive Belt,6615.42
+DT-0036,MCH-029,WO-00664,Ichalkaranji Unit 3,05/01/2025,2025-01-05,25,Unplanned Breakdown,Waiting for castings,MNT-Ganesh,Proximity Sensor,2454.9
+DT-0037,MCH-014,,Bengaluru Unit 1,21/11/2024,2024-11-21,25,Unplanned Breakdown,Spindle encoder alarm,MNT-Ganesh,Drive Belt,7357.54
+DT-0038,MCH-015,WO-00303,Bengaluru Unit 1,2023-07-07,2023/07/07,-15,Material Shortage,Tool insert breakage,MNT-Liu,Proximity Sensor,0.0
+DT-0039,MCH-029,WO-00200,Ichalkaranji Unit 3,2025-05-20,2025-05-20,25,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ravi,Viton O-Ring,2224.84
+DT-0040,MCH-007,,Bengaluru Unit 1,2023/11/05,2023-11-05,25,  Unplanned Breakdown  ,Tool insert breakage,MNT-Sandeep,Carbide Insert,2158.65
+DT-0041,MCH-030,,Ichalkaranji Unit 3,2024/06/18,2024/06/18,140,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ravi,Carbide Insert,"₹8,996.67"
+DT-0042,MCH-027,WO-00223,Bengaluru Unit 2,2023-05-22,2023-05-22,25,  Unplanned Breakdown  ,Coolant pump seal leak,MNT-Ravi,Carbide Insert,7799.96
+DT-0043,MCH-026,,Bengaluru Unit 2,09-23-2025,2025-09-23,90, Unplanned Breakdown,Spindle encoder alarm,MNT-Ravi,Viton O-Ring,5665.98
+DT-0044,MCH-022,,Bengaluru Unit 1,2023-10-28,28/10/2023,25,Tool Changeover,Spindle encoder alarm,MNT-Ganesh,Drive Belt,6939.46
+DT-0045,MCH-019,WO-00411,BLR Gear Facility,2023/12/16,16/12/2023,90,Tool Changeover,Spindle encoder alarm,MNT-Sandeep,-,9469.07
+DT-0046,MCH-019,WO-00471,BLR Gear Facility,2023-12-02,02-Dec-2023,25,Unplanned Breakdown,Waiting for castings,MNT-Sandeep,Carbide Insert,7578.04
+DT-0047,MCH-013,WO-00817,Bengaluru Unit 1,09/11/2023,09/11/2023,25,Unplanned Breakdown,Tool insert breakage,MNT-Ravi,Proximity Sensor,5436.81
+DT-0048,MCH-011,WO-00475,Bengaluru Unit 1,21-Sep-2025,2025-09-21,45,Tool Changeover,Hydraulic pressure drop,MNT-Harish,Drive Belt,6223.63
+DT-0049,MCH-017,,Cam Grinding / Gear Facility,2023-09-13,09-13-2023,90,MATERIAL SHORTAGE,Waiting for castings,MNT-Ganesh,Drive Belt,6121.11
+DT-0050,MCH-003,,BLR-Unit-1,26-Oct-2023,2023-10-26,45,Power / Coolant Fault,Tool insert breakage,MNT-Ganesh,Drive Belt,"₹6,119.51"
+DT-0051,MCH-023,,BLR-Unit-2,20-Jul-2024,20/07/2024,25,Tool Changeover,Hydraulic pressure drop,MNT-Liu,Viton O-Ring,"₹8,284.71"
+DT-0052,MCH-026,WO-00114,Bengaluru Unit 2,03/02/2025,2025-02-03,25,Material Shortage,Coolant pump seal leak,MNT-Sandeep,N/A,6832.93
+DT-0053,MCH-013,WO-01117,Bengaluru Unit 1,2023-08-24,2023-08-24,90,Tool Changeover,Tool insert breakage,MNT-Liu,Viton O-Ring,6454.93
+DT-0054,MCH-013,,Bengaluru Unit 1,2024-09-08,2024-09-08,25,Tool Changeover,Hydraulic pressure drop,MNT-Sandeep,,7635.82
+DT-0055,MCH-005,WO-00910,Bengaluru Unit 1,07-05-2024,2024-07-05,25,planned pm,Waiting for castings,MNT-Liu,Carbide Insert,4364.34
+DT-0056,MCH-019,WO-01216,BLR Gear Facility,2025/09/06,2025/09/06,25,Tool Changeover,Hydraulic pressure drop,MNT-Liu,Viton O-Ring,7904.43
+DT-0057,MCH-005,WO-00744,Bengaluru Unit 1,2023-04-26,2023-04-26,45,Material Shortage,Waiting for castings,MNT-Liu,Carbide Insert,5115.64
+DT-0058,MCH-017,WO-01264,Cam Grinding / Gear Facility,07/05/2025,2025-05-07,140,Unplanned Breakdown,Tool insert breakage,MNT-Sandeep,Viton O-Ring,"₹10,182.58"
+DT-0059,MCH-009,WO-00953,Bengaluru Unit 1,23/09/2024,2024/09/23,45,Planned PM,Spindle encoder alarm,MNT-Sandeep,Viton O-Ring,6373.28
+DT-0060,MCH-014,,Bengaluru Unit 1,2025-11-13,13/11/2025,90,Power / Coolant Fault,Tool insert breakage,MNT-Ganesh,Drive Belt,10504.83
+DT-0061,MCH-008,,Bengaluru Unit 1,2025-10-22,2025-10-22 05:25:00,25,Unplanned Breakdown,Spindle encoder alarm,MNT-Liu,Viton O-Ring,8801.77
+DT-0062,MCH-015,WO-00880,Bengaluru Unit 1,2023-12-19,19-Dec-2023,90,Unplanned Breakdown,Coolant pump seal leak,MNT-Ravi,Drive Belt,7543.73
+DT-0063,MCH-018,,BLR Gear Facility,11-17-2025,2025-11-17,45, Tool Changeover,Waiting for castings,MNT-Ganesh,Proximity Sensor,5756.28
+DT-0064,MCH-006,WO-00623,Bengaluru Unit 1,2024-12-06,2024/12/06,25,Unplanned Breakdown,Spindle encoder alarm,MNT-Sandeep,Carbide Insert,3294.29
+DT-0065,MCH-008,,Bengaluru Unit 1,15-Dec-2025,15-Dec-2025,90,POWER / COOLANT FAULT,Spindle encoder alarm,MNT-Liu,,9027.73
+DT-0066,MCH-010,WO-01193,BLR-Unit-1,2024-04-03,2024-04-03,90, Material Shortage,Spindle encoder alarm,MNT-Harish,Drive Belt,11466.04
+DT-0067,MCH-016,,Cam Grinding / Gear Facility,2024-04-26 16:00:00,2024-04-26,140,material shortage,Hydraulic pressure drop,MNT-Ravi,Viton O-Ring,14184.92
+DT-0068,MCH-011,WO-00671,Bengaluru Unit 1,20/03/2023,20/03/2023,45,Tool Changeover,Hydraulic pressure drop,MNT-Ravi,Viton O-Ring,"₹6,979.48"
+DT-0069,MCH-031,WO-00346,CN-Jiaxing,22/04/2025,2025-04-22,90,Power / Coolant Fault,Waiting for castings,MNT-Sandeep,Carbide Insert,6875.85
+DT-0070,MCH-004,,Bengaluru Unit 1,27-Aug-2023,27-Aug-2023,45,Unplanned Breakdown,Tool insert breakage,MNT-Sandeep,,8294.29
+DT-0071,MCH-016,,Cam Grinding / Gear Facility,2023-11-08,11-08-2023,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ravi,NULL,3435.25
+DT-0072,MCH-019,WO-01216,BLR Gear Facility,04-Aug-2025,04-Aug-2025,90,Tool Changeover,Coolant pump seal leak,MNT-Liu,Carbide Insert,10071.12
+DT-0073,MCH-026,,Bengaluru Unit 2,2023-06-13,13-Jun-2023,25,Power / Coolant Fault,Waiting for castings,MNT-Liu,Drive Belt,1904.11
+DT-0074,MCH-008,,Bengaluru Unit 1,2023-06-24,2023/06/24,45,Tool Changeover,Tool insert breakage,MNT-Ganesh,Viton O-Ring,6410.27
+DT-0075,MCH-029,WO-00758,Ichalkaranji Unit 3,12/09/2025,2025-09-12,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Liu,Viton O-Ring,4743.15
+DT-0076,MCH-018,,BLR Gear Facility,03-08-2024,2024/03/08,25,Planned PM,Spindle encoder alarm,MNT-Sandeep,,4817.89
+DT-0077,MCH-023,WO-00366,BLR-Unit-2,13/05/2025,2025-05-13,25,Power / Coolant Fault,Tool insert breakage,MNT-Harish,NULL,9053.54
+DT-0078,MCH-003,WO-00156,BLR-Unit-1,2023/07/13,13/07/2023,25,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ravi,Proximity Sensor,5310.14
+DT-0079,MCH-020,WO-01200,Cam Grinding / Gear Facility,2025-12-24,2025/12/24,45,Tool Changeover,Waiting for castings,MNT-Liu,Drive Belt,9211.23
+DT-0080,MCH-015,,Bengaluru Unit 1,2023-09-12,2023/09/12,25,Material Shortage,Waiting for castings,MNT-Sandeep,,"₹2,563.98"
+DT-0081,MCH-011,WO-00996,Bengaluru Unit 1,07/04/2024,2024-04-07,45,Tool Changeover,Hydraulic pressure drop,MNT-Ganesh,Drive Belt,8523.37
+DT-0082,MCH-030,WO-00199,Ichalkaranji Unit 3,21-Sep-2023,21/09/2023,45,Unplanned Breakdown,Spindle encoder alarm,MNT-Sandeep,Drive Belt,9885.66
+DT-0083,MCH-012,,Bengaluru Unit 1,2023-05-28,28-May-2023,25,Power / Coolant Fault,Hydraulic pressure drop,MNT-Sandeep,-,2033.64
+DT-0084,MCH-029,WO-00556,Ichalkaranji Unit 3,2025-12-02,2025/12/02,90,Material Shortage,Hydraulic pressure drop,MNT-Harish,,5344.01
+DT-0085,MCH-021,,BLR-Unit-1,2024-08-02,2024-08-02,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Sandeep,NULL,3920.87
+DT-0086,MCH-018,,BLR Gear Facility,2024-02-06,2024-02-06,45,Unplanned Breakdown,Tool insert breakage,MNT-Ravi,Viton O-Ring,8784.37
+DT-0087,MCH-009,WO-00291,Bengaluru Unit 1,2023-03-16,16-Mar-2023,45,Tool Changeover,Waiting for castings,MNT-Ravi,Drive Belt,5530.31
+DT-0088,MCH-021,,BLR-Unit-1,11-17-2023,11-17-2023,25,Planned PM,Hydraulic pressure drop,MNT-Liu,Carbide Insert,3455.74
+DT-0089,MCH-027,WO-00896,Bengaluru Unit 2,22/10/2024,2024-10-22 06:45:00,45,Unplanned Breakdown,Waiting for castings,MNT-Ravi,-,"₹3,566.93"
+DT-0090,MCH-017,,Cam Grinding / Gear Facility,2024-07-01,01-Jul-2024,90,Material Shortage,Spindle encoder alarm,MNT-Sandeep,Proximity Sensor,"₹5,325.91"
+DT-0091,MCH-018,,BLR Gear Facility,2025-11-18 15:00:00,2025-11-18,45,Material Shortage,Tool insert breakage,MNT-Ganesh,Proximity Sensor,5621.68
+DT-0092,MCH-014,,Bengaluru Unit 1,2024-08-10,2024-08-10,25,Power / Coolant Fault ,Waiting for castings,MNT-Sandeep,Proximity Sensor,4063.7
+DT-0093,MCH-001,WO-00395,Bengaluru Unit 1,2023-01-15,2023-01-15 03:45:00,45,Material Shortage,Spindle encoder alarm,MNT-Sandeep,-,6103.99
+DT-0094,MCH-022,,Bengaluru Unit 1,2024-04-28,2024/04/28,45,Material Shortage,Spindle encoder alarm,MNT-Sandeep,Carbide Insert,3892.64
+DT-0095,MCH-013,WO-00521,Bengaluru Unit 1,2025/02/27,27-Feb-2025,90,unplanned breakdown,Spindle encoder alarm,MNT-Sandeep,Viton O-Ring,5772.6
+DT-0096,MCH-020,WO-00660,Cam Grinding / Gear Facility,2024-07-28,2024-07-28,90,Material Shortage,Tool insert breakage,MNT-Ganesh,Drive Belt,6232.47
+DT-0097,MCH-021,,BLR-Unit-1,2024-03-23 07:00:00,2024-03-23,90,Unplanned Breakdown,Spindle encoder alarm,MNT-Ravi,Drive Belt,8166.21
+DT-0098,MCH-026,WO-01128,Bengaluru Unit 2,2025-10-17,17-Oct-2025,25,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ganesh,,2894.63
+DT-0099,MCH-007,,Bengaluru Unit 1,2025-03-19 10:00:00,19-Mar-2025,25,Tool Changeover,Tool insert breakage,MNT-Ravi,NULL,6868.36
+DT-0100,MCH-025,WO-00913,Bengaluru Unit 2,2024-08-27,27/08/2024,25,Unplanned Breakdown,Hydraulic pressure drop,MNT-Sandeep,,3572.56
+DT-0101,MCH-005,WO-01223,Bengaluru Unit 1,2024-11-03,2024-11-03,25,Planned PM,Spindle encoder alarm,MNT-Sandeep,,2061.69
+DT-0102,MCH-006,WO-00623,Bengaluru Unit 1,07-Mar-2024,03-07-2024,45,Material Shortage,Hydraulic pressure drop,MNT-Ravi,NULL,4373.73
+DT-0103,MCH-028,WO-00597,Ichalkaranji Unit 3,2024-12-27,2024-12-27,45,Unplanned Breakdown,Tool insert breakage,MNT-Liu,Viton O-Ring,9715.42
+DT-0104,MCH-003,WO-00005,BLR-Unit-1,2023-09-01,2023-09-01,25,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ganesh,,7613.92
+DT-0105,MCH-014,WO-00739,Bengaluru Unit 1,2024/06/25,25-Jun-2024,25,Tool Changeover,Hydraulic pressure drop,MNT-Ganesh,Proximity Sensor,3598.6
+DT-0106,MCH-019,,BLR Gear Facility,2023-07-06,06/07/2023,140,Unplanned Breakdown,Tool insert breakage,MNT-Ganesh,NULL,10214.52
+DT-0107,MCH-030,WO-01235,Ichalkaranji Unit 3,2024-05-27,2024-05-27,25,Planned PM,Hydraulic pressure drop,MNT-Harish,Drive Belt,8936.52
+DT-0108,MCH-024,,Bengaluru Unit 2,26/02/2025,26/02/2025,25,Material Shortage,Coolant pump seal leak,MNT-Ravi,N/A,8937.11
+DT-0109,MCH-014,,Bengaluru Unit 1,12-13-2023,13-Dec-2023,25,Planned PM,Tool insert breakage,MNT-Harish,Drive Belt,6274.33
+DT-0110,MCH-007,,Bengaluru Unit 1,10/06/2023,10/06/2023,25,Unplanned Breakdown,Waiting for castings,MNT-Ravi,Proximity Sensor,7084.57
+DT-0111,MCH-024,WO-00580,Bengaluru Unit 2,2024-08-19,2024-08-19,45,Unplanned Breakdown,Waiting for castings,MNT-Harish,NULL,6715.85
+DT-0112,MCH-014,,Bengaluru Unit 1,2023/08/22,2023-08-22,45,MATERIAL SHORTAGE,Spindle encoder alarm,MNT-Ravi,,7731.62
+DT-0113,MCH-003,WO-00005,BLR-Unit-1,11-10-2025,10-Nov-2025,140,Tool Changeover,Coolant pump seal leak,MNT-Liu,NULL,10196.95
+DT-0114,MCH-017,WO-00211,Cam Grinding / Gear Facility,22-Apr-2025,22/04/2025,45,tool changeover,Spindle encoder alarm,MNT-Harish,-,3428.79
+DT-0115,MCH-020,WO-01294,Cam Grinding / Gear Facility,2024-01-13 15:00:00,2024-01-13,90,Material Shortage,Spindle encoder alarm,MNT-Ganesh,Drive Belt,7330.47
+DT-0116,MCH-013,WO-00400,Bengaluru Unit 1,11-Sep-2024,11/09/2024,90,Tool Changeover,Hydraulic pressure drop,MNT-Ganesh,Drive Belt,8566.58
+DT-0117,MCH-031,,CN-Jiaxing,2025-05-25,25/05/2025,45,Unplanned Breakdown,Coolant pump seal leak,MNT-Liu,Viton O-Ring,6444.53
+DT-0118,MCH-015,,Bengaluru Unit 1,09/09/2025,2025/09/09,25,Power / Coolant Fault,Waiting for castings,MNT-Ganesh,Viton O-Ring,4154.68
+DT-0119,MCH-012,,Bengaluru Unit 1,2024/06/09,2024-06-09,25,Unplanned Breakdown,Waiting for castings,MNT-Ravi,Proximity Sensor,"₹2,978.77"
+DT-0120,MCH-015,WO-00916,Bengaluru Unit 1,2024-11-17,2024-11-17,45,Unplanned Breakdown,Waiting for castings,MNT-Ganesh,NULL,5903.55
+DT-0121,MCH-016,,Cam Grinding / Gear Facility,12-11-2025,11/12/2025,25, Material Shortage,Hydraulic pressure drop,MNT-Ganesh,Drive Belt,5924.11
+DT-0122,MCH-013,WO-00515,Bengaluru Unit 1,12-21-2024,12-21-2024,25,Unplanned Breakdown,Spindle encoder alarm,MNT-Harish,Drive Belt,7818.88
+DT-0123,MCH-006,,Bengaluru Unit 1,2023-05-21,2023-05-21,25,Tool Changeover,Waiting for castings,MNT-Sandeep,Viton O-Ring,6806.81
+DT-0124,MCH-014,WO-00444,Bengaluru Unit 1,2024-12-07 06:00:00,2024-12-07,140,Material Shortage,Tool insert breakage,MNT-Ravi,Carbide Insert,13155.85
+DT-0125,MCH-014,WO-00728,Bengaluru Unit 1,2025-06-09,2025-06-09 01:45:00,45,Tool Changeover,Tool insert breakage,MNT-Ganesh,Proximity Sensor,6446.85
+DT-0126,MCH-008,,Bengaluru Unit 1,04/04/2025,04/04/2025,25,Tool Changeover,Coolant pump seal leak,MNT-Ganesh,Viton O-Ring,6788.37
+DT-0127,MCH-001,WO-00458,Bengaluru Unit 1,2024-03-24,2024-03-24,25,Power / Coolant Fault,Coolant pump seal leak,MNT-Liu,-,6683.6
+DT-0128,MCH-008,,Bengaluru Unit 1,06-19-2025,06-19-2025,45,Tool Changeover,Coolant pump seal leak,MNT-Ravi,Viton O-Ring,7621.64
+DT-0129,MCH-020,WO-00924,Cam Grinding / Gear Facility,2023-08-25 10:00:00,2023/08/25,25,Tool Changeover,Coolant pump seal leak,MNT-Sandeep,,6130.43
+DT-0130,MCH-019,WO-00046,BLR Gear Facility,2025-09-04,2025-09-04,25,Unplanned Breakdown,Waiting for castings,MNT-Liu,Drive Belt,2537.39
+DT-0131,MCH-027,WO-00358,Bengaluru Unit 2,13/02/2023,2023-02-13,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Harish,Viton O-Ring,7084.02
+DT-0132,MCH-029,WO-01083,Ichalkaranji Unit 3,2025-01-10,2025-01-10 06:25:00,25,Power / Coolant Fault,Coolant pump seal leak,MNT-Harish,Viton O-Ring,7252.84
+DT-0133,MCH-018,,BLR Gear Facility,2023/06/03,2023-06-03 17:25:00,25,power / coolant fault,Tool insert breakage,MNT-Ravi,Carbide Insert,"₹4,884.88"
+DT-0134,MCH-029,WO-01065,Ichalkaranji Unit 3,08/11/2023,08/11/2023,45,Tool Changeover,Waiting for castings,MNT-Harish,Viton O-Ring,7207.78
+DT-0135,MCH-005,,Bengaluru Unit 1,2025-03-28,2025-03-28,25,Unplanned Breakdown,Spindle encoder alarm,MNT-Ravi,Drive Belt,6215.88
+DT-0136,MCH-001,WO-00726,Bengaluru Unit 1,2025/04/18,2025-04-18,45,Tool Changeover,Spindle encoder alarm,MNT-Ravi,Viton O-Ring,2706.8
+DT-0137,MCH-011,WO-01122,Bengaluru Unit 1,2023-11-22,2023-11-22,45,Unplanned Breakdown,Tool insert breakage,MNT-Ravi,Proximity Sensor,"₹5,771.49"
+DT-0138,MCH-012,WO-01123,Bengaluru Unit 1,27/11/2023,2023-11-27 12:25:00,25,Power / Coolant Fault,Tool insert breakage,MNT-Ganesh,N/A,4745.64
+DT-0139,MCH-014,WO-00728,Bengaluru Unit 1,11-Aug-2023,11/08/2023,90, Material Shortage,Spindle encoder alarm,MNT-Ravi,Drive Belt,"₹9,240.07"
+DT-0140,MCH-004,WO-01169,Bengaluru Unit 1,2023-12-13,13-Dec-2023,25,Unplanned Breakdown,Waiting for castings,MNT-Ganesh,Drive Belt,4848.92
+DT-0141,MCH-012,WO-00081,Bengaluru Unit 1,2023-10-15,15-Oct-2023,45,Tool Changeover,Waiting for castings,MNT-Harish,Drive Belt,9510.31
+DT-0142,MCH-029,WO-00758,Ichalkaranji Unit 3,2024-11-21,2024/11/21,45,Unplanned Breakdown ,Waiting for castings,MNT-Sandeep,Viton O-Ring,3203.78
+DT-0143,MCH-012,WO-01130,Bengaluru Unit 1,08-Oct-2023,08/10/2023,140,Unplanned Breakdown,Hydraulic pressure drop,MNT-Sandeep,Drive Belt,11307.6
+DT-0144,MCH-028,WO-00779,Ichalkaranji Unit 3,2025-08-21,2025-08-21,45,Unplanned Breakdown,Waiting for castings,MNT-Liu,NULL,6164.25
+DT-0145,MCH-014,WO-00835,Bengaluru Unit 1,2024/08/16,2024/08/16,45,Tool Changeover,Waiting for castings,MNT-Ganesh,Proximity Sensor,9925.76
+DT-0146,MCH-006,WO-01228,Bengaluru Unit 1,04-Aug-2023,04-Aug-2023,90,Material Shortage,Tool insert breakage,MNT-Sandeep,N/A,7761.59
+DT-0147,MCH-013,,Bengaluru Unit 1,01-17-2023,17-Jan-2023,25,Material Shortage,Spindle encoder alarm,MNT-Ravi,Drive Belt,4330.56
+DT-0148,MCH-027,,Bengaluru Unit 2,2024-09-27,2024-09-27,25,Tool Changeover,Coolant pump seal leak,MNT-Ravi,Drive Belt,"₹6,849.06"
+DT-0149,MCH-020,WO-00383,Cam Grinding / Gear Facility,2023-03-04,04/03/2023,90,Unplanned Breakdown,Tool insert breakage,MNT-Ganesh,Viton O-Ring,"₹6,284.26"
+DT-0150,MCH-002,,Bengaluru Unit 1,2025-02-11,11-Feb-2025,25,Tool Changeover,Waiting for castings,MNT-Ganesh,Viton O-Ring,8696.83
+DT-0151,MCH-014,,Bengaluru Unit 1,19-Apr-2025,2025-04-19,25,Material Shortage,Coolant pump seal leak,MNT-Sandeep,,"₹4,983.90"
+DT-0152,MCH-025,WO-01273,Bengaluru Unit 2,2025-12-20,20-Dec-2025,45,Planned PM,Hydraulic pressure drop,MNT-Sandeep,,6398.81
+DT-0153,MCH-030,WO-00568,Ichalkaranji Unit 3,10-26-2025,2025-10-26,140,Unplanned Breakdown,Waiting for castings,MNT-Liu,Viton O-Ring,9141.58
+DT-0154,MCH-016,WO-00899,Cam Grinding / Gear Facility,04/04/2024,2024-04-04,25,Unplanned Breakdown,Tool insert breakage,MNT-Ganesh,Drive Belt,2999.68
+DT-0155,MCH-029,WO-01162,Ichalkaranji Unit 3,07-12-2024,07-12-2024,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Liu,N/A,8493.79
+DT-0156,MCH-030,WO-00631,Ichalkaranji Unit 3,02-13-2025,13/02/2025,140,Power / Coolant Fault,Hydraulic pressure drop,MNT-Ganesh,NULL,"₹9,128.58"
+DT-0157,MCH-017,WO-00987,Cam Grinding / Gear Facility,2025-10-06,2025-10-06,25,Tool Changeover,Waiting for castings,MNT-Liu,Viton O-Ring,5898.76
+DT-0158,MCH-011,WO-00639,Bengaluru Unit 1,2024-11-15,2024-11-15,25,Planned Pm,Hydraulic pressure drop,MNT-Sandeep,Drive Belt,5044.7
+DT-0159,MCH-004,,Bengaluru Unit 1,28/05/2024,2024-05-28 02:25:00,25,Power / Coolant Fault,Coolant pump seal leak,MNT-Ganesh,Drive Belt,6234.72
+DT-0160,MCH-009,WO-00009,Bengaluru Unit 1,2023/11/20,2023/11/20,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Harish,Viton O-Ring,5690.96
+DT-0161,MCH-013,WO-00676,Bengaluru Unit 1,10-21-2025,2025-10-21 06:45:00,45,Tool Changeover,Tool insert breakage,MNT-Ravi,Carbide Insert,3292.41
+DT-0162,MCH-011,,Bengaluru Unit 1,2024-06-10 14:00:00,2024/06/10,45,Tool Changeover,Tool insert breakage,MNT-Ravi,Drive Belt,7009.26
+DT-0163,MCH-020,WO-01084,Cam Grinding / Gear Facility,06-16-2025,2025-06-16 05:30:00,90,Unplanned Breakdown,Waiting for castings,MNT-Ganesh,,10736.84
+DT-0164,MCH-024,,Bengaluru Unit 2,2025-03-06,2025-03-06,25,Unplanned Breakdown,Tool insert breakage,MNT-Sandeep,Drive Belt,9057.5
+DT-0165,MCH-017,WO-00889,Cam Grinding / Gear Facility,2025-12-20,12-20-2025,45,Tool Changeover,Spindle encoder alarm,MNT-Liu,Carbide Insert,4873.09
+DT-0166,MCH-032,WO-00768,China Jiaxing,2025-12-16,2025-12-16,45,Tool Changeover,Tool insert breakage,MNT-Harish,Proximity Sensor,5932.24
+DT-0167,MCH-006,WO-00753,Bengaluru Unit 1,07/05/2025,2025-05-07,25,Unplanned Breakdown,Hydraulic pressure drop,MNT-Sandeep,Carbide Insert,4394.74
+DT-0168,MCH-026,,Bengaluru Unit 2,2025-12-08,2025-12-08,25,Tool Changeover,Spindle encoder alarm,MNT-Ravi,Viton O-Ring,5935.03
+DT-0169,MCH-012,,Bengaluru Unit 1,2023-05-16,2023-05-16 03:20:00,140,Tool Changeover,Coolant pump seal leak,MNT-Harish,Viton O-Ring,13990.92
+DT-0170,MCH-023,WO-00209,BLR-Unit-2,2023-08-22,2023-08-22,45,Tool Changeover,Coolant pump seal leak,MNT-Ganesh,NULL,"₹7,983.01"
+DT-0171,MCH-030,,Ichalkaranji Unit 3,19-May-2024,2024/05/19,90,unplanned breakdown,Hydraulic pressure drop,MNT-Ganesh,Carbide Insert,8922.4
+DT-0172,MCH-004,,Bengaluru Unit 1,2023-12-21 05:00:00,2023-12-21,25,Tool Changeover,Tool insert breakage,MNT-Liu,Proximity Sensor,2875.91
+DT-0173,MCH-008,,Bengaluru Unit 1,16/05/2025,2025/05/16,25,Material Shortage,Hydraulic pressure drop,MNT-Liu,Carbide Insert,2391.66
+DT-0174,MCH-012,WO-00832,Bengaluru Unit 1,2023/03/01,2023-03-01,45,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,NULL,8607.61
+DT-0175,MCH-023,WO-00033,BLR-Unit-2,2023-06-07,06-07-2023,45,Tool Changeover,Hydraulic pressure drop,MNT-Liu,Viton O-Ring,"₹8,403.90"
+DT-0176,MCH-011,WO-00844,Bengaluru Unit 1,2024/04/26,26/04/2024,25,Unplanned Breakdown,Tool insert breakage,MNT-Ganesh,Carbide Insert,2671.62
+DT-0177,MCH-028,,Ichalkaranji Unit 3,2025-02-11,02-11-2025,45,  Planned PM  ,Waiting for castings,MNT-Liu,Drive Belt,4855.95
+DT-0178,MCH-012,WO-01123,Bengaluru Unit 1,07-Jan-2025,01-07-2025,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Sandeep,Drive Belt,1839.12
+DT-0179,MCH-002,,Bengaluru Unit 1,2023-03-12,2023-03-12,140,Material Shortage,Spindle encoder alarm,MNT-Ganesh,Drive Belt,10622.73
+DT-0180,MCH-001,WO-01303,Bengaluru Unit 1,2025-05-20,2025/05/20,45,Unplanned Breakdown,Spindle encoder alarm,MNT-Ganesh,Proximity Sensor,5234.28
+DT-0181,MCH-032,WO-00336,China Jiaxing,04-Apr-2023,2023/04/04,25,Unplanned Breakdown,Spindle encoder alarm,MNT-Liu,Viton O-Ring,2548.85
+DT-0182,MCH-026,WO-00807,Bengaluru Unit 2,28/08/2023,2023/08/28,45,Planned PM,Hydraulic pressure drop,MNT-Sandeep,Carbide Insert,"₹5,056.38"
+DT-0183,MCH-021,,BLR-Unit-1,2025-09-12,2025-09-12,45,Unplanned Breakdown,Coolant pump seal leak,MNT-Ravi,Viton O-Ring,3463.37
+DT-0184,MCH-005,WO-00170,Bengaluru Unit 1,2023-11-16,11-16-2023,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,NULL,7224.15
+DT-0185,MCH-002,WO-00983,Bengaluru Unit 1,2023-09-16,2023-09-16,25,Tool Changeover,Tool insert breakage,MNT-Sandeep,Carbide Insert,4275.81
+DT-0186,MCH-002,,Bengaluru Unit 1,2025-05-05,05-05-2025,25,Power / Coolant Fault,Coolant pump seal leak,MNT-Liu,Proximity Sensor,7219.09
+DT-0187,MCH-032,,China Jiaxing,10-02-2023,02/10/2023,140,Material Shortage,Waiting for castings,MNT-Liu,,9339.24
+DT-0188,MCH-016,,Cam Grinding / Gear Facility,2025-03-18 06:00:00,2025-03-18 08:20:00,140,Unplanned Breakdown,Coolant pump seal leak,MNT-Liu,-,10872.14
+DT-0189,MCH-023,WO-00366,BLR-Unit-2,2024-01-13,01-13-2024,90,Planned Pm,Spindle encoder alarm,MNT-Ravi,Viton O-Ring,8416.99
+DT-0190,MCH-017,WO-00157,Cam Grinding / Gear Facility,2024-03-03,2024/03/03,25,Tool Changeover,Hydraulic pressure drop,MNT-Ravi,Proximity Sensor,4711.94
+DT-0191,MCH-005,WO-00427,Bengaluru Unit 1,01/11/2023,2023-11-01,25,Planned PM,Spindle encoder alarm,MNT-Harish,,7363.26
+DT-0192,MCH-003,WO-01026,BLR-Unit-1,06-12-2024,2024-06-12,45,MATERIAL SHORTAGE,Tool insert breakage,MNT-Liu,Drive Belt,8995.79
+DT-0193,MCH-025,WO-00390,Bengaluru Unit 2,2025-08-22,2025-08-22,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Liu,Drive Belt,5190.76
+DT-0194,MCH-029,WO-00792,Ichalkaranji Unit 3,02-Apr-2023,02-Apr-2023,25,  Material Shortage  ,Waiting for castings,MNT-Ravi,Drive Belt,5762.93
+DT-0195,MCH-023,WO-00975,BLR-Unit-2,2023-07-02,2023-07-02,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ganesh,Drive Belt,9210.55
+DT-0196,MCH-031,,CN-Jiaxing,2024/08/25,25/08/2024,90,Tool Changeover,Coolant pump seal leak,MNT-Harish,Proximity Sensor,11918.36
+DT-0197,MCH-013,WO-00702,Bengaluru Unit 1,2025-04-24,2025-04-24,45,unplanned breakdown,Hydraulic pressure drop,MNT-Ganesh,N/A,"₹8,817.91"
+DT-0198,MCH-005,,Bengaluru Unit 1,2023/05/06,2023-05-06,25,Material Shortage,Coolant pump seal leak,MNT-Sandeep,Drive Belt,8140.25
+DT-0199,MCH-015,WO-00802,Bengaluru Unit 1,2025-03-14,14/03/2025,25,Unplanned Breakdown,Tool insert breakage,MNT-Ravi,,"₹5,119.01"
+DT-0200,MCH-022,,Bengaluru Unit 1,2025-06-24,24-Jun-2025,25,Tool Changeover,Spindle encoder alarm,MNT-Ravi,Drive Belt,"₹5,620.84"
+DT-0201,MCH-029,WO-00664,Ichalkaranji Unit 3,12/06/2024,12-Jun-2024,45,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,-,7389.05
+DT-0202,MCH-010,,BLR-Unit-1,06-Jun-2024,06-06-2024,90,MATERIAL SHORTAGE,Spindle encoder alarm,MNT-Sandeep,Viton O-Ring,10749.89
+DT-0203,MCH-025,WO-00322,Bengaluru Unit 2,2024-11-14,11-14-2024,90,Tool Changeover,Spindle encoder alarm,MNT-Ravi,-,6434.95
+DT-0204,MCH-027,WO-00905,Bengaluru Unit 2,2023-02-07,2023-02-07,25,Unplanned Breakdown,Spindle encoder alarm,MNT-Harish,Drive Belt,8624.65
+DT-0205,MCH-012,WO-00979,Bengaluru Unit 1,07/11/2025,2025-11-07,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,Carbide Insert,"₹5,326.50"
+DT-0206,MCH-009,WO-00953,Bengaluru Unit 1,2023/08/22,22/08/2023,90,Unplanned Breakdown,Tool insert breakage,MNT-Harish,NULL,4867.11
+DT-0207,MCH-031,,CN-Jiaxing,2023-12-03,03-Dec-2023,90,Material Shortage,Waiting for castings,MNT-Ganesh,Viton O-Ring,6115.55
+DT-0208,MCH-022,,Bengaluru Unit 1,11-16-2023,2023-11-16 16:25:00,25,Material Shortage,Tool insert breakage,MNT-Sandeep,,"₹8,049.51"
+DT-0209,MCH-029,WO-00188,Ichalkaranji Unit 3,2023/01/03,2023-01-03,25,Unplanned Breakdown,Tool insert breakage,MNT-Liu,Drive Belt,9010.11
+DT-0210,MCH-002,WO-00468,Bengaluru Unit 1,2025-03-08,08-Mar-2025,140,Tool Changeover,Spindle encoder alarm,MNT-Ganesh,Carbide Insert,11876.5
+DT-0211,MCH-019,WO-00181,BLR Gear Facility,17/11/2024,17-Nov-2024,45,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,Proximity Sensor,5483.41
+DT-0212,MCH-020,WO-00650,Cam Grinding / Gear Facility,2024/11/07,11-07-2024,25,Planned PM,Coolant pump seal leak,MNT-Ganesh,Drive Belt,5298.54
+DT-0213,MCH-014,WO-00371,Bengaluru Unit 1,2025-01-02,2025-01-02,25,Tool Changeover,Waiting for castings,MNT-Sandeep,Proximity Sensor,6315.81
+DT-0214,MCH-008,,Bengaluru Unit 1,2024-11-18,2024-11-18 15:45:00,45,Tool Changeover,Waiting for castings,MNT-Ravi,Drive Belt,7725.26
+DT-0215,MCH-028,,Ichalkaranji Unit 3,08-11-2023,2023-08-11,-15,Unplanned Breakdown,Waiting for castings,MNT-Sandeep,Carbide Insert,0.0
+DT-0216,MCH-014,WO-00195,Bengaluru Unit 1,2023-02-16,2023-02-16,45,Material Shortage,Spindle encoder alarm,MNT-Ganesh,-,4263.01
+DT-0217,MCH-009,WO-00766,Bengaluru Unit 1,05/12/2023,05-Dec-2023,25,Tool Changeover,Coolant pump seal leak,MNT-Liu,Drive Belt,7547.51
+DT-0218,MCH-027,WO-00238,Bengaluru Unit 2,2023-08-14 15:00:00,2023/08/14,45,Unplanned Breakdown,Tool insert breakage,MNT-Liu,Carbide Insert,4726.81
+DT-0219,MCH-005,WO-01266,Bengaluru Unit 1,06/11/2025,06/11/2025,25,unplanned breakdown,Tool insert breakage,MNT-Ravi,Proximity Sensor,7443.51
+DT-0220,MCH-029,WO-00185,Ichalkaranji Unit 3,2025-01-24 17:00:00,2025-01-24,90,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,Proximity Sensor,"₹8,189.39"
+DT-0221,MCH-008,,Bengaluru Unit 1,2025-02-24 14:00:00,24-Feb-2025,45,Material Shortage,Coolant pump seal leak,MNT-Ganesh,Drive Belt,7559.16
+DT-0222,MCH-004,WO-00883,Bengaluru Unit 1,28/04/2025,2025-04-28,45,Unplanned Breakdown,Tool insert breakage,MNT-Liu,Drive Belt,4160.76
+DT-0223,MCH-029,WO-00118,Ichalkaranji Unit 3,12-20-2024,2024-12-20,25,unplanned breakdown,Tool insert breakage,MNT-Ganesh,Drive Belt,7681.92
+DT-0224,MCH-028,,Ichalkaranji Unit 3,2025-04-28,28-Apr-2025,45,Tool Changeover,Waiting for castings,MNT-Harish,Proximity Sensor,5436.79
+DT-0225,MCH-007,,Bengaluru Unit 1,12-Feb-2024,02-12-2024,25,Unplanned Breakdown,Tool insert breakage,MNT-Ravi,Viton O-Ring,8655.01
+DT-0226,MCH-003,,BLR-Unit-1,2023-05-02,02/05/2023,25,Tool Changeover,Waiting for castings,MNT-Ravi,Drive Belt,"₹6,466.68"
+DT-0227,MCH-012,WO-00139,Bengaluru Unit 1,2024-01-02 10:00:00,2024/01/02,140,Unplanned Breakdown,Waiting for castings,MNT-Ganesh,Carbide Insert,8929.74
+DT-0228,MCH-017,WO-00531,Cam Grinding / Gear Facility,2025/05/16,16-May-2025,90,Power / Coolant Fault,Waiting for castings,MNT-Ravi,Drive Belt,11979.62
+DT-0229,MCH-009,,Bengaluru Unit 1,06-Apr-2023,2023/04/06,140,Unplanned Breakdown,Waiting for castings,MNT-Sandeep,,12522.82
+DT-0230,MCH-009,WO-00672,Bengaluru Unit 1,2025-01-21 01:00:00,21/01/2025,140,Tool Changeover,Coolant pump seal leak,MNT-Harish,NULL,8126.62
+DT-0231,MCH-001,WO-00657,Bengaluru Unit 1,2023-08-18,08-18-2023,45,Material Shortage,Waiting for castings,MNT-Ravi,Drive Belt,3138.73
+DT-0232,MCH-007,,Bengaluru Unit 1,28-Jan-2025,2025-01-28,90,Material Shortage,Spindle encoder alarm,MNT-Harish,Drive Belt,7153.26
+DT-0233,MCH-006,WO-00063,Bengaluru Unit 1,2023/08/01,2023-08-01,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Sandeep,-,4393.44
+DT-0234,MCH-031,,CN-Jiaxing,12-22-2024,2024-12-22,45,Unplanned Breakdown,Tool insert breakage,MNT-Ganesh,Carbide Insert,2677.66
+DT-0235,MCH-018,WO-01017,BLR Gear Facility,02-28-2024,2024-02-28,25,Planned Pm,Spindle encoder alarm,MNT-Ganesh,Carbide Insert,3029.78
+DT-0236,MCH-014,WO-00925,Bengaluru Unit 1,2024-02-20,2024-02-20,25,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ravi,Proximity Sensor,2561.0
+DT-0237,MCH-011,WO-00552,Bengaluru Unit 1,2023-09-16,2023-09-16,25,Tool Changeover,Hydraulic pressure drop,MNT-Sandeep,Carbide Insert,6284.7
+DT-0238,MCH-008,,Bengaluru Unit 1,2023/10/16,16/10/2023,25,UNPLANNED BREAKDOWN,Hydraulic pressure drop,MNT-Ganesh,NULL,2306.21
+DT-0239,MCH-015,WO-00175,Bengaluru Unit 1,11-09-2025,2025-11-09,45,Planned PM,Spindle encoder alarm,MNT-Harish,Viton O-Ring,9527.56
+DT-0240,MCH-017,,Cam Grinding / Gear Facility,12-15-2023,2023-12-15,45,Material Shortage,Spindle encoder alarm,MNT-Liu,Viton O-Ring,"₹5,422.10"
+DT-0241,MCH-027,WO-00778,Bengaluru Unit 2,09/02/2023,2023-02-09,90,Unplanned Breakdown,Coolant pump seal leak,MNT-Liu,Drive Belt,10216.29
+DT-0242,MCH-015,WO-00900,Bengaluru Unit 1,04-May-2023,2023-05-04,25,Tool Changeover,Waiting for castings,MNT-Liu,Carbide Insert,6792.67
+DT-0243,MCH-019,WO-00447,BLR Gear Facility,14-May-2023,2023-05-14,90,Unplanned Breakdown,Spindle encoder alarm,MNT-Sandeep,Carbide Insert,5421.78
+DT-0244,MCH-032,,China Jiaxing,01-Feb-2025,2025-02-01,45,Unplanned Breakdown,Spindle encoder alarm,MNT-Ganesh,Viton O-Ring,6450.06
+DT-0245,MCH-003,WO-00178,BLR-Unit-1,2023-06-15,2023-06-15,25,Tool Changeover,Waiting for castings,MNT-Harish,Viton O-Ring,3842.37
+DT-0246,MCH-016,WO-00833,Cam Grinding / Gear Facility,2025-12-16,16/12/2025,45,Power / Coolant Fault,Waiting for castings,MNT-Harish,Carbide Insert,9903.14
+DT-0247,MCH-016,WO-01249,Cam Grinding / Gear Facility,2024-12-18 11:00:00,2024-12-18,25,Unplanned Breakdown,Tool insert breakage,MNT-Ravi,Proximity Sensor,5175.44
+DT-0248,MCH-025,WO-00480,Bengaluru Unit 2,07-23-2025,2025-07-23 01:45:00,45,UNPLANNED BREAKDOWN,Hydraulic pressure drop,MNT-Ganesh,,3545.34
+DT-0249,MCH-031,WO-00767,CN-Jiaxing,2024-01-16,16/01/2024,45,Material Shortage,Spindle encoder alarm,MNT-Harish,Proximity Sensor,4345.39
+DT-0250,MCH-016,WO-00656,Cam Grinding / Gear Facility,2023-06-06,06/06/2023,45,Unplanned Breakdown,Tool insert breakage,MNT-Ravi,Viton O-Ring,6291.62
+DT-0251,MCH-010,,BLR-Unit-1,2023/08/05,2023/08/05,90, Unplanned Breakdown,Hydraulic pressure drop,MNT-Sandeep,Viton O-Ring,10239.81
+DT-0252,MCH-023,,BLR-Unit-2,2025-09-26,2025-09-26,45,Unplanned Breakdown,Tool insert breakage,MNT-Sandeep,,7958.21
+DT-0253,MCH-012,WO-01130,Bengaluru Unit 1,2023-10-17,17/10/2023,25,Material Shortage,Hydraulic pressure drop,MNT-Harish,Viton O-Ring,3839.4
+DT-0254,MCH-017,WO-01272,Cam Grinding / Gear Facility,2024-08-13,13-Aug-2024,45,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,NULL,9225.22
+DT-0255,MCH-027,WO-00577,Bengaluru Unit 2,24-Dec-2024,2024-12-24,45,unplanned breakdown,Waiting for castings,MNT-Harish,Proximity Sensor,6203.65
+DT-0256,MCH-018,WO-00396,BLR Gear Facility,2024-02-13,13/02/2024,140,Material Shortage,Tool insert breakage,MNT-Ravi,Viton O-Ring,8609.73
+DT-0257,MCH-028,WO-00592,Ichalkaranji Unit 3,2025-06-01,06-01-2025,45,Material Shortage,Spindle encoder alarm,MNT-Ganesh,Carbide Insert,3089.22
+DT-0258,MCH-022,,Bengaluru Unit 1,15-Mar-2023,15/03/2023,45,Power / Coolant Fault,Waiting for castings,MNT-Ganesh,Proximity Sensor,5508.49
+DT-0259,MCH-015,WO-00174,Bengaluru Unit 1,2023-02-16,2023-02-16,90,  Power / Coolant Fault  ,Tool insert breakage,MNT-Ravi,,10509.12
+DT-0260,MCH-010,WO-01286,BLR-Unit-1,25/07/2023,07-25-2023,90,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,NULL,9507.2
+DT-0261,MCH-031,,CN-Jiaxing,19/08/2023,19/08/2023,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ganesh,Viton O-Ring,5734.52
+DT-0262,MCH-028,WO-00227,Ichalkaranji Unit 3,2023-10-09,2023-10-09,45,Planned PM,Waiting for castings,MNT-Liu,Carbide Insert,5146.9
+DT-0263,MCH-008,,Bengaluru Unit 1,2025-10-21 11:00:00,2025-10-21,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Ganesh,,2919.36
+DT-0264,MCH-015,WO-00298,Bengaluru Unit 1,04-Jun-2024,2024-06-04,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,Proximity Sensor,6595.08
+DT-0265,MCH-024,WO-00584,Bengaluru Unit 2,05/12/2024,2024-12-05 06:25:00,25,Unplanned Breakdown,Waiting for castings,MNT-Ganesh,Viton O-Ring,4791.08
+DT-0266,MCH-002,WO-00101,Bengaluru Unit 1,12/02/2024,2024-02-12,45,Material Shortage,Spindle encoder alarm,MNT-Sandeep,Carbide Insert,4385.84
+DT-0267,MCH-017,WO-01199,Cam Grinding / Gear Facility,2023-04-18,18-Apr-2023,90,Unplanned Breakdown,Tool insert breakage,MNT-Sandeep,Drive Belt,11335.82
+DT-0268,MCH-011,,Bengaluru Unit 1,24/07/2023,24-Jul-2023,45,Tool Changeover,Waiting for castings,MNT-Sandeep,Carbide Insert,6362.58
+DT-0269,MCH-018,,BLR Gear Facility,2023-12-10,2023/12/10,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Liu,Viton O-Ring,3566.48
+DT-0270,MCH-016,WO-00855,Cam Grinding / Gear Facility,2023-06-02,06-02-2023,25,Tool Changeover,Hydraulic pressure drop,MNT-Sandeep,N/A,6938.93
+DT-0271,MCH-029,WO-00093,Ichalkaranji Unit 3,2023/08/05,05/08/2023,90,Unplanned Breakdown,Tool insert breakage,MNT-Harish,Viton O-Ring,8397.18
+DT-0272,MCH-018,,BLR Gear Facility,16-Jan-2024,2024-01-16,90,Unplanned Breakdown,Spindle encoder alarm,MNT-Harish,-,10689.81
+DT-0273,MCH-008,,Bengaluru Unit 1,07-24-2023,24/07/2023,45,Power / Coolant Fault,Coolant pump seal leak,MNT-Liu,Proximity Sensor,"₹7,733.14"
+DT-0274,MCH-002,,Bengaluru Unit 1,05-18-2023,2023-05-18 20:20:00,140,  Tool Changeover  ,Hydraulic pressure drop,MNT-Ravi,Viton O-Ring,7787.36
+DT-0275,MCH-022,,Bengaluru Unit 1,2024-12-07,07/12/2024,140,UNPLANNED BREAKDOWN,Waiting for castings,MNT-Harish,Carbide Insert,7963.36
+DT-0276,MCH-024,WO-00580,Bengaluru Unit 2,2025-04-15,2025/04/15,140,Tool Changeover,Waiting for castings,MNT-Liu,N/A,8822.36
+DT-0277,MCH-021,,BLR-Unit-1,2023-04-04,04-04-2023,45,Tool Changeover,Coolant pump seal leak,MNT-Sandeep,-,5359.05
+DT-0278,MCH-015,WO-00606,Bengaluru Unit 1,2023/07/08,08/07/2023,25,UNPLANNED BREAKDOWN,Tool insert breakage,MNT-Liu,,4027.01
+DT-0279,MCH-027,,Bengaluru Unit 2,07-27-2025,27-Jul-2025,25,Tool Changeover,Coolant pump seal leak,MNT-Sandeep,Viton O-Ring,7326.75
+DT-0280,MCH-014,WO-00728,Bengaluru Unit 1,2023-03-16,2023-03-16,25,Unplanned Breakdown,Waiting for castings,MNT-Sandeep,N/A,1991.91
+DT-0281,MCH-031,WO-00076,CN-Jiaxing,2025-06-08,2025-06-08,140,Unplanned Breakdown,Spindle encoder alarm,MNT-Sandeep,Carbide Insert,7068.01
+DT-0282,MCH-012,WO-00364,Bengaluru Unit 1,2025-06-18,2025-06-18,45,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,Proximity Sensor,8027.4
+DT-0283,MCH-001,,Bengaluru Unit 1,2023/03/06,2023-03-06,25,Tool Changeover,Coolant pump seal leak,MNT-Ravi,Carbide Insert,3561.03
+DT-0284,MCH-015,WO-00298,Bengaluru Unit 1,2025/06/07,07/06/2025,25,Unplanned Breakdown,Tool insert breakage,MNT-Sandeep,-,4568.32
+DT-0285,MCH-030,,Ichalkaranji Unit 3,2023-03-14,2023-03-14,45,Power / Coolant Fault,Waiting for castings,MNT-Sandeep,Carbide Insert,4469.11
+DT-0286,MCH-021,,BLR-Unit-1,10/07/2023,10/07/2023,90,Power / Coolant Fault,Waiting for castings,MNT-Sandeep,Viton O-Ring,11136.86
+DT-0287,MCH-015,WO-00517,Bengaluru Unit 1,14-Aug-2024,2024/08/14,90,Unplanned Breakdown,Spindle encoder alarm,MNT-Ravi,Carbide Insert,9965.69
+DT-0288,MCH-031,WO-00346,CN-Jiaxing,2024-12-07,07/12/2024,45,Unplanned Breakdown,Spindle encoder alarm,MNT-Ganesh,Viton O-Ring,7172.19
+DT-0289,MCH-007,,Bengaluru Unit 1,2023-12-22 10:00:00,22/12/2023,140,Material Shortage,Coolant pump seal leak,MNT-Harish,Drive Belt,13619.54
+DT-0290,MCH-032,,China Jiaxing,10/02/2025,2025-02-10,25,Unplanned Breakdown,Waiting for castings,MNT-Sandeep,,"₹2,459.29"
+DT-0291,MCH-001,WO-01160,Bengaluru Unit 1,2023-10-10,2023-10-10,45,Unplanned Breakdown,Coolant pump seal leak,MNT-Liu,Carbide Insert,4920.13
+DT-0292,MCH-011,,Bengaluru Unit 1,17/11/2023,11-17-2023,140,Tool Changeover,Coolant pump seal leak,MNT-Harish,Drive Belt,10490.84
+DT-0293,MCH-014,WO-00728,Bengaluru Unit 1,19/06/2025,19/06/2025,45,Unplanned Breakdown,Spindle encoder alarm,MNT-Harish,Viton O-Ring,8562.73
+DT-0294,MCH-001,WO-00313,Bengaluru Unit 1,2024-03-18 04:00:00,18/03/2024,140,Power / Coolant Fault,Coolant pump seal leak,MNT-Harish,NULL,11822.69
+DT-0295,MCH-008,,Bengaluru Unit 1,2025-08-08,2025-08-08,45,Power / Coolant Fault,Spindle encoder alarm,MNT-Harish,NULL,7359.59
+DT-0296,MCH-001,WO-00608,Bengaluru Unit 1,26/10/2023,10-26-2023,25,Power / Coolant Fault,Waiting for castings,MNT-Harish,-,5442.55
+DT-0297,MCH-003,,BLR-Unit-1,14/06/2025,2025-06-14,25,Tool Changeover,Waiting for castings,MNT-Sandeep,Carbide Insert,5673.75
+DT-0298,MCH-010,WO-01193,BLR-Unit-1,2025-04-28,2025-04-28,25,unplanned breakdown,Waiting for castings,MNT-Ravi,Carbide Insert,2230.59
+DT-0299,MCH-021,,BLR-Unit-1,2023-04-26,2023-04-26,45,Tool Changeover,Spindle encoder alarm,MNT-Sandeep,NULL,4465.13
+DT-0300,MCH-024,WO-01012,Bengaluru Unit 2,06/07/2025,2025-07-06,45,Unplanned Breakdown,Tool insert breakage,MNT-Harish,Viton O-Ring,9256.86
+DT-0301,MCH-004,,Bengaluru Unit 1,20/07/2024,2024-07-20,25,Unplanned Breakdown,Waiting for castings,MNT-Ravi,Proximity Sensor,3041.2
+DT-0302,MCH-032,WO-00768,China Jiaxing,01-Mar-2023,01/03/2023,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Ganesh,Viton O-Ring,6573.49
+DT-0303,MCH-004,WO-01245,Bengaluru Unit 1,2025-12-09 09:00:00,12-09-2025,45,Planned PM,Tool insert breakage,MNT-Harish,Drive Belt,6352.35
+DT-0304,MCH-020,WO-00348,Cam Grinding / Gear Facility,2023-11-19,2023/11/19,25,Unplanned Breakdown,Tool insert breakage,MNT-Harish,Drive Belt,4162.67
+DT-0305,MCH-011,,Bengaluru Unit 1,28/11/2025,2025-11-28 12:25:00,25,TOOL CHANGEOVER,Spindle encoder alarm,MNT-Ganesh,,"₹9,025.00"
+DT-0306,MCH-026,WO-00491,Bengaluru Unit 2,01-Aug-2023,2023-08-01,140,Unplanned Breakdown,Spindle encoder alarm,MNT-Harish,Viton O-Ring,10436.93
+DT-0307,MCH-023,WO-00830,BLR-Unit-2,2024/02/12,12/02/2024,25,Power / Coolant Fault,Waiting for castings,MNT-Harish,Carbide Insert,5042.3
+DT-0308,MCH-029,WO-01086,Ichalkaranji Unit 3,2024-03-07 14:00:00,2024-03-07,25,Unplanned Breakdown,Hydraulic pressure drop,MNT-Harish,Proximity Sensor,9122.12
+DT-0309,MCH-008,,Bengaluru Unit 1,16-Dec-2025,12-16-2025,25,Unplanned Breakdown,Hydraulic pressure drop,MNT-Harish,Proximity Sensor,7822.32
+DT-0310,MCH-015,,Bengaluru Unit 1,2023/02/17,17-Feb-2023,45,Material Shortage,Waiting for castings,MNT-Sandeep,-,5378.77
+DT-0311,MCH-032,WO-00206,China Jiaxing,08/01/2023,2023-01-08 01:25:00,25,Material Shortage,Waiting for castings,MNT-Ganesh,Carbide Insert,4160.77
+DT-0312,MCH-029,WO-00203,Ichalkaranji Unit 3,05-17-2025,17/05/2025,45,Planned Pm,Tool insert breakage,MNT-Liu,NULL,4273.9
+DT-0313,MCH-001,,Bengaluru Unit 1,2025-09-17,09-17-2025,25,Power / Coolant Fault,Hydraulic pressure drop,MNT-Liu,Proximity Sensor,4044.34
+DT-0314,MCH-010,,BLR-Unit-1,2023-11-02,2023-11-02,25,Tool Changeover,Hydraulic pressure drop,MNT-Sandeep,Viton O-Ring,7026.14
+DT-0315,MCH-032,WO-00768,China Jiaxing,2023-06-15,15-Jun-2023,25,Planned PM,Tool insert breakage,MNT-Sandeep,NULL,6956.63
+DT-0316,MCH-019,WO-00110,BLR Gear Facility,24/06/2025,2025-06-24,25,Unplanned Breakdown,Waiting for castings,MNT-Liu,Proximity Sensor,5012.91
+DT-0317,MCH-022,,Bengaluru Unit 1,2024-12-04 11:00:00,2024-12-04,45,Unplanned Breakdown,Waiting for castings,MNT-Liu,Viton O-Ring,9381.67
+DT-0318,MCH-025,WO-01213,Bengaluru Unit 2,07-Aug-2025,07/08/2025,25,Material Shortage,Tool insert breakage,MNT-Ganesh,,2863.92
+DT-0319,MCH-021,,BLR-Unit-1,2025-07-11 08:00:00,2025/07/11,45,Power / Coolant Fault,Coolant pump seal leak,MNT-Ganesh,Drive Belt,6157.29
+DT-0320,MCH-020,WO-00384,Cam Grinding / Gear Facility,08/09/2025,2025-09-08,25,Tool Changeover,Waiting for castings,MNT-Liu,Viton O-Ring,2679.07
+DT-0321,MCH-005,WO-00269,Bengaluru Unit 1,12-09-2023,2023-12-09,90,Tool Changeover,Spindle encoder alarm,MNT-Ravi,Drive Belt,11762.61
+DT-0322,MCH-023,WO-00278,BLR-Unit-2,2025-08-06,2025-08-06,90,Material Shortage,Spindle encoder alarm,MNT-Ganesh,Carbide Insert,10757.08
+DT-0323,MCH-023,WO-00686,BLR-Unit-2,2024-03-16,16-Mar-2024,90,Tool Changeover,Coolant pump seal leak,MNT-Liu,Carbide Insert,6449.06
+DT-0324,MCH-028,,Ichalkaranji Unit 3,15/02/2023,2023/02/15,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Harish,,2483.98
+DT-0325,MCH-028,WO-00027,Ichalkaranji Unit 3,2024-05-17,2024/05/17,25,Power / Coolant Fault,Tool insert breakage,MNT-Liu,-,1901.55
+DT-0326,MCH-006,WO-01010,Bengaluru Unit 1,22-Oct-2024,22/10/2024,90,Unplanned Breakdown,Spindle encoder alarm,MNT-Sandeep,Carbide Insert,8575.47
+DT-0327,MCH-013,WO-01131,Bengaluru Unit 1,2024-08-12,2024-08-12,90,Tool Changeover,Hydraulic pressure drop,MNT-Liu,N/A,5948.08
+DT-0328,MCH-009,WO-00956,Bengaluru Unit 1,2023-05-13,2023-05-13,25,Material Shortage,Coolant pump seal leak,MNT-Ganesh,,2738.57
+DT-0329,MCH-014,,Bengaluru Unit 1,21/01/2025,2025-01-21,25,power / coolant fault,Waiting for castings,MNT-Sandeep,Viton O-Ring,1773.21
+DT-0330,MCH-015,WO-00909,Bengaluru Unit 1,2024-01-04,01-04-2024,90,Unplanned Breakdown ,Coolant pump seal leak,MNT-Sandeep,Carbide Insert,11226.18
+DT-0331,MCH-007,,Bengaluru Unit 1,2025/06/21,2025/06/21,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Ganesh,Carbide Insert,4185.67
+DT-0332,MCH-030,,Ichalkaranji Unit 3,24/12/2025,24/12/2025,45,Unplanned Breakdown ,Waiting for castings,MNT-Sandeep,NULL,3677.7
+DT-0333,MCH-021,,BLR-Unit-1,2025-12-03,2025/12/03,45,Unplanned Breakdown,Hydraulic pressure drop,MNT-Harish,N/A,9621.61
+DT-0334,MCH-007,,Bengaluru Unit 1,17/12/2024,17/12/2024,25,Planned PM,Tool insert breakage,MNT-Harish,Carbide Insert,4156.83
+DT-0335,MCH-007,,Bengaluru Unit 1,18/08/2025,2025-08-18,25,Unplanned Breakdown,Coolant pump seal leak,MNT-Ravi,Viton O-Ring,"₹2,934.83"
+DT-0336,MCH-030,,Ichalkaranji Unit 3,2023-12-23,2023-12-23,90,Unplanned Breakdown,Spindle encoder alarm,MNT-Ganesh,Carbide Insert,6757.45
+DT-0337,MCH-001,WO-00749,Bengaluru Unit 1,2025-09-05,05/09/2025,90,Unplanned Breakdown,Coolant pump seal leak,MNT-Liu,Drive Belt,11051.7
+DT-0338,MCH-009,,Bengaluru Unit 1,2024-07-23 13:00:00,2024/07/23,45,Unplanned Breakdown,Spindle encoder alarm,MNT-Sandeep,Carbide Insert,6000.94
+DT-0007,MCH-014,WO-00925,Bengaluru Unit 1,2023-09-10,2023-09-10,90,Planned PM,Spindle encoder alarm,MNT-Harish,N/A,8690.38
+DT-0066,MCH-010,WO-01193,BLR-Unit-1,2024-04-03,2024-04-03,90, Material Shortage,Spindle encoder alarm,MNT-Harish,Drive Belt,11466.04
+DT-0151,MCH-014,,Bengaluru Unit 1,19-Apr-2025,2025-04-19,25,Material Shortage,Coolant pump seal leak,MNT-Sandeep,,"₹4,983.90"
+DT-0271,MCH-029,WO-00093,Ichalkaranji Unit 3,2023/08/05,05/08/2023,90,Unplanned Breakdown,Tool insert breakage,MNT-Harish,Viton O-Ring,8397.18

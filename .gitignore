@@ -1,9 +1,10 @@
-﻿.env
+.env
 .env.*
 !.env.example
+
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
+
 .venv/
 venv/
-logs/
-source_data/raw/
