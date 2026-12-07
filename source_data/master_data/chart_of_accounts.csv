@@ -1,0 +1,13 @@
+account_code,account_name,account_type,account_category,normal_balance,validation_status
+1010,Bank - HDFC / SBI Export,Asset,Cash & Bank,Debit,NEEDS_VALIDATION_MULTI_LABEL_IN_GL
+1010,Bank - HDFC Corporate,Asset,Cash & Bank,Debit,NEEDS_VALIDATION_MULTI_LABEL_IN_GL
+1100,Accounts Receivable,Asset,Accounts Receivable,Debit,CONFIRMED
+1200,Inventory - Raw Material,Asset,Inventory,Debit,CONFIRMED
+1300,GST Input Tax Credit,Asset,Tax Receivable / GST ITC,Debit,CONFIRMED
+2100,Accounts Payable,Liability,Accounts Payable,Credit,CONFIRMED
+2200,GST Output Payable,Liability,Tax Payable / GST Output,Credit,CONFIRMED
+4000,Domestic Sales Revenue,Revenue,Domestic Operating Revenue,Credit,CONFIRMED
+4100,Export Sales Revenue,Revenue,Export Operating Revenue,Credit,CONFIRMED
+6100,OpEx - CNC Maintenance & Spares,Expense,Operating Expenses (OpEx),Debit,NEEDS_VALIDATION_MULTI_LABEL_IN_GL
+6100,OpEx - Exhibition & Marketing,Expense,Operating Expenses (OpEx),Debit,NEEDS_VALIDATION_MULTI_LABEL_IN_GL
+6100,OpEx - Freight & Forwarding,Expense,Operating Expenses (OpEx),Debit,NEEDS_VALIDATION_MULTI_LABEL_IN_GL

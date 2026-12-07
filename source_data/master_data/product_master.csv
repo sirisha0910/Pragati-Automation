@@ -1,0 +1,35 @@
+product_id,sku_code,product_name,category,sub_category,unit_price_inr,unit_price_usd,unit_price_eur,standard_lead_time_days,manufacturing_plant,weight_kg,is_active,launch_date
+PRD-001,PA-BTP-050,BTP-50 Bi-Directional Tool Turret,tool_turret,Electromechanical BTP,185000,2215.57,2051.0,14,Bengaluru Unit 1 & 2,42.0,TRUE,2012/04/01
+PRD-002,PA-BTP-063,BTP-63 Bi-Directional Tool Turret,Tool Turret ,Electromechanical BTP,"₹225,000.00",2694.61,2494.46,60,Bengaluru Unit 1 & 2,58.0,TRUE,01/04/2012
+PRD-003,PA-BTP-080,BTP-80 Bi-Directional Tool Turret,Tool Turret ,Electromechanical BTP,285000,3413.17,3159.65,60,Bengaluru Unit 1 & 2,85.0,Yes,2013-06-15
+PRD-004,PA-BTP-100,BTP-100 Bi-Directional Tool Turret,Tool Turret,Electromechanical BTP,365000,4371.26,4046.56,21,Bengaluru Unit 1 & 2,125.0,1,2013-06-15
+PRD-005,PA-BTP-125,BTP-125 Bi-Directional Tool Turret,Tool Turret,Electromechanical BTP,495000,5928.14,5487.8,14,Bengaluru Unit 1 & 2,190.0,TRUE,2015-01-10
+PRD-006,PA-BTP-160,BTP-160 Heavy Duty Tool Turret,Tool Turret,Electromechanical BTP,680000,8143.71,7538.8,45,Bengaluru Unit 1 & 2,295.0,TRUE,2016/09/01
+PRD-007,PA-HTP-080,HTP-80 Hydraulic Tool Turret,Tool Turret,Hydraulic HTP,310000,3712.57,3436.81,60,Bengaluru Unit 1 & 2,92.0,TRUE,03-20-2016
+PRD-008,PA-HTP-100,HTP-100 Hydraulic Tool Turret,Tool Turret,Hydraulic HTP,395000,4730.54,4379.16,30,Bengaluru Unit 1 & 2,138.0,TRUE,20/03/2016
+PRD-009,PA-STP-063,STP-63 High-Speed Servo Turret,tool_turret,Servo STP,340000,4071.86,3769.4,30,Bengaluru Unit 1 & 2,64.0,1,07-12-2019
+PRD-010,PA-STP-080,STP-80 High-Speed Servo Turret,Tool Turret,Servo STP,425000,5089.82,4711.75,60,Bengaluru Unit 1 & 2,95.0,TRUE,2019-07-12
+PRD-011,PA-STP-100,STP-100 High-Speed Servo Turret,Tool Turret,Servo STP,540000,6467.07,5986.7,60,Bengaluru Unit 1 & 2,142.0,TRUE,2020/02/01
+PRD-012,PA-DST-080,DST-80 Live Tool Turret (VDI-30),Tool Turret,Live / Driven Turret,"₹690,000.00",8263.47,7649.67,30,Bengaluru Unit 1 & 2,118.0,TRUE,05-18-2021
+PRD-013,PA-DST-100,DST-100 Live Tool Turret (VDI-40),Tool Turret,Live / Driven Turret,840000,10059.88,9312.64,21,Bengaluru Unit 1 & 2,165.0,TRUE,2021-05-18
+PRD-014,PA-SMT-100,SMT-100 BMT-55 Servo Mill Turret,Tool Turret,Live / Driven Turret,920000,11017.96,10199.56,21,Bengaluru Unit 1 & 2,178.0,TRUE,01/11/2022
+PRD-015,PA-ATC-D20,Drum ATC-20 (BT40 High Speed),Automatic Tool Changer,Drum Type ATC,460000,5508.98,5099.78,30,Bengaluru Unit 1 & 2,210.0,TRUE,2017-08-10
+PRD-016,PA-ATC-D24,Drum ATC-24 (BT40 Servo),Automatic Tool Changer,Drum Type ATC,525000,6287.43,5820.4,14,Bengaluru Unit 1 & 2,245.0,TRUE,2018-04-22
+PRD-017,PA-ATC-D30,Drum ATC-30 (BT40/HSK-A63),Automatic Tool Changer,Drum Type ATC,615000,7365.27,6818.18,45,China Jiaxing,290.0,TRUE,09-14-2020
+PRD-018,PA-ATC-C40,Chain ATC-40 (HMC BT50),Automatic Tool Changer,Chain Type ATC,980000,11736.53,10864.75,60,Bengaluru Unit 1 & 2,520.0,TRUE,2018-11-05
+PRD-019,PA-ATC-C60,Chain ATC-60 (HMC BT50/HSK),Automatic Tool Changer,Chain Type ATC,1320000,15808.38,14634.15,14,Bengaluru Unit 1 & 2,710.0,TRUE,2021-03-10
+PRD-020,PA-PCC-PHS110,PHS-110 High-Speed Hollow Cylinder,Power Chucking Cylinder,Hollow Hydraulic,68000,814.37,753.88,5,Ichalkaranji Unit 3,18.5,TRUE,2014-06-01
+PRD-021,PA-PCC-PHS150,PHS-150 High-Speed Hollow Cylinder,Power Chucking Cylinder,Hollow Hydraulic,89000,1065.87,986.7,7,Ichalkaranji Unit 3,26.0,TRUE,2014-06-01
+PRD-022,PA-PCC-PSS130,PSS-130 Solid Rotating Cylinder,Power Chuck Cylinder,Solid Hydraulic,62000,742.51,687.36,5,Ichalkaranji Unit 3,16.0,TRUE,2015-08-15
+PRD-023,PA-PCC-P105,P-105 Compact Pneumatic Cylinder,Power Chuck Cylinder,Pneumatic,54000,646.71,598.67,5,Ichalkaranji Unit 3,13.5,TRUE,2017-01-20
+PRD-024,PA-TD-VDI30-8,VDI-30 8-Station Tool Disc,Tool Disc & Holder,VDI Tool Disc,48000,574.85,532.15,14,Bengaluru Unit 1 & 2,22.0,TRUE,2015-05-01 00:00:00
+PRD-025,PA-TD-VDI40-12,VDI-40 12-Station Tool Disc,Tool Disc & Holder,VDI Tool Disc,72000,862.28,798.23,7,Bengaluru Unit 1 & 2,34.0,TRUE,01-May-2015
+PRD-026,PA-TD-BTP80-8,BTP-80 Standard Slotted Disc,Tool Disc & Holder,Slotted Tool Disc,"₹38,000.00",455.09,421.29,14,Bengaluru Unit 1 & 2,-,TRUE,2014-02-11
+PRD-027,PA-TH-BMT45-KIT,BMT-45 Driven & Static Holder Kit,Tool Disc & Holder,Tool Holders,"₹115,000.00",1377.25,1274.94,5,Bengaluru Unit 1 & 2,14.0,TRUE,2020-07-01
+PRD-028,PA-TH-VDI30-AX,VDI-30 Axial Driven Tool Holder,Tool Disc & Holder,Tool Holders,44000,526.95,487.8,7,Bengaluru Unit 1 & 2,4.2,true,01-Jul-2020
+PRD-029,PA-RIT-200,RIT-200 Precision Rotary Index Table,Index Table,3-Piece Coupling Table,385000,4610.78,4268.29,60,Cam Grinding / Gear Facility,110.0,TRUE,2019-10-01
+PRD-030,PA-RIT-320,RIT-320 Heavy Rotary Index Table,Index Table,3-Piece Coupling Table,560000,6706.59,6208.43,45,Cam Grinding / Gear Facility,215.0,TRUE,12-01-2020
+PRD-031,PA-SPR-BTP-KIT,BTP Turret Overhaul & Seal Spare Kit,Aftermarket Spares,Aftermarket Spares,24500,293.41,271.62,5,Bengaluru Unit 1 & 2,3.5,TRUE,01/01/2016
+PRD-032,PA-RET-BTP80,BTP-80 CNC Lathe Retrofit Package,Retrofit Kit,Modernization Kit,315000,3772.46,3492.24,7,Bengaluru Unit 1 & 2,94.0,1,2018-06-01
+PRD-004,PA-BTP-100,BTP-100 Bi-Directional Tool Turret  ,Tool Turret,Electromechanical BTP,365000,4371.26,4046.56,21,Bengaluru Unit 1 & 2,125.0,1,2013-06-15
+PRD-015,PA-ATC-D20,Drum ATC-20 (BT40 High Speed),Automatic Tool Changer,Drum Type ATC,460000,5508.98,5099.78,30,Bengaluru Unit 1 & 2,210.0,TRUE,2017-08-10
