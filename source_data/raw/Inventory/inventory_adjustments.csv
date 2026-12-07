@@ -1,0 +1,165 @@
+adjustment_id,adjustment_date,warehouse_id,item_type,item_code,batch_or_serial,uom,system_qty,physical_counted_qty,variance_qty,variance_value_inr,reason_code,approved_by,audit_status
+ADJ-2025-0001,20-Jul-2025,WH-005,Raw Material,MAT-202,CNT-2025-001,NOS,263,248,-15,-100941.75,Corrosion / Rust Scrap,VP Supply Chain,Approved
+ADJ-2025-0002,02-19-2025,WH-002,Raw Material,MAT-101,CNT-2025-002,KG,185,177,-8,-1774.96,Obsolete Part Write-off,Audit Lead,Approved
+ADJ-2025-0003,10-01-2025,WH-003,Raw Material,MAT-701,CNT-2025-003,LOT,244,236,-8,-101835.36,Corrosion / Rust Scrap,VP Supply Chain,Approved
+ADJ-2025-0004,2025-04-20 00:00:00,WH-003,Raw Material,MAT-103,CNT-2025-004,KG,186,183,-3,-571.41,Cycle Count Variance,VP Supply Chain,Approved
+ADJ-2023-0005,11/02/2023,WH-002,Raw Material,MAT-601,CNT-2023-005,SET,206,203,-3,-28649.73,Obsolete Part Write-off,Plant Controller,Approved
+ADJ-2025-0006,2025-08-26,WH-010,Finished Goods,PRD-024,CNT-2025-006,NOS,8,6,-2,-59520.0,Found Unrecorded Stock,Plant Controller,Approved
+ADJ-2024-0007,2024-10-02,WH-001,Raw Material,MAT-303,CNT-2024-007,NOS,133,135,2,28333.38,Found Unrecorded Stock,VP Supply Chain,Approved
+ADJ-2024-0008,2024-06-04,WH-006,Finished Goods,PRD-023,CNT-2024-008,NOS,24,22,-2,-66960.0,Corrosion / Rust Scrap,VP Supply Chain,Approved
+ADJ-2023-0009,07-22-2023,WH-002,Raw Material,MAT-101,CNT-2023-009,KG,120,125,5,1109.35,Found Unrecorded Stock,Audit Lead,Posted
+ADJ-2025-0010,2025-07-09 00:00:00,WH-013,Raw Material,MAT-402,CNT-2025-010,NOS,126,123,-3,-52020.15,Corrosion / Rust Scrap,Plant Controller,Approved
+ADJ-2025-0011,01-28-2025,WH-005,Raw Material,MAT-301,CNT-2025-011,SET,180,177,-3,-12491.01,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2025-0012,08/04/2025,WH-013,Raw Material,MAT-402,CNT-2025-012,NOS,205,202,-3,-52020.15,Found Unrecorded Stock,Plant Controller,Approved
+ADJ-2023-0013,2023-10-21,WH-011,Finished Goods,PRD-004,CNT-2023-013,NOS,4,2,-2,"₹-452,600.00",Found Unrecorded Stock,Plant Controller,Approved
+ADJ-2024-0014,2024-01-05,WH-006,Finished Goods,PRD-020,CNT-2024-014,NOS,16,15,-1,-42160.0,Corrosion / Rust Scrap,VP Supply Chain,Approved
+ADJ-2023-0015,2023-09-10,WH-009,Finished Goods,PRD-025,CNT-2023-015,NOS,11,12,1,44640.0,Cycle Count Variance,Plant Controller,Posted
+ADJ-2025-0016,2025/03/03,WH-002,Raw Material,MAT-601,CNT-2025-016,SET,226,228,2,19099.82,Obsolete Part Write-off,Audit Lead,Approved
+ADJ-2024-0017,2024-02-18,WH-005,Raw Material,MAT-301,CNT-2024-017,SET,236,221,-15,-62455.05,Corrosion / Rust Scrap,,Pending Approval
+ADJ-2024-0018,2024-03-03,WH-006,Finished Goods,PRD-011,CNT-2024-018,NOS,12,10,-2,-669600.0,Found Unrecorded Stock,Audit Lead,Posted
+ADJ-2023-0019,24/06/2023,WH-002,Raw Material,MAT-501,CNT-2023-019,KG,165,150,-15,-6099.9,Corrosion / Rust Scrap,Plant Controller,Approved
+ADJ-2024-0020,2024-11-05,WH-005,Raw Material,MAT-202,CNT-2024-020,NOS,73,78,5,33647.25,Corrosion / Rust Scrap,Audit Lead,Posted
+ADJ-2025-0021,03-22-2025,WH-003,Raw Material,MAT-103,CNT-2025-021,KG,162,167,5,952.35,Corrosion / Rust Scrap,Audit Lead,Posted
+ADJ-2024-0022,2024/05/18,WH-003,Raw Material,MAT-302,CNT-2024-022,SET,66,68,2,3694.6,Obsolete Part Write-off,,Pending Approval
+ADJ-2024-0023,17/06/2024,WH-002,Raw Material,MAT-501,CNT-2024-023,KG,34,26,-8,-3253.28,Corrosion / Rust Scrap,Audit Lead,Approved
+ADJ-2025-0024,13-Mar-2025,WH-002,Raw Material,MAT-501,CNT-2025-024,KG,35,37,2,813.32,Damaged in Handling,VP Supply Chain,Posted
+ADJ-2024-0025,09/03/2024,WH-002,Raw Material,MAT-501,CNT-2024-025,KG,243,228,-5,-2033.3,Found Unrecorded Stock,VP Supply Chain,Approved
+ADJ-2023-0026,2023-08-07 00:00:00,WH-005,Raw Material,MAT-201,CNT-2023-026,NOS,160,162,2,16167.88,Damaged in Handling,Audit Lead,Approved
+ADJ-2025-0027,2025-09-09,WH-008,Finished Goods,PRD-003,CNT-2025-027,NOS,19,17,-2,-353400.0,Damaged in Handling,Audit Lead,Approved
+ADJ-2023-0028,2023-12-28,WH-010,Finished Goods,PRD-008,CNT-2023-028,NOS,8,6,-2,-489800.0,Cycle Count Variance,Plant Controller,Approved
+ADJ-2024-0029,12/09/2024,WH-005,Raw Material,MAT-102,CNT-2024-029,KG,246,238,-8,-1896.08,Damaged in Handling,Audit Lead,Approved
+ADJ-2024-0030,2024-05-01,WH-002,Raw Material,MAT-101,CNT-2024-030,KG,214,219,5,1109.35,Corrosion / Rust Scrap,VP Supply Chain,Approved
+ADJ-2025-0031,2025-07-18,WH-003,Raw Material,MAT-103,CNT-2025-031,KG,50,42,-8,-1523.76,Obsolete Part Write-off,Audit Lead,Approved
+ADJ-2023-0032,06/11/2023,WH-001,Raw Material,MAT-303,CNT-2023-032,NOS,162,159,-3,-42500.07,Damaged in Handling,Plant Controller,Approved
+ADJ-2025-0033,11-Mar-2025,WH-002,Raw Material,MAT-501,CNT-2025-033,KG,293,290,-3,-1219.98,Cycle Count Variance,Plant Controller,Approved
+ADJ-2025-0034,2025-09-24,WH-006,Finished Goods,PRD-029,CNT-2025-034,NOS,3,4,1,238700.0,Obsolete Part Write-off,VP Supply Chain,Approved
+ADJ-2024-0035,2024-06-28,WH-007,Raw Material,MAT-401,CNT-2024-035,NOS,41,33,-8,-241616.64,Cycle Count Variance,Audit Lead,Approved
+ADJ-2023-0036,09-19-2023,WH-010,Finished Goods,PRD-017,CNT-2023-036,NOS,25,23,-2,-762600.0,Found Unrecorded Stock,Audit Lead,Posted
+ADJ-2023-0037,17/04/2023,WH-003,Raw Material,MAT-103,CNT-2023-037,KG,138,143,5,952.35,Obsolete Part Write-off,Audit Lead,Approved
+ADJ-2023-0038,2023-05-25,WH-003,Raw Material,MAT-302,CNT-2023-038,SET,181,186,5,9236.5,Corrosion / Rust Scrap,VP Supply Chain,Posted
+ADJ-2023-0039,2023-04-14,WH-002,Raw Material,MAT-101,CNT-2023-039,KG,100,92,-8,-1774.96,Obsolete Part Write-off,Audit Lead,Posted
+ADJ-2025-0040,2025-06-21,WH-005,Raw Material,MAT-102,CNT-2025-040,KG,33,38,5,1185.05,Found Unrecorded Stock,VP Supply Chain,Approved
+ADJ-2024-0041,2024-03-01,WH-003,Raw Material,MAT-302,CNT-2024-041,SET,151,143,-8,-14778.4,Damaged in Handling,Plant Controller,Approved
+ADJ-2023-0042,2023/12/15,WH-006,Finished Goods,PRD-023,CNT-2023-042,NOS,20,18,-2,-66960.0,Obsolete Part Write-off,Audit Lead,Posted
+ADJ-2025-0043,2025-11-05,WH-013,Raw Material,MAT-402,CNT-2025-043,NOS,131,128,-3,-52020.15,Obsolete Part Write-off,Plant Controller,Approved
+ADJ-2024-0044,2024-02-07,WH-002,Raw Material,MAT-501,CNT-2024-044,KG,293,295,2,813.32,Obsolete Part Write-off,Plant Controller,Approved
+ADJ-2023-0045,18-Jun-2023,WH-007,Raw Material,MAT-401,CNT-2023-045,NOS,39,41,2,60404.16,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2023-0046,2023-04-15,WH-006,Finished Goods,PRD-022,CNT-2023-046,NOS,14,13,-1,-38440.0,Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2023-0047,2023-02-04,WH-003,Raw Material,MAT-302,CNT-2023-047,SET,157,162,5,9236.5,Found Unrecorded Stock,Plant Controller,Approved
+ADJ-2023-0048,17/12/2023,WH-005,Raw Material,MAT-301,CNT-2023-048,SET,131,133,2,8327.34,Cycle Count Variance,Audit Lead,Posted
+ADJ-2025-0049,04-03-2025,WH-005,Raw Material,MAT-102,CNT-2025-049,KG,158,150,-8,-1896.08,Obsolete Part Write-off,Audit Lead,Approved
+ADJ-2025-0050,2025-11-06,WH-007,Raw Material,MAT-401,CNT-2025-050,NOS,79,81,2,60404.16,Damaged in Handling,Plant Controller,Posted
+ADJ-2024-0051,04-09-2024,WH-005,Raw Material,MAT-301,CNT-2024-051,SET,142,147,5,20818.35,Obsolete Part Write-off,VP Supply Chain,Approved
+ADJ-2025-0052,2025-10-27,WH-002,Raw Material,MAT-601,CNT-2025-052,SET,272,274,2,"₹19,099.82",Damaged in Handling,Plant Controller,Approved
+ADJ-2023-0053,2023-01-14 00:00:00,WH-005,Raw Material,MAT-102,CNT-2023-053,KG,26,23,-3,-711.03,Damaged in Handling,Audit Lead,Approved
+ADJ-2023-0054,2023-12-27,WH-003,Raw Material,MAT-103,CNT-2023-054,KG,81,66,-15,-2857.05,Damaged in Handling,Audit Lead,Approved
+ADJ-2023-0055,2023-06-05,WH-002,Raw Material,MAT-502,CNT-2023-055,SET,195,200,5,3402.15,Damaged in Handling,,Pending Approval
+ADJ-2025-0056,2025/02/08,WH-010,Finished Goods,PRD-010,CNT-2025-056,NOS,10,11,1,263500.0,Damaged in Handling,Audit Lead,Approved
+ADJ-2025-0057,2025/02/03,WH-002,Raw Material,MAT-601,CNT-2025-057,SET,265,267,2,19099.82,Cycle Count Variance,Plant Controller,Posted
+ADJ-2023-0058,2023-09-27,WH-007,Raw Material,MAT-401,CNT-2023-058,NOS,204,201,-3,-90606.24,Cycle Count Variance,Audit Lead,Approved
+ADJ-2025-0059,2025-01-22,WH-002,Raw Material,MAT-601,CNT-2025-059,SET,133,135,2,19099.82,Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2023-0060,11-16-2023,WH-005,Raw Material,MAT-102,CNT-2023-060,KG,168,173,5,1185.05,Damaged in Handling,Plant Controller,Approved
+ADJ-2025-0061,2025-12-02,WH-006,Finished Goods,PRD-018,CNT-2025-061,NOS,12,13,1,607600.0,Corrosion / Rust Scrap,,Pending Approval
+ADJ-2024-0062,2024-01-21,WH-005,Raw Material,MAT-301,CNT-2024-062,SET,176,168,-8,"₹-33,309.36",Cycle Count Variance,VP Supply Chain,Approved
+ADJ-2025-0063,2025-05-26,WH-001,Raw Material,MAT-303,CNT-2025-063,NOS,156,148,-8,"₹-113,333.52",Damaged in Handling,Plant Controller,Approved
+ADJ-2023-0064,2023/03/28,WH-011,Finished Goods,PRD-032,CNT-2023-064,NOS,3,1,-2,"₹-390,600.00",Found Unrecorded Stock,VP Supply Chain,Posted
+ADJ-2024-0065,11-26-2024,WH-002,Raw Material,MAT-501,CNT-2024-065,KG,291,288,-3,-1219.98,Obsolete Part Write-off,Audit Lead,Approved
+ADJ-2023-0066,2023-05-26,WH-003,Raw Material,MAT-103,CNT-2023-066,KG,207,192,-15,-2857.05,Cycle Count Variance,Plant Controller,Posted
+ADJ-2023-0067,2023-05-08,WH-006,Finished Goods,PRD-005,CNT-2023-067,NOS,14,13,-1,-306900.0,Cycle Count Variance,VP Supply Chain,Posted
+ADJ-2024-0068,2024/11/08,WH-011,Finished Goods,PRD-032,CNT-2024-068,NOS,21,22,1,"₹195,300.00",Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2025-0069,2025/11/10,WH-005,Raw Material,MAT-202,CNT-2025-069,NOS,153,145,-8,-53835.6,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2025-0070,21-May-2025,WH-002,Raw Material,MAT-502,CNT-2025-070,SET,219,216,-3,"₹-2,041.29",Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2023-0071,03/09/2023,WH-003,Raw Material,MAT-103,CNT-2023-071,KG,204,196,-8,-1523.76,Cycle Count Variance,Plant Controller,Approved
+ADJ-2025-0072,2025-09-16,WH-005,Raw Material,MAT-202,CNT-2025-072,NOS,281,273,-8,-53835.6,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2023-0073,2023-10-02 00:00:00,WH-001,Raw Material,MAT-303,CNT-2023-073,NOS,170,175,5,70833.45,Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2025-0074,02-11-2025,WH-003,Raw Material,MAT-103,CNT-2025-074,KG,224,229,5,₹952.35,Found Unrecorded Stock,Plant Controller,Approved
+ADJ-2025-0075,2025-05-06 00:00:00,WH-005,Raw Material,MAT-301,CNT-2025-075,SET,233,218,-15,-62455.05,Cycle Count Variance,VP Supply Chain,Approved
+ADJ-2023-0076,2023-06-02,WH-003,Raw Material,MAT-701,CNT-2023-076,LOT,280,282,2,25458.84,Cycle Count Variance,,Pending Approval
+ADJ-2024-0077,2024-07-26,WH-002,Raw Material,MAT-502,CNT-2024-077,SET,52,57,5,"₹3,402.15",Cycle Count Variance,Plant Controller,Approved
+ADJ-2024-0078,10-Jun-2024,WH-009,Finished Goods,PRD-025,CNT-2024-078,NOS,14,12,-2,-89280.0,Corrosion / Rust Scrap,VP Supply Chain,Posted
+ADJ-2023-0079,2023-11-28 00:00:00,WH-004,Finished Goods,PRD-019,CNT-2023-079,NOS,11,12,1,818400.0,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2024-0080,06/04/2024,WH-005,Raw Material,MAT-201,CNT-2024-080,NOS,26,18,-8,-64671.52,Obsolete Part Write-off,,Pending Approval
+ADJ-2023-0081,2023/04/03,WH-007,Raw Material,MAT-401,CNT-2023-081,NOS,153,145,-8,-241616.64,Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2023-0082,2023/11/04,WH-002,Raw Material,MAT-501,CNT-2023-082,KG,295,297,2,813.32,Cycle Count Variance,VP Supply Chain,Approved
+ADJ-2025-0083,2025-12-08,WH-005,Raw Material,MAT-201,CNT-2025-083,NOS,227,229,2,16167.88,Cycle Count Variance,Audit Lead,Approved
+ADJ-2023-0084,2023/01/18,WH-013,Raw Material,MAT-402,CNT-2023-084,NOS,117,122,5,"₹86,700.25",Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2024-0085,2024-06-03,WH-010,Finished Goods,PRD-024,CNT-2024-085,NOS,16,17,1,29760.0,Obsolete Part Write-off,VP Supply Chain,Posted
+ADJ-2024-0086,2024/12/05,WH-003,Raw Material,MAT-103,CNT-2024-086,KG,230,227,-3,-571.41,Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2025-0087,2025/10/11,WH-006,Finished Goods,PRD-029,CNT-2025-087,NOS,17,18,1,238700.0,Damaged in Handling,Plant Controller,Approved
+ADJ-2025-0088,2025-08-05 00:00:00,WH-003,Raw Material,MAT-302,CNT-2025-088,SET,273,265,-8,-14778.4,Corrosion / Rust Scrap,Audit Lead,Posted
+ADJ-2023-0089,25/07/2023,WH-001,Raw Material,MAT-303,CNT-2023-089,NOS,286,288,2,28333.38,Corrosion / Rust Scrap,Audit Lead,Approved
+ADJ-2025-0090,2025-10-04,WH-007,Raw Material,MAT-401,CNT-2025-090,NOS,190,187,-3,-90606.24,Obsolete Part Write-off,Audit Lead,Approved
+ADJ-2024-0091,2024-03-03,WH-006,Finished Goods,PRD-021,CNT-2024-091,NOS,2,3,1,"₹55,180.00",Damaged in Handling,Plant Controller,Approved
+ADJ-2025-0092,2025-08-21,WH-005,Raw Material,MAT-201,CNT-2025-092,NOS,229,231,2,16167.88,Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2023-0093,06/06/2023,WH-002,Raw Material,MAT-501,CNT-2023-093,KG,80,82,2,₹813.32,Found Unrecorded Stock,,Pending Approval
+ADJ-2025-0094,20/02/2025,WH-001,Raw Material,MAT-303,CNT-2025-094,NOS,54,46,-8,-113333.52,Found Unrecorded Stock,Audit Lead,Posted
+ADJ-2025-0095,2025-09-01,WH-005,Raw Material,MAT-201,CNT-2025-095,NOS,298,300,2,16167.88,Cycle Count Variance,VP Supply Chain,Posted
+ADJ-2025-0096,2025-01-25,WH-005,Raw Material,MAT-301,CNT-2025-096,SET,97,94,-3,-12491.01,Cycle Count Variance,Audit Lead,Approved
+ADJ-2024-0097,2024-06-26,WH-003,Raw Material,MAT-701,CNT-2024-097,LOT,50,35,-15,-190941.3,Damaged in Handling,,Pending Approval
+ADJ-2023-0098,06/02/2023,WH-013,Raw Material,MAT-402,CNT-2023-098,NOS,99,96,-3,-52020.15,Corrosion / Rust Scrap,Audit Lead,Approved
+ADJ-2025-0099,2025-03-21,WH-001,Raw Material,MAT-303,CNT-2025-099,NOS,68,70,2,28333.38,Damaged in Handling,Audit Lead,Posted
+ADJ-2025-0100,2025-01-12,WH-002,Raw Material,MAT-502,CNT-2025-100,SET,187,192,5,3402.15,Cycle Count Variance,Plant Controller,Posted
+ADJ-2024-0101,16/05/2024,WH-011,Finished Goods,PRD-032,CNT-2024-101,NOS,13,14,1,195300.0,Found Unrecorded Stock,,Pending Approval
+ADJ-2025-0102,2025-07-08,WH-003,Raw Material,MAT-302,CNT-2025-102,SET,71,56,-15,-27709.5,Damaged in Handling,Audit Lead,Posted
+ADJ-2023-0103,09-Apr-2023,WH-009,Finished Goods,PRD-001,CNT-2023-103,NOS,22,23,1,114700.0,Damaged in Handling,Audit Lead,Approved
+ADJ-2025-0104,2025-08-01,WH-005,Raw Material,MAT-201,CNT-2025-104,NOS,203,200,-3,-24251.82,Found Unrecorded Stock,,Pending Approval
+ADJ-2023-0105,25/01/2023,WH-005,Raw Material,MAT-102,CNT-2023-105,KG,219,216,-3,-711.03,Found Unrecorded Stock,Plant Controller,Approved
+ADJ-2025-0106,2025/02/27,WH-002,Raw Material,MAT-101,CNT-2025-106,KG,277,269,-8,-1774.96,Obsolete Part Write-off,VP Supply Chain,Approved
+ADJ-2023-0107,10-25-2023,WH-003,Raw Material,MAT-701,CNT-2023-107,LOT,171,173,2,25458.84,Obsolete Part Write-off,Audit Lead,Approved
+ADJ-2025-0108,2025-01-20,WH-006,Finished Goods,PRD-022,CNT-2025-108,NOS,24,22,-2,-76880.0,Corrosion / Rust Scrap,,Pending Approval
+ADJ-2024-0109,2024/02/26,WH-001,Raw Material,MAT-303,CNT-2024-109,NOS,230,215,-15,-212500.35,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2025-0110,2025-01-13,WH-005,Raw Material,MAT-201,CNT-2025-110,NOS,183,168,-15,-121259.1,Obsolete Part Write-off,VP Supply Chain,Posted
+ADJ-2024-0111,2024/11/02,WH-008,Finished Goods,PRD-015,CNT-2024-111,NOS,25,23,-2,-570400.0,Found Unrecorded Stock,Plant Controller,Approved
+ADJ-2025-0112,2025-11-05,WH-003,Raw Material,MAT-701,CNT-2025-112,LOT,71,63,-8,-101835.36,Damaged in Handling,,Pending Approval
+ADJ-2024-0113,2024-05-09,WH-005,Raw Material,MAT-201,CNT-2024-113,NOS,110,95,-15,-121259.1,Obsolete Part Write-off,Plant Controller,Approved
+ADJ-2024-0114,2024-11-21,WH-003,Raw Material,MAT-701,CNT-2024-114,LOT,172,164,2,"₹25,458.84",Damaged in Handling,Plant Controller,Approved
+ADJ-2023-0115,2023-01-06,WH-003,Raw Material,MAT-103,CNT-2023-115,KG,88,85,-3,₹-571.41,Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2025-0116,18/06/2025,WH-002,Raw Material,MAT-501,CNT-2025-116,KG,165,150,-15,-6099.9,Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2025-0117,2025-08-02,WH-002,Raw Material,MAT-601,CNT-2025-117,SET,82,79,-3,-28649.73,Obsolete Part Write-off,,Pending Approval
+ADJ-2025-0118,2025-06-09,WH-013,Raw Material,MAT-402,CNT-2025-118,NOS,107,104,-3,-52020.15,Cycle Count Variance,Audit Lead,Approved
+ADJ-2024-0119,08/07/2024,WH-003,Raw Material,MAT-302,CNT-2024-119,SET,205,202,-3,-5541.9,Obsolete Part Write-off,Audit Lead,Approved
+ADJ-2025-0120,2025-02-18,WH-005,Raw Material,MAT-202,CNT-2025-120,NOS,260,265,5,33647.25,Corrosion / Rust Scrap,Plant Controller,Posted
+ADJ-2024-0121,2024-11-06 00:00:00,WH-009,Finished Goods,PRD-001,CNT-2024-121,NOS,23,24,1,114700.0,Cycle Count Variance,Plant Controller,Approved
+ADJ-2024-0122,2024/09/18,WH-001,Raw Material,MAT-303,CNT-2024-122,NOS,290,295,5,70833.45,Found Unrecorded Stock,VP Supply Chain,Approved
+ADJ-2024-0123,2024-07-13,WH-010,Finished Goods,PRD-013,CNT-2024-123,NOS,7,8,1,520800.0,Obsolete Part Write-off,VP Supply Chain,Approved
+ADJ-2023-0124,2023-12-22,WH-001,Raw Material,MAT-303,CNT-2023-124,NOS,224,209,-15,-212500.35,Corrosion / Rust Scrap,Audit Lead,Approved
+ADJ-2025-0125,10/11/2025,WH-002,Raw Material,MAT-601,CNT-2025-125,SET,295,292,-3,-28649.73,Cycle Count Variance,Audit Lead,Posted
+ADJ-2025-0126,01-04-2025,WH-006,Finished Goods,PRD-018,CNT-2025-126,NOS,25,26,1,607600.0,Corrosion / Rust Scrap,VP Supply Chain,Approved
+ADJ-2025-0127,2025-08-25,WH-003,Raw Material,MAT-302,CNT-2025-127,SET,225,230,5,9236.5,Found Unrecorded Stock,VP Supply Chain,Approved
+ADJ-2025-0128,18/03/2025,WH-002,Raw Material,MAT-601,CNT-2025-128,SET,85,82,-3,-28649.73,Corrosion / Rust Scrap,Audit Lead,Approved
+ADJ-2023-0129,18-Feb-2023,WH-005,Raw Material,MAT-102,CNT-2023-129,KG,118,103,-15,-3555.15,Found Unrecorded Stock,,Pending Approval
+ADJ-2023-0130,2023-04-09,WH-010,Finished Goods,PRD-010,CNT-2023-130,NOS,4,2,-2,-527000.0,Corrosion / Rust Scrap,VP Supply Chain,Approved
+ADJ-2025-0131,2025-02-05,WH-005,Raw Material,MAT-202,CNT-2025-131,NOS,261,258,-3,-20188.35,Cycle Count Variance,Audit Lead,Approved
+ADJ-2024-0132,2024-11-07,WH-003,Raw Material,MAT-103,CNT-2024-132,KG,28,25,-3,-571.41,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2025-0133,2025-12-12,WH-013,Raw Material,MAT-402,CNT-2025-133,NOS,190,182,-8,-138720.4,Cycle Count Variance,,Pending Approval
+ADJ-2024-0134,15/03/2024,WH-002,Raw Material,MAT-502,CNT-2024-134,SET,124,129,5,3402.15,Obsolete Part Write-off,VP Supply Chain,Approved
+ADJ-2023-0135,2023-12-15 00:00:00,WH-005,Raw Material,MAT-202,CNT-2023-135,NOS,105,97,-8,"₹-53,835.60",Cycle Count Variance,VP Supply Chain,Approved
+ADJ-2024-0136,2024-10-14,WH-005,Raw Material,MAT-102,CNT-2024-136,KG,57,59,2,474.02,Corrosion / Rust Scrap,VP Supply Chain,Approved
+ADJ-2024-0137,15/02/2024,WH-006,Finished Goods,PRD-009,CNT-2024-137,NOS,10,8,-2,-421600.0,Cycle Count Variance,Audit Lead,Approved
+ADJ-2023-0138,2023-07-18,WH-002,Raw Material,MAT-101,CNT-2023-138,KG,134,126,-8,-1774.96,Obsolete Part Write-off,,Pending Approval
+ADJ-2023-0139,2023-01-18,WH-004,Finished Goods,PRD-012,CNT-2023-139,NOS,21,20,-1,-427800.0,Cycle Count Variance,Plant Controller,Approved
+ADJ-2024-0140,16-Jan-2024,WH-006,Finished Goods,PRD-022,CNT-2024-140,NOS,13,12,-1,-38440.0,Damaged in Handling,Audit Lead,Approved
+ADJ-2024-0141,2024-03-22 00:00:00,WH-006,Finished Goods,PRD-002,CNT-2024-141,NOS,7,8,1,"₹139,500.00",Obsolete Part Write-off,Plant Controller,Approved
+ADJ-2025-0142,07/03/2025,WH-006,Finished Goods,PRD-029,CNT-2025-142,NOS,10,8,-2,-477400.0,Corrosion / Rust Scrap,Plant Controller,Approved
+ADJ-2023-0143,2023-04-06,WH-003,Raw Material,MAT-103,CNT-2023-143,KG,50,47,-3,-571.41,Corrosion / Rust Scrap,Audit Lead,Approved
+ADJ-2025-0144,26/06/2025,WH-006,Finished Goods,PRD-023,CNT-2025-144,NOS,18,19,1,33480.0,Obsolete Part Write-off,,Pending Approval
+ADJ-2023-0145,20-Sep-2023,WH-006,Finished Goods,PRD-011,CNT-2023-145,NOS,10,11,1,334800.0,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2025-0146,2025-03-24,WH-005,Raw Material,MAT-102,CNT-2025-146,KG,178,163,-15,-3555.15,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2023-0147,2023-01-11,WH-008,Finished Goods,PRD-003,CNT-2023-147,NOS,2,3,1,176700.0,Found Unrecorded Stock,,Pending Approval
+ADJ-2024-0148,2024-04-16,WH-002,Raw Material,MAT-502,CNT-2024-148,SET,116,101,-15,-10206.45,Corrosion / Rust Scrap,Audit Lead,Approved
+ADJ-2023-0149,2023-06-14,WH-002,Raw Material,MAT-502,CNT-2023-149,SET,216,201,-15,-10206.45,Cycle Count Variance,Audit Lead,Posted
+ADJ-2023-0150,2023-06-03,WH-003,Raw Material,MAT-103,CNT-2023-150,KG,72,74,2,380.94,Damaged in Handling,Audit Lead,Approved
+ADJ-2025-0151,2025-01-24 00:00:00,WH-013,Raw Material,MAT-402,CNT-2025-151,NOS,169,171,2,34680.1,Found Unrecorded Stock,Audit Lead,Approved
+ADJ-2023-0152,2023-04-10,WH-001,Raw Material,MAT-303,CNT-2023-152,NOS,91,83,-8,-113333.52,Damaged in Handling,Plant Controller,Approved
+ADJ-2023-0153,23/09/2023,WH-006,Finished Goods,PRD-029,CNT-2023-153,NOS,23,22,-1,-238700.0,Cycle Count Variance,Plant Controller,Posted
+ADJ-2025-0154,2025-10-28,WH-005,Raw Material,MAT-201,CNT-2025-154,NOS,294,296,2,16167.88,Cycle Count Variance,Audit Lead,Approved
+ADJ-2025-0155,2025-06-07,WH-007,Raw Material,MAT-401,CNT-2025-155,NOS,279,284,5,151010.4,Found Unrecorded Stock,VP Supply Chain,Approved
+ADJ-2024-0156,04-Aug-2024,WH-006,Finished Goods,PRD-011,CNT-2024-156,NOS,5,4,-1,-334800.0,Found Unrecorded Stock,Plant Controller,Posted
+ADJ-2023-0157,2023-11-01,WH-005,Raw Material,MAT-202,CNT-2023-157,NOS,61,66,5,33647.25,Damaged in Handling,VP Supply Chain,Approved
+ADJ-2023-0158,2023-10-18 00:00:00,WH-007,Raw Material,MAT-401,CNT-2023-158,NOS,203,200,-3,-90606.24,Damaged in Handling,Audit Lead,Posted
+ADJ-2023-0159,24/11/2023,WH-011,Finished Goods,PRD-004,CNT-2023-159,NOS,10,8,-2,-452600.0,Found Unrecorded Stock,VP Supply Chain,Approved
+ADJ-2023-0160,2023-11-11,WH-007,Raw Material,MAT-401,CNT-2023-160,NOS,63,48,-15,-453031.2,Corrosion / Rust Scrap,,Pending Approval
+ADJ-2025-0004,2025-04-20 00:00:00,WH-003,Raw Material,MAT-103,CNT-2025-004,KG,186,183,-3,-571.41,Cycle Count Variance,VP Supply Chain,Approved
+ADJ-2023-0042,2023/12/15,WH-006,Finished Goods,PRD-023,CNT-2023-042,NOS,20,18,-2,-66960.0,Obsolete Part Write-off,Audit Lead,Posted
+ADJ-2023-0089,25/07/2023,WH-001,Raw Material,MAT-303,CNT-2023-089,NOS,286,288,2,28333.38,Corrosion / Rust Scrap,Audit Lead,Approved
+ADJ-2025-0133,2025-12-12,WH-013,Raw Material,MAT-402,CNT-2025-133,NOS,190,182,-8,-138720.4,Cycle Count Variance,,Pending Approval

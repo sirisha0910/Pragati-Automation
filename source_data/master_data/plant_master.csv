@@ -1,8 +1,0 @@
-plant_id,plant_code,plant_name,city,country,plant_type,status,provenance_status
-PLT-001,BLR-UNIT-1,Bengaluru Unit 1,Bengaluru,India,Machine Shop & Heat Treatment,Active,SOURCE_CONFIRMED
-PLT-002,BLR-UNIT-2,Bengaluru Unit 2,Bengaluru,India,"Assembly, Testing & Dispatch",Active,SOURCE_CONFIRMED
-PLT-003,ICH-UNIT-3,Ichalkaranji Unit 3,Ichalkaranji,India,"Sourcing, Castings & PCC Manufacturing",Active,SOURCE_CONFIRMED
-PLT-004,CN-JIAXING,China Jiaxing,Jiaxing,China,Overseas ATC Manufacturing,Active,SOURCE_CONFIRMED
-PLT-005,BLR-CAM-GEAR,Cam Grinding / Gear Facility,Bengaluru,India,Precision Cam & Gear Grinding,Active,SOURCE_CONFIRMED
-PLT-006,MMT-HUB,MMT Network,Multi-City,India,Regional Aftermarket Spares Hub,Active,WAREHOUSE_ONLY_NEEDS_VALIDATION
-PLT-007,DE-STG,Pragati Germany,Stuttgart,Germany,Overseas EU Buffer Warehouse,Active,WAREHOUSE_ONLY_NEEDS_VALIDATION
