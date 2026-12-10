@@ -209,3 +209,13 @@ def _shape(headers, records, first_row_number):
         rows.append([_to_text(record[i]) for i in keep])
         row_numbers.append(number)
     return ReadResult(headers, rows, bad, row_numbers)
+
+
+_PROCESSED_SUFFIX = re.compile(
+    r"_20[0-9]{6}(?:_[0-9]{6}_[0-9]{6})?(?:_BATCH_20[0-9]{6}_[0-9]{6}_[0-9a-f]{8}(?:_[0-9]+)?)?$",
+    re.IGNORECASE,
+)
+
+
+def original_source_stem(stem):
+    return _PROCESSED_SUFFIX.sub("", stem)
