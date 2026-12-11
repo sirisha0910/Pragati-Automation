@@ -143,6 +143,10 @@ def run(batch_id=None, load_mode="append"):
         "updated_at_ist": datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S"), "duration_sec": round(time.perf_counter() - t0, 3),
     }]).to_sql("bronze_audit_log", eng, if_exists="append", index=False)
     print(f"[{status:<7}] {BRONZE_TABLE:<33} extracted={rows_read:<6} loaded={rows_loaded:<6} bad_rows->bronze_error_table={rows_failed:<4} ({round(time.perf_counter() - t0, 2)}s)")
+    if status == "SKIPPED":
+        print(f"          hint: {SOURCE_REL_PATH} has no data rows - nothing was loaded")
+    elif status == "PARTIAL":
+        print(f"          hint: {rows_failed} bad line(s) from {SOURCE_REL_PATH} were sent to bronze_error_table - check error_message there")
     return status
 
 if __name__ == "__main__":
