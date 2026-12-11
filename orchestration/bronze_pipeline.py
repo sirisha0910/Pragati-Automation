@@ -151,7 +151,11 @@ def _log_pipeline_failure(
 
 def run_all() -> None:
     batch_id = f"B{datetime.now(IST).strftime('%y%m%d')}-{uuid.uuid4().hex[:6].upper()}"
-    print(f"=== Running Bronze Pipeline | batch_id={batch_id} | scripts={len(SCRIPTS)} ===")
+    print("=" * 112)
+    print(" BRONZE PIPELINE : Extract source files (CSV / XLSX / JSON) -> Load raw data into bronze tables")
+    print(f" batch_id = {batch_id} | tables = {len(SCRIPTS)} | started = {datetime.now(IST).strftime('%Y-%m-%d %H:%M:%S')} IST")
+    print(" status guide: SUCCESS = all rows loaded | PARTIAL = bad rows sent to bronze_error_table | SKIPPED = empty file | FAILED = script error")
+    print("=" * 112)
     results = {"SUCCESS": 0, "PARTIAL": 0, "SKIPPED": 0, "FAILED": 0, "INTERRUPTED": 0}
     current_script = "bronze_pipeline.py"
     started_ist = datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S")
@@ -171,14 +175,14 @@ def run_all() -> None:
                 results[status] = results.get(status, 0) + 1
             except Exception as exc:
                 results["FAILED"] = results.get("FAILED", 0) + 1
-                print(f"[FAILED] {script_name} | batch_id={batch_id} | {type(exc).__name__}: {exc}")
+                print(f"[FAILED ] {script_name:<33} {type(exc).__name__}: {exc} (details logged to bronze_error_table)")
                 try:
                     _log_pipeline_failure(batch_id, script_name, exc, started_ist)
                 except Exception as log_exc:
                     print(f"[ERROR_LOG_FAILED] {script_name}: {log_exc}")
     except KeyboardInterrupt as exc:
         results["INTERRUPTED"] = results.get("INTERRUPTED", 0) + 1
-        print(f"\n[INTERRUPTED] {current_script} | batch_id={batch_id} | KeyboardInterrupt")
+        print(f"\n[STOPPED] Pipeline interrupted by user (Ctrl+C) while running {current_script}")
         try:
             _log_pipeline_failure(
                 batch_id,
@@ -190,10 +194,15 @@ def run_all() -> None:
             )
         except Exception as log_exc:
             print(f"[ERROR_LOG_FAILED] {current_script}: {log_exc}")
-        print(f"=== Pipeline Interrupted | batch_id={batch_id} | {results} ===")
+        print("=" * 112)
+        print(f" BRONZE PIPELINE INTERRUPTED | batch_id = {batch_id} | " + " | ".join(f"{k}={v}" for k, v in results.items() if v))
+        print("=" * 112)
         sys.exit(130)
 
-    print(f"=== Pipeline Complete | batch_id={batch_id} | {results} ===")
+    print("-" * 112)
+    print(f" BRONZE PIPELINE FINISHED | batch_id = {batch_id} | " + " | ".join(f"{k}={v}" for k, v in results.items() if v))
+    print(" where to look: bronze_audit_log = one summary row per table | bronze_error_table = every rejected record with reason")
+    print("=" * 112)
     if results.get("FAILED", 0) > 0:
         sys.exit(1)
 

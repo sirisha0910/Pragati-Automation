@@ -1,4 +1,4 @@
-import io, json, os, time, traceback, uuid
+import csv, io, json, os, time, traceback, uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote_plus
@@ -68,12 +68,27 @@ def err_row(batch_id, stage, exc_type, msg, raw=None):
             "system_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
 
 def parse_source(path_or_bytes, batch_id):
+    # Explicit field-count validation: pandas' on_bad_lines misses rows whose extra
+    # width makes it infer an implicit index, silently corrupting the whole frame.
     errs = []
-    def bad_line(row):
-        errs.append(err_row(batch_id, "PARSE", "MalformedCSVRow", "Malformed CSV line skipped.", raw=",".join(row)[:4000]))
-        return None
-    buf = io.BytesIO(path_or_bytes) if isinstance(path_or_bytes, (bytes, bytearray)) else path_or_bytes
-    return pd.read_csv(buf, dtype=str, keep_default_na=False, engine="python", on_bad_lines=bad_line), errs
+    raw = path_or_bytes if isinstance(path_or_bytes, (bytes, bytearray)) else Path(path_or_bytes).read_bytes()
+    lines = list(csv.reader(io.StringIO(raw.decode("utf-8-sig", errors="replace"))))
+    if not lines:
+        return pd.DataFrame(), errs
+    header = [str(c).strip() for c in lines[0]]
+    n_cols = len(header)
+    good = []
+    for ln, rec in enumerate(lines[1:], start=2):
+        if not rec or (len(rec) == 1 and not rec[0].strip()):
+            continue
+        if len(rec) != n_cols:
+            errs.append(err_row(batch_id, "PARSE", "MalformedCSVRow",
+                                f"Malformed CSV line {ln}: expected {n_cols} fields, got {len(rec)}; line skipped.",
+                                raw=",".join(rec)[:4000]))
+        else:
+            good.append(["" if v is None else str(v) for v in rec])
+    df = pd.DataFrame(good, columns=header, dtype=str) if good else pd.DataFrame(columns=header)
+    return df, errs
 
 def run(batch_id=None, load_mode="append"):
     batch_id = batch_id or f"B{datetime.now(IST).strftime('%y%m%d')}-{uuid.uuid4().hex[:6].upper()}"
@@ -137,7 +152,7 @@ def run(batch_id=None, load_mode="append"):
         "error_message": (err_msg or "")[:4000], "created_at_ist": started,
         "updated_at_ist": datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S"), "duration_sec": round(time.perf_counter() - t0, 3),
     }]).to_sql("bronze_audit_log", eng, if_exists="append", index=False)
-    print(f"[{status}] {BRONZE_TABLE} | batch_id={batch_id} | loaded={rows_loaded} | failed={rows_failed}")
+    print(f"[{status:<7}] {BRONZE_TABLE:<33} extracted={rows_read:<6} loaded={rows_loaded:<6} bad_rows->bronze_error_table={rows_failed:<4} ({round(time.perf_counter() - t0, 2)}s)")
     return status
 
 if __name__ == "__main__":

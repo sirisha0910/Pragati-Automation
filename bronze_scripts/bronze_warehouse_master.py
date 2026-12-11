@@ -133,7 +133,7 @@ def run(batch_id=None, load_mode="append"):
         "error_message": (err_msg or "")[:4000], "created_at_ist": started,
         "updated_at_ist": datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S"), "duration_sec": round(time.perf_counter() - t0, 3),
     }]).to_sql("bronze_audit_log", eng, if_exists="append", index=False)
-    print(f"[{status}] {BRONZE_TABLE} | batch_id={batch_id} | loaded={rows_loaded} | failed={rows_failed}")
+    print(f"[{status:<7}] {BRONZE_TABLE:<33} extracted={rows_read:<6} loaded={rows_loaded:<6} bad_rows->bronze_error_table={rows_failed:<4} ({round(time.perf_counter() - t0, 2)}s)")
     return status
 
 if __name__ == "__main__":

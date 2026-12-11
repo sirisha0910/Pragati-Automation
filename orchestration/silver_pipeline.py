@@ -103,7 +103,12 @@ def _log_pipeline_failure(
 
 def run_all() -> None:
     batch_id = f"S{datetime.now(IST).strftime('%y%m%d')}-{uuid.uuid4().hex[:6].upper()}"
-    print(f"=== Running Full Silver Pipeline | batch_id={batch_id} | scripts={len(SILVER_SCRIPTS)} ===")
+    print("=" * 112)
+    print(" SILVER PIPELINE : Extract new bronze rows (watermark) -> Transform (clean + validate rules) -> Load into silver tables")
+    print(f" batch_id = {batch_id} | tables = {len(SILVER_SCRIPTS)} | started = {_now_ist()} IST")
+    print(" status guide: SUCCESS = batch processed | SKIPPED = no new bronze rows since last run | FAILED = script error")
+    print(" row guide   : inserted = new records | updated = changed records | rejected = bad/duplicate records -> silver_error_table")
+    print("=" * 112)
     results = {"SUCCESS": 0, "PARTIAL": 0, "SKIPPED": 0, "FAILED": 0}
     current_domain, current_script, started_ist = "Orchestration", "silver_pipeline.py", _now_ist()
 
@@ -121,22 +126,27 @@ def run_all() -> None:
                 results[status] = results.get(status, 0) + 1
             except Exception as exc:
                 results["FAILED"] = results.get("FAILED", 0) + 1
-                print(f"[FAILED] {script_name} | batch_id={batch_id} | {type(exc).__name__}: {exc}")
+                print(f"[FAILED ] {script_name:<33} {type(exc).__name__}: {exc} (details logged to silver_error_table)")
                 try:
                     _log_pipeline_failure(batch_id, domain, script_name, exc, started_ist, audit_status="FAILED")
                 except Exception as log_exc:
                     print(f"[ERROR_LOG_FAILED] {script_name}: {log_exc}")
     except KeyboardInterrupt as exc:
         results["INTERRUPTED"] = results.get("INTERRUPTED", 0) + 1
-        print(f"\n[INTERRUPTED] {current_script} | batch_id={batch_id} | KeyboardInterrupt")
+        print(f"\n[STOPPED] Pipeline interrupted by user (Ctrl+C) while running {current_script}")
         try:
             _log_pipeline_failure(batch_id, current_domain, current_script, exc, started_ist, audit_status="INTERRUPTED")
         except Exception as log_exc:
             print(f"[ERROR_LOG_FAILED] {current_script}: {log_exc}")
-        print(f"=== Silver Pipeline Interrupted | batch_id={batch_id} | {results} ===")
+        print("=" * 112)
+        print(f" SILVER PIPELINE INTERRUPTED | batch_id = {batch_id} | " + " | ".join(f"{k}={v}" for k, v in results.items() if v))
+        print("=" * 112)
         sys.exit(130)
 
-    print(f"=== Full Silver Pipeline Complete | batch_id={batch_id} | {results} ===")
+    print("-" * 112)
+    print(f" SILVER PIPELINE FINISHED | batch_id = {batch_id} | " + " | ".join(f"{k}={v}" for k, v in results.items() if v))
+    print(" where to look: silver_audit_log = one summary row per table | silver_error_table = every rejected record with reason")
+    print("=" * 112)
     if results.get("FAILED", 0) > 0:
         sys.exit(1)
 

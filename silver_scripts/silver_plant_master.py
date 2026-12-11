@@ -267,7 +267,7 @@ def run(batch_id=None, eng=None):
             else:
                 conn.execute(text("INSERT INTO silver_watermark VALUES (:t, :w, :b, :u)"), {"t": SILVER_TABLE, "w": max_wm, "b": batch_id, "u": now_ist()})
     silver_audit_log.log_audit(eng, batch_id, DOMAIN, BRONZE_TABLE, SILVER_TABLE, rows_read, rows_loaded, ins, upd, skip, rej, status, err_msg, started, time.perf_counter() - t0)
-    print(f"[{status}] {SILVER_TABLE} | batch_id={batch_id} | read={rows_read} | ins={ins} upd={upd} skip={skip} rej={rej} errs={len(errs)}")
+    print(f"[{status:<7}] {SILVER_TABLE:<33} extracted={rows_read:<6} inserted={ins:<6} updated={upd:<5} skipped={skip:<5} rejected->silver_error_table={rej}")
     return status
 
 if __name__ == "__main__":
