@@ -1,4 +1,4 @@
-﻿"""
+"""
 Orchestrates all 29 standalone Bronze scripts in `bronze_scripts/` under one shared `batch_id`.
 Logs any script import/execution failures into `bronze_error_table` and `bronze_audit_log`.
 """
@@ -16,7 +16,7 @@ from urllib.parse import quote_plus
 
 import pandas as pd
 from dotenv import load_dotenv
-from sqlalchemy import Integer, String, create_engine, text
+from sqlalchemy import String, create_engine, text
 
 IST = timezone(timedelta(hours=5, minutes=30))
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -79,7 +79,7 @@ def ensure_control_tables(eng) -> None:
         "BRONZE_ERROR_TABLE": """CREATE TABLE bronze_error_table (
             error_id VARCHAR2(64) PRIMARY KEY, batch_id VARCHAR2(64), domain VARCHAR2(32),
             source_file VARCHAR2(255), bronze_table VARCHAR2(128), error_stage VARCHAR2(32),
-            row_number NUMBER(10), raw_record VARCHAR2(4000), error_type VARCHAR2(128),
+            raw_record VARCHAR2(4000), error_type VARCHAR2(128),
             error_message VARCHAR2(4000), logged_at_ist VARCHAR2(40), system_time VARCHAR2(40))""",
     }
     with eng.begin() as conn:
@@ -98,6 +98,8 @@ def ensure_control_tables(eng) -> None:
                         conn.execute(text("ALTER TABLE bronze_error_table ADD (logged_at_ist VARCHAR2(40))"))
                 if "SYSTEM_TIME" not in cols:
                     conn.execute(text("ALTER TABLE bronze_error_table ADD (system_time VARCHAR2(40))"))
+                if "ROW_NUMBER" in cols:
+                    conn.execute(text("ALTER TABLE bronze_error_table DROP COLUMN row_number"))
 
 
 def _log_pipeline_failure(
@@ -120,14 +122,13 @@ def _log_pipeline_failure(
         "source_file": str(BRONZE_SCRIPTS_DIR / script_name)[:255],
         "bronze_table": script_name[:-3],
         "error_stage": stage[:32],
-        "row_number": None,
         "raw_record": None,
         "error_type": exc_name[:128],
         "error_message": f"{exc_msg}\n{traceback.format_exc()}"[:3900],
         "logged_at_ist": datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S IST"),
         "system_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
     }
-    err_dtypes = {c: (Integer() if c == "row_number" else String(4000)) for c in row}
+    err_dtypes = {c: String(4000) for c in row}
     pd.DataFrame([row]).to_sql("bronze_error_table", eng, if_exists="append", index=False, dtype=err_dtypes)
 
     pd.DataFrame([{
