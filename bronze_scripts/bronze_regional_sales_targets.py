@@ -1,10 +1,10 @@
-import hashlib, io, json, os, time, traceback, uuid
+import io, json, os, time, traceback, uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote_plus
 import pandas as pd
 from dotenv import load_dotenv
-from sqlalchemy import Integer, String, create_engine, text
+from sqlalchemy import String, create_engine, text
 
 IST = timezone(timedelta(hours=5, minutes=30))
 DOMAIN = 'Sales'
@@ -38,7 +38,7 @@ def ensure_control_tables(eng):
         "BRONZE_ERROR_TABLE": """CREATE TABLE bronze_error_table (
             error_id VARCHAR2(64) PRIMARY KEY, batch_id VARCHAR2(64), domain VARCHAR2(32),
             source_file VARCHAR2(255), bronze_table VARCHAR2(128), error_stage VARCHAR2(32),
-            row_number NUMBER(10), raw_record VARCHAR2(4000), error_type VARCHAR2(128),
+            raw_record VARCHAR2(4000), error_type VARCHAR2(128),
             error_message VARCHAR2(4000), logged_at_ist VARCHAR2(40), system_time VARCHAR2(40))""",
     }
     with eng.begin() as conn:
@@ -57,10 +57,12 @@ def ensure_control_tables(eng):
                         conn.execute(text("ALTER TABLE bronze_error_table ADD (logged_at_ist VARCHAR2(40))"))
                 if "SYSTEM_TIME" not in cols:
                     conn.execute(text("ALTER TABLE bronze_error_table ADD (system_time VARCHAR2(40))"))
+                if "ROW_NUMBER" in cols:
+                    conn.execute(text("ALTER TABLE bronze_error_table DROP COLUMN row_number"))
 
-def err_row(batch_id, stage, exc_type, msg, row_num=None, raw=None):
+def err_row(batch_id, stage, exc_type, msg, raw=None):
     return {"error_id": f"ERR-{uuid.uuid4().hex[:12].upper()}", "batch_id": batch_id, "domain": DOMAIN,
-            "source_file": str(SOURCE_FILE)[:255], "bronze_table": BRONZE_TABLE, "error_stage": stage, "row_number": row_num,
+            "source_file": str(SOURCE_FILE)[:255], "bronze_table": BRONZE_TABLE, "error_stage": stage,
             "raw_record": raw[:3900] if raw else None, "error_type": str(exc_type)[:128], "error_message": str(msg)[:3900],
             "logged_at_ist": datetime.now(IST).strftime("%Y-%m-%d %H:%M:%S IST"),
             "system_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S")}
@@ -82,21 +84,35 @@ def run(batch_id=None, load_mode="append"):
         errs.extend(p_errs)
         rows_failed, rows_read = len(p_errs), len(df) + len(p_errs)
         df.columns = [str(c).strip() for c in df.columns]
+        df = df.fillna("")
         for c in df.columns: df[c] = df[c].astype(str)
         src_cols = list(df.columns)
-        df["_batch_id"], df["_created_at_ist"], df["_source_file"], df["_source_domain"] = batch_id, started, SOURCE_REL_PATH, DOMAIN
+        df["_batch_id"], df["_created_at_ist"], df["_updated_at_ist"], df["_source_file"], df["_source_domain"] = batch_id, started, started, SOURCE_REL_PATH, DOMAIN
         df["_row_number"] = [str(i) for i in range(1, len(df) + 1)]
-        df["_row_hash"] = df[src_cols].apply(lambda r: hashlib.sha256("|".join(r.values.astype(str)).encode()).hexdigest(), axis=1)
-        df = df.drop_duplicates(subset=["_row_hash"], keep="first").copy()
         if load_mode == "append":
-            with eng.connect() as conn:
+            with eng.begin() as conn:
                 tbl_exists = conn.execute(text("SELECT COUNT(*) FROM user_tables WHERE table_name = :t"), {"t": BRONZE_TABLE.upper()}).scalar()
                 if tbl_exists:
-                    existing = set(conn.execute(text(f'SELECT "_row_hash" FROM {BRONZE_TABLE}')).scalars())
-                    df = df[~df["_row_hash"].isin(existing)].copy()
+                    existing_cols = {
+                        r[0].upper(): r[0]
+                        for r in conn.execute(
+                            text("SELECT column_name FROM user_tab_columns WHERE table_name = :t"),
+                            {"t": BRONZE_TABLE.upper()},
+                        )
+                    }
+                    if "_UPDATED_AT_IST" not in existing_cols:
+                        conn.execute(text(f'ALTER TABLE {BRONZE_TABLE} ADD ("_updated_at_ist" VARCHAR2(4000))'))
+                        if "_CREATED_AT_IST" in existing_cols:
+                            conn.execute(text(f'UPDATE {BRONZE_TABLE} SET "_updated_at_ist" = "{existing_cols["_CREATED_AT_IST"]}" WHERE "_updated_at_ist" IS NULL'))
+                    if "_ROW_HASH" in existing_cols:
+                        conn.execute(text(f'ALTER TABLE {BRONZE_TABLE} DROP COLUMN "{existing_cols["_ROW_HASH"]}"'))
+                    for c in src_cols:
+                        if c.upper() not in existing_cols:
+                            conn.execute(text(f'ALTER TABLE {BRONZE_TABLE} ADD ("{c}" VARCHAR2(4000))'))
+                            existing_cols[c.upper()] = c
         if df.empty:
             status = "PARTIAL" if rows_failed else "SKIPPED"
-            err_msg = f"{rows_failed} row error(s); 0 new rows" if rows_failed else "No new rows (already loaded)"
+            err_msg = f"{rows_failed} row error(s); 0 rows loaded" if rows_failed else "No rows in source file"
         else:
             df.to_sql(BRONZE_TABLE, eng, if_exists=load_mode, index=False, dtype={c: String(4000) for c in df.columns}, chunksize=500)
             rows_loaded = len(df)
@@ -106,7 +122,7 @@ def run(batch_id=None, load_mode="append"):
         errs.append(err_row(batch_id, "LOAD", type(exc).__name__, f"{exc}\n{traceback.format_exc()}"))
     if errs:
         try:
-            err_dtypes = {c: (Integer() if c == "row_number" else String(4000)) for c in errs[0]}
+            err_dtypes = {c: String(4000) for c in errs[0]}
             pd.DataFrame(errs).to_sql("bronze_error_table", eng, if_exists="append", index=False, dtype=err_dtypes)
         except Exception as err_exc:
             print(f"[ERROR_LOG_FAILED] {BRONZE_TABLE}: {err_exc}")
